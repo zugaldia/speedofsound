@@ -48,6 +48,7 @@ buildConfig {
 
 tasks.shadowJar {
     archiveFileName.set("speedofsound.jar")
+    isZip64 = true // The bundled dependencies exceed the 65,535 entries a standard ZIP allows
 }
 
 tasks.flatpakGradleGenerator {
