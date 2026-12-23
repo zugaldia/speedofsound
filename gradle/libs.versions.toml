@@ -1,32 +1,33 @@
-# Version catalog is a central place for you to declare and version dependencies
-# https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog
-# https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
+# Gradle wrapper: keep it on the version bundled in the Flatpak OpenJDK extension (9.9.2), which builds offline from the
+# generated sources and needs the matching kotlin-dsl plugin. Kotlin 2.5.0 is fully supported up to Gradle 9.8.1.
+# https://github.com/flathub/org.freedesktop.Sdk.Extension.openjdk25
+# https://kotlinlang.org/docs/gradle-configure-project.html#apply-the-plugin
 
 [versions]
 #
 # IMPORTANT: After updating any dependency version, regenerate the Flatpak sources files with `make flatpak-sources`
 #
-anthropic = "2.34.0"
-buildconfig = "6.0.9"
-clikt = "5.1.0"
+anthropic = "2.75.0"
+buildconfig = "6.1.2"
+clikt = "5.2.1"
 commonsCompress = "1.28.0"
-detekt = "2.0.0-alpha.3"
-flatpakGradleGenerator = "1.8.0"
-googleGenai = "1.55.0"
-javaGi = "1.0.0-RC1"
-kotlin = "2.3.20"
+detekt = "2.0.0-alpha.8"
+flatpakGradleGenerator = "1.9.0"
+googleGenai = "1.80.0"
+javaGi = "1.0.0-RC3"
+kotlin = "2.5.0"
 kotlinxCoroutines = "1.11.0"
-kotlinxDatetime = "0.7.1"
-kotlinxSerializationJSON = "1.11.0"
-kover = "0.9.8"
-ktor = "3.5.0"
-log4j = "2.25.3"
-onnx = "1.26.0"
+kotlinxDatetime = "0.9.1"
+kotlinxSerializationJSON = "1.13.0"
+kover = "0.9.11"
+ktor = "3.6.3"
+log4j = "2.26.1"
+onnx = "1.32.0"
 onnxExtensions = "0.13.0"
-openai = "4.37.0"
-shadow = "9.4.1"
+openai = "4.119.0"
+shadow = "9.6.1"
 stargate = "0.6.0"
-versionsPlugin = "0.54.0"
+versionsPlugin = "0.67.0"
 
 [libraries]
 anthropic = { module = "com.anthropic:anthropic-java", version.ref = "anthropic" }
@@ -49,6 +50,7 @@ onnxRuntimeGpu = { module = "com.microsoft.onnxruntime:onnxruntime_gpu", version
 onnxRuntimeExtensions = { module = "com.microsoft.onnxruntime:onnxruntime-extensions", version.ref = "onnxExtensions" }
 openai = { module = "com.openai:openai-java", version.ref = "openai" }
 stargate = { module = "com.github.zugaldia:stargate", version.ref = "stargate" }
+gradleVersionsPlugin = { module = "io.github.ben-manes:gradle-versions-plugin", version.ref = "versionsPlugin" }
 
 [bundles]
 javaGiEcosystem = ["javaGiGtk", "javaGiAdw", "javaGiGstreamer"]
@@ -63,4 +65,4 @@ flatpakGradleGenerator = { id = "io.github.jwharm.flatpak-gradle-generator", ver
 shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
 kotlinPluginSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
-versions = { id = "com.github.ben-manes.versions", version.ref = "versionsPlugin" }
+versions = { id = "io.github.ben-manes.versions", version.ref = "versionsPlugin" }

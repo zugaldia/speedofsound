@@ -6,7 +6,6 @@ plugins {
     alias(libs.plugins.detekt)
     alias(libs.plugins.flatpakGradleGenerator)
     alias(libs.plugins.shadow)
-    alias(libs.plugins.versions)
     application
 }
 

@@ -85,6 +85,118 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi-kotlin/1.15.2/moshi-kotlin-1.15.2.jar",
+    "sha512": "bb2f60f710b2e8b62b7e78b35e0d3e135a09cbf39a5cf5e16421f363a3605a26f941f02bc5f96bab13fcffa3928437d050a76470776e757844c499b9d3aaae20",
+    "dest": "offline-repository/com/squareup/moshi/moshi-kotlin/1.15.2",
+    "dest-filename": "moshi-kotlin-1.15.2.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi-kotlin/1.15.2/moshi-kotlin-1.15.2.module",
+    "sha512": "d437360587c8c6816d8d3743f32f9c7fc6dcc22471fa8d964533485ddd59e33885e9a27c3406a7914da95bb23a0869a80abaeda006c0fdc8cb7b04a1c36993a3",
+    "dest": "offline-repository/com/squareup/moshi/moshi-kotlin/1.15.2",
+    "dest-filename": "moshi-kotlin-1.15.2.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi-kotlin/1.15.2/moshi-kotlin-1.15.2.pom",
+    "sha512": "dbbdd2968970873029e322e5405a353defe59027d1837e168deb2bab68e37f09d6adbbe2300dad2500251478d0cb5cc38d71573fd423ecfbf31032344e2cd7ea",
+    "dest": "offline-repository/com/squareup/moshi/moshi-kotlin/1.15.2",
+    "dest-filename": "moshi-kotlin-1.15.2.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi/1.15.2/moshi-1.15.2.jar",
+    "sha512": "0f1b7025e8c567b3b17ebcbda5c6de505c019670d927c0fd01b78cb1483ad61fc94f9373e40cfef986bd002460cc001bba072d8933a406756a08c8d8231a3c9e",
+    "dest": "offline-repository/com/squareup/moshi/moshi/1.15.2",
+    "dest-filename": "moshi-1.15.2.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi/1.15.2/moshi-1.15.2.module",
+    "sha512": "20480c954ef7a3fbdd5670eabecb3a7201cf2dbfb7245ea6660a1475648e1265e0c97d415bb48b085899a6450e90d6a8155bd9edcc4656db5a42abc87888ad5c",
+    "dest": "offline-repository/com/squareup/moshi/moshi/1.15.2",
+    "dest-filename": "moshi-1.15.2.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/moshi/moshi/1.15.2/moshi-1.15.2.pom",
+    "sha512": "8ce513d1ecb385aa1c1a3c2f032cad8f08aeaf10a26b4aeca488e94d717c65369441c5bab7654c77312267e9b79a2439d16870885fe10ad1b7ecee2554db6407",
+    "dest": "offline-repository/com/squareup/moshi/moshi/1.15.2",
+    "dest-filename": "moshi-1.15.2.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio-jvm/3.7.0/okio-jvm-3.7.0.jar",
+    "sha512": "46303599e616d3f21395777b570b52e4d524b4a8efcf669f226de072557da8aeb8f6a122db3a57162076352e448e076bc2c0d5d63c8338804e556b255d18ec1f",
+    "dest": "offline-repository/com/squareup/okio/okio-jvm/3.7.0",
+    "dest-filename": "okio-jvm-3.7.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio-jvm/3.7.0/okio-jvm-3.7.0.module",
+    "sha512": "c70d07314615edcbb359a759e906c3ef8c466da4efb8dce76d1cec119434a53b40859bcb2b81a53a1d4916dfa1339023d9d78d4466c3585b0b5e4461c5e98ffd",
+    "dest": "offline-repository/com/squareup/okio/okio-jvm/3.7.0",
+    "dest-filename": "okio-jvm-3.7.0.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio-jvm/3.7.0/okio-jvm-3.7.0.pom",
+    "sha512": "139b994b43dfaba339f8c0b17cb40bcd217514c2da1c05edf35301069650117c8d2267b2c6d4703a7afb7b53dbf95a9cdddd4781532c8bcd7841ff6f1d8259fd",
+    "dest": "offline-repository/com/squareup/okio/okio-jvm/3.7.0",
+    "dest-filename": "okio-jvm-3.7.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio/3.7.0/../../okio-jvm/3.7.0/okio-jvm-3.7.0.module",
+    "sha512": "c70d07314615edcbb359a759e906c3ef8c466da4efb8dce76d1cec119434a53b40859bcb2b81a53a1d4916dfa1339023d9d78d4466c3585b0b5e4461c5e98ffd",
+    "dest": "offline-repository/com/squareup/okio/okio/3.7.0/../../okio-jvm/3.7.0",
+    "dest-filename": "okio-jvm-3.7.0.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio/3.7.0/okio-3.7.0.module",
+    "sha512": "66a82efa5d704c7e23ba7597e4c374baa2cb2ec2df1333bb18a59606741b1e552fb5e7ff01388e1ba5abefd2c54484346a4123f63e21a53b2e8aee599ab04759",
+    "dest": "offline-repository/com/squareup/okio/okio/3.7.0",
+    "dest-filename": "okio-3.7.0.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okio/okio/3.7.0/okio-3.7.0.pom",
+    "sha512": "04e91432b75616ed163b4be7ad8fe251add0f3a0e5c04b71ae30898688299c767c918a6b463b524e9637d6c9c4dfe6cdbdfba10cf2da49c9748cf933699bbffc",
+    "dest": "offline-repository/com/squareup/okio/okio/3.7.0",
+    "dest-filename": "okio-3.7.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/ben-manes/gradle-versions-plugin/0.67.0/gradle-versions-plugin-0.67.0.jar",
+    "sha512": "218c5e84bc9baa0a5ebe62282513be4c7d1f4c406946b22e311b4838f7a803b0f9529268825f4744b8edec5fb735b0362975ce67e88883b0cee27fd335a4cab1",
+    "dest": "offline-repository/io/github/ben-manes/gradle-versions-plugin/0.67.0",
+    "dest-filename": "gradle-versions-plugin-0.67.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/ben-manes/gradle-versions-plugin/0.67.0/gradle-versions-plugin-0.67.0.module",
+    "sha512": "c09e1d47e6a67bfb6c6ca7c07e779213ab809eaf7cd9d5f543e3da3b5c498edc2842a551ce23186a21e968eaef7023e0b8aac9c6558b544e948efdd9641e832e",
+    "dest": "offline-repository/io/github/ben-manes/gradle-versions-plugin/0.67.0",
+    "dest-filename": "gradle-versions-plugin-0.67.0.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/ben-manes/gradle-versions-plugin/0.67.0/gradle-versions-plugin-0.67.0.pom",
+    "sha512": "67b62b4e1474d1d25842d09027b7b5a09f29b4b2f6f85e9067bd2035623d49841dc65ab6a7654efe80771eae6c1e53cbd411cd02081afa3c760a58d1b5e9fbbe",
+    "dest": "offline-repository/io/github/ben-manes/gradle-versions-plugin/0.67.0",
+    "dest-filename": "gradle-versions-plugin-0.67.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/ben-manes/versions/io.github.ben-manes.versions.gradle.plugin/0.67.0/io.github.ben-manes.versions.gradle.plugin-0.67.0.pom",
+    "sha512": "78913e0777f3671fa6d704dd70c73ede02356689f887bbba158d4cd48d8709033a955a9e86d8bb7ffe207c8b6ccbefd7fcd3d81ccff4afaabf04d611c14a5133",
+    "dest": "offline-repository/io/github/ben-manes/versions/io.github.ben-manes.versions.gradle.plugin/0.67.0",
+    "dest-filename": "io.github.ben-manes.versions.gradle.plugin-0.67.0.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.9.0/io.github.jwharm.flatpak-gradle-generator.gradle.plugin-1.9.0.pom",
     "sha512": "ffc39b8158f6ac51e7fbb41425d92088c70c11431977d38fdb602f28df8e0d6213f94d8fdde64becf08d7c43a2b576534da4469835d3453d8194fc93ef3f77d4",
     "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.9.0",
@@ -925,6 +1037,20 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.8.21/kotlin-reflect-1.8.21.jar",
+    "sha512": "efc94543dc59950cadc968800d413515c0f37e5a037338471068ea0ea077d3799a4c6bb9c159ac4845724d4911446496754d5cbb04d36aeb980dc960f96c3b73",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.8.21",
+    "dest-filename": "kotlin-reflect-1.8.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.8.21/kotlin-reflect-1.8.21.pom",
+    "sha512": "427f66f81d445f1587c39531310cdc27d54c43c10136046c8408ef1df4fb3cedba170392476b20ced58be2762a38aa3f57a8361d028c43249b0c841b8d5a59f7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.8.21",
+    "dest-filename": "kotlin-reflect-1.8.21.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.4.21/kotlin-reflect-2.4.21.jar",
     "sha512": "459b222c4a5bf7e9cc3ee448ba566683fecb0b33a439156c6e337d9c2a5dea25598fa78362447ff03b0189cb33cfb109d4c786435d45ff795e9f00c0d66aad2f",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.4.21",
@@ -1079,6 +1205,13 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.21/kotlin-stdlib-common-1.9.21.pom",
+    "sha512": "415f50b596966a2cd12ca4bdab3f4ecf33b9900224f9749c3c876a14027f714043748b924eae2a45f30d57c8a880dd42aeafea85e416448c4fed11a0180713e6",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.21",
+    "dest-filename": "kotlin-stdlib-common-1.9.21.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.2.21/kotlin-stdlib-common-2.2.21.pom",
     "sha512": "5f7c50736d5f73554941d3b66861fd903b9acf82e4519cafc3148b59626141d6d04834fa3fb1b3804efe69fc8e4429b2172fba123fa906b6a071cbb9a881511e",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.2.21",
@@ -1107,10 +1240,66 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.21/kotlin-stdlib-jdk7-1.8.21.jar",
+    "sha512": "0ff5d13438c179cfd3a658ae3f6e2535d11651ecf4e89d809882704d111c91af859de9d99eaa3c4b45103524b052614c0a084223aa8bd70ff88b43d503fbdfe3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.21",
+    "dest-filename": "kotlin-stdlib-jdk7-1.8.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.21/kotlin-stdlib-jdk7-1.8.21.pom",
+    "sha512": "adfcb397c23e9ed89f272a2321de51689d86ce359b54d822dd5983ad5efc57216606f472e4868727e0038d061d0934cb27bd8210b94cca944b541a97976852b8",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.21",
+    "dest-filename": "kotlin-stdlib-jdk7-1.8.21.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.pom",
     "sha512": "2c5b573c0e5fcd9137b614586f7e4b5becaff8edcd15431e785bce5014bd23e3c70f22be5fd95ab15ab99326fddc2b27fcdc9726312a59c4d47d34e88940d3f9",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0",
     "dest-filename": "kotlin-stdlib-jdk8-1.8.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.21/kotlin-stdlib-jdk8-1.8.21.jar",
+    "sha512": "b1a38d6a9d1d7c4cb18ddeba63201cb3a5de101e5a32fd32edcafc3f0350813ee97fd13d3f81bb61a4c1eefe0c02b0349bd07301d682f342ca5caed17f709f34",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.21",
+    "dest-filename": "kotlin-stdlib-jdk8-1.8.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.21/kotlin-stdlib-jdk8-1.8.21.pom",
+    "sha512": "24d9dc63355bee04f6f69d68c27ff5aa1a0b6864cb9280d32824d19092e160750880d0405a156d31c38427ff5cd04265b30d646dfbfae503691f04eb9d9a0358",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.21",
+    "dest-filename": "kotlin-stdlib-jdk8-1.8.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.8.21/kotlin-stdlib-1.8.21.pom",
+    "sha512": "0402a31788abc52c5c6177cad96069a6ffde20fda0d4d53c707eb28a552a016aa23752602bd37c3665e9039b543859757fbbf420fc64be6c6c65c1fbbabade00",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.8.21",
+    "dest-filename": "kotlin-stdlib-1.8.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.21/kotlin-stdlib-1.9.21.jar",
+    "sha512": "f7b8f84303aedc252394863719228c7c897c7952c1826a735091a55ee4ce51695c1fc1b4fb15adba5c3638c3d4c67f124f11dba7c330746621f94307a5fd7a84",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.21",
+    "dest-filename": "kotlin-stdlib-1.9.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.21/kotlin-stdlib-1.9.21.module",
+    "sha512": "94ce411cd0d597034fd08bb228cbd6e3e0f11a240b7be1afd4ecc84af4e5e7cb3496b0f662d006c36d37bf4a217eff2bc6a29252b50047c9bbdfb3eb0b8386c6",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.21",
+    "dest-filename": "kotlin-stdlib-1.9.21.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.21/kotlin-stdlib-1.9.21.pom",
+    "sha512": "c66c59298c10501e58ed2a9c35149322f1f03847fc4f248094879e3202b991828ed3f21960cabdde80f30676ce236e7c6c54201d53e7ccd23c0377b5135c9c48",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.21",
+    "dest-filename": "kotlin-stdlib-1.9.21.pom"
   },
   {
     "type": "file",
