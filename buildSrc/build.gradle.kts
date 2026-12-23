@@ -4,11 +4,15 @@ plugins {
     // and are applied in the project's `build.gradle.kts` files as required.
     `kotlin-dsl`
     alias(libs.plugins.flatpakGradleGenerator)
+    alias(libs.plugins.versions)
 }
 
 dependencies {
     // Add a dependency on the Kotlin Gradle plugin, so that convention plugins can apply it.
     implementation(libs.kotlinGradlePlugin)
+
+    // Shared from here so that every module applies the same copy of the plugin, which its build service requires.
+    implementation(libs.gradleVersionsPlugin)
 }
 
 tasks.flatpakGradleGenerator {
