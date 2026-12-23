@@ -8,10 +8,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson-parent/2.14.0/gson-parent-2.14.0.pom",
-    "sha512": "8f2498a254bcb6aa92563a3fdec533039055e1559a91a49be354b1cc4ffb39de2623a2c590308930d34eddf929567463baeafa0e91baf98c2bb0495260bba8d4",
-    "dest": "offline-repository/com/google/code/gson/gson-parent/2.14.0",
-    "dest-filename": "gson-parent-2.14.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom",
+    "sha512": "9c67e46232e2a402421e15cca55e67afab56330e1557e2de1e963c2f111b0b47d8ca08224232696b9b36b8add161f576fe62d17470717774ac13935b07eb3bca",
+    "dest": "offline-repository/com/google/code/gson/gson-parent/2.15.0",
+    "dest-filename": "gson-parent-2.15.0.pom"
   },
   {
     "type": "file",
@@ -29,17 +29,17 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
-    "sha512": "d040d19a47ca2df33365493f9813a1d0a40b91685f7d87ca445b98d37b4c1b801314aef87940dc8b43dd1b0b96f6d5e6e4296778bf1af8dbfb1091425b37da21",
-    "dest": "offline-repository/com/google/code/gson/gson/2.14.0",
-    "dest-filename": "gson-2.14.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar",
+    "sha512": "63132e39102cd80877a6b61f84d74a39f480ba12db1f1ace86ab8a8b0f98ce26dd43b0830f40496f32700df0156ba3dfe4af4df1565726350107140305287c07",
+    "dest": "offline-repository/com/google/code/gson/gson/2.15.0",
+    "dest-filename": "gson-2.15.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson/2.14.0/gson-2.14.0.pom",
-    "sha512": "e4658b6de3de50bd47a79fe9ca7d6795d78e7d5223782db95ef23aaf4c5f878b81a09ef7096f9888d2e84e5d112ee437c9c85e9153c507b7c21bd6bd88dadb26",
-    "dest": "offline-repository/com/google/code/gson/gson/2.14.0",
-    "dest-filename": "gson-2.14.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson/2.15.0/gson-2.15.0.pom",
+    "sha512": "0c491637a27d0e269e515c125fa1e9f00d0fbc357aea3cc8a2424b16aebb977a0994dee5fba4887db1689da3a55b6751bb9cfd481f5e0e8afffefa88e3968cd5",
+    "dest": "offline-repository/com/google/code/gson/gson/2.15.0",
+    "dest-filename": "gson-2.15.0.pom"
   },
   {
     "type": "file",
@@ -57,17 +57,17 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.jar",
-    "sha512": "1692b210d2b4c1d446da1d86ee787be1c3be56ee8c5f4274f20ef126b57c444a403464df7b9dfdf10bccbe7e0432247ecffe615fbc30d16be7a3282cb2556d34",
-    "dest": "offline-repository/com/google/errorprone/error_prone_annotations/2.48.0",
-    "dest-filename": "error_prone_annotations-2.48.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar",
+    "sha512": "f867b1a1fbc057fcfc37c2fa86082f5965ad6a1c45373eac6cfa6ec058cedbf7b348ab4f3d4fea2d4d105ecc401c14f24d9b16f344507e126a221d50532cb8b2",
+    "dest": "offline-repository/com/google/errorprone/error_prone_annotations/2.50.0",
+    "dest-filename": "error_prone_annotations-2.50.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.pom",
-    "sha512": "4cb77580d42df91619e267b7e5080f45b6ef2b2a7f4bd25526d7682ca67eb4e50d8f53f92605fa997dca0f7082253192d02a2a5358fafcc2e05b60719ebc709e",
-    "dest": "offline-repository/com/google/errorprone/error_prone_annotations/2.48.0",
-    "dest-filename": "error_prone_annotations-2.48.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.pom",
+    "sha512": "ee01bc4f864400ab1d2eebf7488fb3dae05735dcaada63481f4a6d341c7ba58a6f91065ce67da645c7830f3f059561871d58ff4e4d09eac21715de010eb1d0a6",
+    "dest": "offline-repository/com/google/errorprone/error_prone_annotations/2.50.0",
+    "dest-filename": "error_prone_annotations-2.50.0.pom"
   },
   {
     "type": "file",
@@ -78,87 +78,66 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_parent/2.48.0/error_prone_parent-2.48.0.pom",
-    "sha512": "e8d1088ae2fa57b87a117649bfe32a625c17b151fc793e460f94d13c913e5998df2b48e18e4b1d3da640fdfd62c4729fed429eda48d1f8d2437b5c798f7e5729",
-    "dest": "offline-repository/com/google/errorprone/error_prone_parent/2.48.0",
-    "dest-filename": "error_prone_parent-2.48.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_parent/2.50.0/error_prone_parent-2.50.0.pom",
+    "sha512": "52e5b1568893e212c1d09d41806a2f79249552ce1dfc82bd547e1301fabe17bf60afdcb2dcc479b04a99419319912c9facf1fc6e4ed82185a1c2758c5e32bbd3",
+    "dest": "offline-repository/com/google/errorprone/error_prone_parent/2.50.0",
+    "dest-filename": "error_prone_parent-2.50.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/java-diff-utils/java-diff-utils-parent/4.12/java-diff-utils-parent-4.12.pom",
-    "sha512": "67476b78236fac9cf37c521a4ec52365ac0cdff510083af8b272a13b669900c4800dfd5ce263ee0769297357edc41769647c272f9283ac50aff69dcf1971eeed",
-    "dest": "offline-repository/io/github/java-diff-utils/java-diff-utils-parent/4.12",
-    "dest-filename": "java-diff-utils-parent-4.12.pom"
+    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.9.0/io.github.jwharm.flatpak-gradle-generator.gradle.plugin-1.9.0.pom",
+    "sha512": "ffc39b8158f6ac51e7fbb41425d92088c70c11431977d38fdb602f28df8e0d6213f94d8fdde64becf08d7c43a2b576534da4469835d3453d8194fc93ef3f77d4",
+    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.9.0",
+    "dest-filename": "io.github.jwharm.flatpak-gradle-generator.gradle.plugin-1.9.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/java-diff-utils/java-diff-utils/4.12/java-diff-utils-4.12.jar",
-    "sha512": "df950eaccfc24641ba7957e42e0bd54024bafe07450cfed8404b8e9efb00931bb96b2518c582310f98508ac550c34d38cde49a220fc9d743bbc52d0fd25feb53",
-    "dest": "offline-repository/io/github/java-diff-utils/java-diff-utils/4.12",
-    "dest-filename": "java-diff-utils-4.12.jar"
+    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0/plugin-1.9.0.jar",
+    "sha512": "ca75b714c5fda22920bb298a89c5e1113359e013b73b26daebbb9cccfdeb31a49d2937eea3bbb331c79eb2aad875e6198243425bd8008792fbfbdb806ec06023",
+    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0",
+    "dest-filename": "plugin-1.9.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/java-diff-utils/java-diff-utils/4.12/java-diff-utils-4.12.pom",
-    "sha512": "4e3f08b0636b7a6c499f91408561dd30403ba94e2fc6c1e11678b2d138991414e6ccdcfc5e110a95700a8e2e5eaa9a656a6af692ba4187e604274edd9964e4e3",
-    "dest": "offline-repository/io/github/java-diff-utils/java-diff-utils/4.12",
-    "dest-filename": "java-diff-utils-4.12.pom"
+    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0/plugin-1.9.0.module",
+    "sha512": "5700872b849b91cd83c4f6fb24764c972f41281a3bc4faae892705e696af1be18ade05025290d0bbc587f4fd2277759dda1d1dcb176d12e02b574cde399d98c1",
+    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0",
+    "dest-filename": "plugin-1.9.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.8.0/io.github.jwharm.flatpak-gradle-generator.gradle.plugin-1.8.0.pom",
-    "sha512": "480267b2b3070b8bd2f9e606bb6820e8b089df8dc197ae89e0d98c152cb0688c1f2e7a009bc2d9aead20415c621563e0f0d9dc278284e0d95c9a90788f401d10",
-    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/io.github.jwharm.flatpak-gradle-generator.gradle.plugin/1.8.0",
-    "dest-filename": "io.github.jwharm.flatpak-gradle-generator.gradle.plugin-1.8.0.pom"
+    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0/plugin-1.9.0.pom",
+    "sha512": "77bf5eace5d2754e04fad5f766c53da697a0567902c8a1d483748abd467f846c1e698ce2ebc74e71c92041467b862462b2e483a41a4f2d9ebd5a8058e1f0e69c",
+    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.9.0",
+    "dest-filename": "plugin-1.9.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0/plugin-1.8.0.jar",
-    "sha512": "389cea14fc72f64f341b2bbc921b876590feff5636b806f2972f971c807bec306282b3cd9d694003eac988c4d418a63a1ec756118df0eebdc2832e918f16b963",
-    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0",
-    "dest-filename": "plugin-1.8.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13/gradle-kotlin-dsl-plugins-6.7.13.jar",
+    "sha512": "9214def75b181babd3d4279f9a48b50dcdb922325d530481a6fbc4b1d31a3ea31cfff17ce70d7cb23057e0793c8fa155cd64de36dec094820d4ca75810a20aac",
+    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13",
+    "dest-filename": "gradle-kotlin-dsl-plugins-6.7.13.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0/plugin-1.8.0.module",
-    "sha512": "e0741c62d068830df72a169733a9cce8a1d4876cd0586d9fc93e3ec60f3bb8291ced113dbe1474ad87707ede2904da507885ffcd5e12e20786a809b9d267f6d7",
-    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0",
-    "dest-filename": "plugin-1.8.0.module"
+    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13/gradle-kotlin-dsl-plugins-6.7.13.module",
+    "sha512": "079c44a4b6766d934ab4e803b35ed585e686270303b5d65c267ac35f9a6e45ec11e0b27ebc87f9519564ef66b80bdeadbd3fcea3eb5692e7afa7ba4455b10824",
+    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13",
+    "dest-filename": "gradle-kotlin-dsl-plugins-6.7.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0/plugin-1.8.0.pom",
-    "sha512": "8b4a36b3e2f1435bd18007abc2e10b893ea720de661338d7fecec0fdaae54263160defe844951a6a9c7e719c86712b8e8c3ca4bae69940ab278b0c606c5bc5b1",
-    "dest": "offline-repository/io/github/jwharm/flatpak-gradle-generator/plugin/1.8.0",
-    "dest-filename": "plugin-1.8.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13/gradle-kotlin-dsl-plugins-6.7.13.pom",
+    "sha512": "e2d2dc9a930471cad6ce14612732bd2010a940907e3019fca0fa41dd8753c0956c336bdaf8f402a0e2cd6fa744391d094687d8be5ef71ed4a2e4fbe00e9f3ccd",
+    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.7.13",
+    "dest-filename": "gradle-kotlin-dsl-plugins-6.7.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2/gradle-kotlin-dsl-plugins-6.5.2.jar",
-    "sha512": "82404181da00ed2320247ff0cb2a971615e07684b08c42e2b92e643bf457c1be0de94761d61e9060bd6e03b0dd3dfef196d92605685a00233b2f97efba9d1237",
-    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2",
-    "dest-filename": "gradle-kotlin-dsl-plugins-6.5.2.jar"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2/gradle-kotlin-dsl-plugins-6.5.2.module",
-    "sha512": "d175950186af583977c2fef5e153f22a5bed0a6b928180255015bd452791f3b0cdc2424bf188fce364489aa068e9b0c3c71836755205e6dcce587e1d305d9787",
-    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2",
-    "dest-filename": "gradle-kotlin-dsl-plugins-6.5.2.module"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2/gradle-kotlin-dsl-plugins-6.5.2.pom",
-    "sha512": "a516cd60128779bbd97371c9a3d360ae841393ff618f3f5236e961b46cfda03bc0e2c02af1005e16d21eb53f88abf6ddcab915af7124444d4dee4468a75d6e37",
-    "dest": "offline-repository/org/gradle/kotlin/gradle-kotlin-dsl-plugins/6.5.2",
-    "dest-filename": "gradle-kotlin-dsl-plugins-6.5.2.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/kotlin-dsl/org.gradle.kotlin.kotlin-dsl.gradle.plugin/6.5.2/org.gradle.kotlin.kotlin-dsl.gradle.plugin-6.5.2.pom",
-    "sha512": "14e0103209edea6416bcbd2c42112a30ff352024ebab701084b92ee33400c0e9b2fe890a645da55ac605243c67c8a94a4d4156ebf069e69ce3078e5b4159602c",
-    "dest": "offline-repository/org/gradle/kotlin/kotlin-dsl/org.gradle.kotlin.kotlin-dsl.gradle.plugin/6.5.2",
-    "dest-filename": "org.gradle.kotlin.kotlin-dsl.gradle.plugin-6.5.2.pom"
+    "url": "https://plugins.gradle.org/m2/org/gradle/kotlin/kotlin-dsl/org.gradle.kotlin.kotlin-dsl.gradle.plugin/6.7.13/org.gradle.kotlin.kotlin-dsl.gradle.plugin-6.7.13.pom",
+    "sha512": "623f33a4e0bfe29cb2629dde6d2321b538f53df1d15b507de983554265ec9b532adbe2aab30d903ef92e039845c935d6332c73f9fabea2308a299bf03214f4f9",
+    "dest": "offline-repository/org/gradle/kotlin/kotlin-dsl/org.gradle.kotlin.kotlin-dsl.gradle.plugin/6.7.13",
+    "dest-filename": "org.gradle.kotlin.kotlin-dsl.gradle.plugin-6.7.13.pom"
   },
   {
     "type": "file",
@@ -176,717 +155,759 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools-api/2.3.0/abi-tools-api-2.3.0.jar",
-    "sha512": "2eacffd2a1555562e897b9150f58c22e504f42cd0345619e3704118e3236e1d17df4a870dc2a4706e691f6611eefefb99fae1ea337ec1f1faf9010c8c69056f8",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools-api/2.3.0",
-    "dest-filename": "abi-tools-api-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/atomicfu/2.4.21/atomicfu-2.4.21.pom",
+    "sha512": "c16efa54c2650d6b674460fed1d21db2aaa426e944f54d02461a7fad26c5b04ceff4c2a8debd327cb2648e1e42de8fbcbf888a8ecc1864db2df83aaa5295cdc6",
+    "dest": "offline-repository/org/jetbrains/kotlin/atomicfu/2.4.21",
+    "dest-filename": "atomicfu-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools-api/2.3.0/abi-tools-api-2.3.0.pom",
-    "sha512": "3417f38cc5d3d699a6714f475e016409f8955b556784b93f05232ecd2c5007b962fd9a3028de409942f52a5350c408ed86a82721313b0a0879edd91960dfc3c9",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools-api/2.3.0",
-    "dest-filename": "abi-tools-api-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/atomicfu/2.5.0/atomicfu-2.5.0.pom",
+    "sha512": "e5ff187e9aab6bfe18e4abe1164a63d9b40495005e0e254d987941c4d8bf34f8e543a5f69f19a5bae51bb230db5ea118fa7a0c36b40ce00029f25acd17fa80b1",
+    "dest": "offline-repository/org/jetbrains/kotlin/atomicfu/2.5.0",
+    "dest-filename": "atomicfu-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools-api/2.3.20/abi-tools-api-2.3.20.jar",
-    "sha512": "36dcf572676df30396eaaa580ab3584190ccdc3a67a86926e88aca78d5f777b688735dada873e02393f1b8c62d91eb3108f413c3ff35a6576be0b86767faa926",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools-api/2.3.20",
-    "dest-filename": "abi-tools-api-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.4.21/compose-compiler-gradle-plugin-2.4.21.pom",
+    "sha512": "4389453c5fdd9f6d70af6ec8312f4540a644a84f06449a1d984a0b954a4d03e538cd4171f12869220188efc5106c97cabbb48bd99b63f0395990b98ec2942fd5",
+    "dest": "offline-repository/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.4.21",
+    "dest-filename": "compose-compiler-gradle-plugin-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools-api/2.3.20/abi-tools-api-2.3.20.pom",
-    "sha512": "8af343ee651c2580004c8d8b97115f38f5e2d49eb73fc551ecf7807a498fcb32240de04803a59f3b18e4f0e76156189d94063c035abc3c63e667fc32c33200c7",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools-api/2.3.20",
-    "dest-filename": "abi-tools-api-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.5.0/compose-compiler-gradle-plugin-2.5.0.pom",
+    "sha512": "cbc903a81d25a49c1a84191994af6a15570d5912f511587b8961ef91655910a973eaebf0cbce0b299aa2437d4bdd0eedef4474f51c88ce2c77d31d716a4e0f5f",
+    "dest": "offline-repository/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.5.0",
+    "dest-filename": "compose-compiler-gradle-plugin-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools/2.3.0/abi-tools-2.3.0.jar",
-    "sha512": "5b112f79c3dbe0b7fdecae2651cbc4617837affb889196ccecdfd7ea6b970d2da4bacfffadcb71fe2927225e1f33b7a84b2fe899c9df69de82862432721464a4",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools/2.3.0",
-    "dest-filename": "abi-tools-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21/fus-statistics-gradle-plugin-2.4.21-gradle96.jar",
+    "sha512": "09c087a5dde53e51588fd20dc8a264aeaa1d96756b19607df7d433f960c899ba5b53c9bb8821dcf01609fef417881816d3b54f5db0e463c627c341ea97ba9b4b",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21",
+    "dest-filename": "fus-statistics-gradle-plugin-2.4.21-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/abi-tools/2.3.0/abi-tools-2.3.0.pom",
-    "sha512": "cd66dac9f456f717d259a4923db7f6c313a7decbce63c1003fd18c83f3715ac7cc994872a1f16facd306cd293cb2afd9976f4a0e6cbcaafcb315cfb86334d568",
-    "dest": "offline-repository/org/jetbrains/kotlin/abi-tools/2.3.0",
-    "dest-filename": "abi-tools-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21/fus-statistics-gradle-plugin-2.4.21.module",
+    "sha512": "cb752a131c7dc9ac6f0f8cb3e70bea095882cbcdbe42ded4132351383b6f9cfb8ba3944b0729ee6ddd5b0b8e49140398033d8e4371331bef6b4b5be43cb39b7c",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21",
+    "dest-filename": "fus-statistics-gradle-plugin-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/atomicfu/2.3.0/atomicfu-2.3.0.pom",
-    "sha512": "1e2ce634ed17bca96fdffcf55b53af8a8a3a986a958d0115b52924b6f242581fd6c75ab2e9bb68536ee08d733b4378cd73140e7d6495a4389003bc0000ac6087",
-    "dest": "offline-repository/org/jetbrains/kotlin/atomicfu/2.3.0",
-    "dest-filename": "atomicfu-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21/fus-statistics-gradle-plugin-2.4.21.pom",
+    "sha512": "d38f25fdc51ec21213d2b238c9ec9afd3caa8bd6d5632f97091b83984a0b2affbda0232d796f09d83cbe5a2888a2856f066cba8a1120baf444bb10f1c35ebd52",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.4.21",
+    "dest-filename": "fus-statistics-gradle-plugin-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/atomicfu/2.3.20/atomicfu-2.3.20.pom",
-    "sha512": "5ccee85c8a3775129550126a5a3ef1cd40a315a1133bb8412ca18ea8a11c1728d6b049ef4e79bea05be9af224da3088d56b866104a94f6f14e6dcd5eb0150a91",
-    "dest": "offline-repository/org/jetbrains/kotlin/atomicfu/2.3.20",
-    "dest-filename": "atomicfu-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0/fus-statistics-gradle-plugin-2.5.0-gradle96.jar",
+    "sha512": "fb34afb15b63fa7a860c6d37ded4a8906ab154c1804025f77b44887ecb851aab1961d2151df9363bfa49e759f3cc2b70bbdfeb46028b736ab3b0c50b0be6e570",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0",
+    "dest-filename": "fus-statistics-gradle-plugin-2.5.0-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.3.0/compose-compiler-gradle-plugin-2.3.0.pom",
-    "sha512": "33cba366fed50fb0b35c01abe64ad27773c6db6d799941a7cd71bbe019f50187b87f993daf7188126d6e9a960e04e9a6d57b5421ef79dc5806abd5f98cddb8dc",
-    "dest": "offline-repository/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.3.0",
-    "dest-filename": "compose-compiler-gradle-plugin-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0/fus-statistics-gradle-plugin-2.5.0.module",
+    "sha512": "bf0e406da0ec7b3d8b0e383eb39a2b8d24f65cdd551a1d4bebe3b0c8e5bfe93dae6137797dd7e7dbdbbce2e129e84fe2552abbad79432b8c158478030e9d78f7",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0",
+    "dest-filename": "fus-statistics-gradle-plugin-2.5.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.3.20/compose-compiler-gradle-plugin-2.3.20.pom",
-    "sha512": "ea4ac1bd9dbdbbfd14f883f741740c5ece553d0f0a285638a33754d1a93b5fdb73f865f023bcd8e86a181531018974ee38cd58917cbfcc501cd8fe40817c760e",
-    "dest": "offline-repository/org/jetbrains/kotlin/compose-compiler-gradle-plugin/2.3.20",
-    "dest-filename": "compose-compiler-gradle-plugin-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0/fus-statistics-gradle-plugin-2.5.0.pom",
+    "sha512": "2a081b82dc5b8d9b1c8365304919e1bc26496edbd1ac63d8d479cb26d67a37808c36b6a3a6f6b8e34687e413690b35e004422cf067147d0436f6d0bae171d817",
+    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.5.0",
+    "dest-filename": "fus-statistics-gradle-plugin-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0/fus-statistics-gradle-plugin-2.3.0-gradle813.jar",
-    "sha512": "b98ad33462d005fd3c82fd382272bf8a7029b9ce05e2044480c779398f5e209fdc041d0afc5961dabe5c6fac64b47afc8e52152303be7725a02e16eba62dc4b4",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.0-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-allopen/2.4.21/kotlin-allopen-2.4.21.pom",
+    "sha512": "22702faa914c0324933833e6128f7f41ad420ba497a3344128ceb90710955a6eda1ea7cc3bdc75955148c3e4812d4b0c2d3fbf7d09c8618eecc9d1b5579f0a8c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-allopen/2.4.21",
+    "dest-filename": "kotlin-allopen-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0/fus-statistics-gradle-plugin-2.3.0.module",
-    "sha512": "3933a8d924a6ed4c4412b0712eb0c2590830c6547cbeb843849b7765e1212bdac82b5a83d73b72eb31e1b491e7ee739dd6e8077751aa5c0fe95c2801ea313c8a",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-allopen/2.5.0/kotlin-allopen-2.5.0.pom",
+    "sha512": "5c95cb5b96b3f6ff851f77a01136d70ece8912cd11f58eed7030d418b3c4dfb4dcfb90d47e68c39fe1b71dc26ba813dbd1f0dcce3fbfc0a83a967f219e175c2d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-allopen/2.5.0",
+    "dest-filename": "kotlin-allopen-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0/fus-statistics-gradle-plugin-2.3.0.pom",
-    "sha512": "08e6ace9c44cf6521e15ce30c89397a0048a57292ca2fbb9c328f13a6f76bfa4cafd7fdfd8e80e8d3b06d2d0140b6829861afce976de67a5108139ca97d1a970",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.0",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.4.21/kotlin-assignment-compiler-plugin-embeddable-2.4.21.jar",
+    "sha512": "9e5cbe47659a1a84b5d1c1a27cb822910df88deb1d78a24d4ece25b9c97d91d136de8c5287f4b501785326fde84f50467a0fa187b4c035f68b2c48e6e5ab5586",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.4.21",
+    "dest-filename": "kotlin-assignment-compiler-plugin-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20/fus-statistics-gradle-plugin-2.3.20-gradle813.jar",
-    "sha512": "c1d75ae4fdde35d92f321fb1f55390f10138af847f4186e259f47b5795643df17f15ad5529dd24997ffca08b3a3ec34d7f84e2495b91956a8329cf2f29398251",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.20-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.4.21/kotlin-assignment-compiler-plugin-embeddable-2.4.21.pom",
+    "sha512": "e649dc8e94348bdd39075666f66cd3c22118a4aa58540e1e34f33acf01a8c9630dd1f8a6839eeb0f4f5dff1b920103cb7308f98fa5078355dca624a520901fc3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.4.21",
+    "dest-filename": "kotlin-assignment-compiler-plugin-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20/fus-statistics-gradle-plugin-2.3.20.module",
-    "sha512": "4d2ab54730990b6a52735b7b40288e76379ce272a395c05ebfeb54f1bcac230c12eb97f62302a6d802c99df44f64d6bea0a8eaa26bf611bfb147ab75976a6a0d",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.20.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.4.21/kotlin-assignment-2.4.21-gradle96.jar",
+    "sha512": "da8866293aaa5214df40c756037e8d6b862028855f1dc6a67067c3b3d50504184e2ca4dd02a82221aebd449ba9f3eab205e18a90e2b7f1a73d184c8d1c5296a7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.4.21",
+    "dest-filename": "kotlin-assignment-2.4.21-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20/fus-statistics-gradle-plugin-2.3.20.pom",
-    "sha512": "1fdb5c0866e7008ef77541bf1f0d94a23d23c9bb955b95a298116e6bed13775c195e73c52b3a9c1c83a952195e69797bbea2d55e5d4cad9c93674732bab967b5",
-    "dest": "offline-repository/org/jetbrains/kotlin/fus-statistics-gradle-plugin/2.3.20",
-    "dest-filename": "fus-statistics-gradle-plugin-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.4.21/kotlin-assignment-2.4.21.module",
+    "sha512": "b68545958d381ff60ec57f12346c21a86197b019a328cbae04ac9af70a748dbdbf7f863b34b3037974d3112868da09c90ec0e8f9ae3685fef83ec8197f3ff34b",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.4.21",
+    "dest-filename": "kotlin-assignment-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-allopen/2.3.0/kotlin-allopen-2.3.0.pom",
-    "sha512": "b5c1fc78e9ce0eb08deb28990463cf74ebbf6548e70c29fe333f238be2cff20f6077286eb6cccd57938a7ab227e8ec1b36702843328c425656f55880271df4e8",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-allopen/2.3.0",
-    "dest-filename": "kotlin-allopen-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.4.21/kotlin-assignment-2.4.21.pom",
+    "sha512": "c6c0c586e56cce238fe7b6ff1f7212e8e2039c6163ecaa9b7c28cca3a226dc77f111b27a743c860a680d2838098fde2ee34e205af7caf2e34ae32ec34a214004",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.4.21",
+    "dest-filename": "kotlin-assignment-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-allopen/2.3.20/kotlin-allopen-2.3.20.pom",
-    "sha512": "97026b5d9f1effab0d0328d437959d6faec365a4a6bfff40e49c4a87259a6ff984b3d279d17f9401e9293a287f5ef5b098474475c10d11cec1ca3a5d3b334b5d",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-allopen/2.3.20",
-    "dest-filename": "kotlin-allopen-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.5.0/kotlin-assignment-2.5.0.pom",
+    "sha512": "7af0699c4716bcabe3fbdf69b6057d8428412191b94bf5b3b1a213325f8386b0157e31b4df651fd9bd1e226e188dffbca4dd72ddd050beeed5d00ff778d5e8ea",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.5.0",
+    "dest-filename": "kotlin-assignment-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.3.0/kotlin-assignment-compiler-plugin-embeddable-2.3.0.jar",
-    "sha512": "dd00f0a5dfc5e2ae7d8d1d03883e863c9c2136d5b6c07f6c7bbc21191dc35fc6c90b6bb8ab8dc74478ad9dd9e78d93866886ec9cb0326755831f2bcb990e60cc",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.3.0",
-    "dest-filename": "kotlin-assignment-compiler-plugin-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.4.21/kotlin-build-statistics-2.4.21.jar",
+    "sha512": "511e0edce2a394e8a14bcaa298cbbb9249348e508b4da369f225d58f12be31e8bf2edef03b223b90ddf0e89e23c28fc654cfdf18f1f1f5d6608d11b2de153d59",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.4.21",
+    "dest-filename": "kotlin-build-statistics-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.3.0/kotlin-assignment-compiler-plugin-embeddable-2.3.0.pom",
-    "sha512": "bdb4b085cb64653f1855b5d2f85d60dfe4d4b43bfeb04f76ec3d46e8277aa0dc00f9422d6b90fa317ccc3ecd3025659bdac1badc26f8ff4149c111d0e3fe5044",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment-compiler-plugin-embeddable/2.3.0",
-    "dest-filename": "kotlin-assignment-compiler-plugin-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.4.21/kotlin-build-statistics-2.4.21.pom",
+    "sha512": "e89ccf2bafb8030129db37393391f4eb070d77572b7c1177961266d7081186fa49be3f1afa4c2a4d33525f17b24586e1f34076f3a11fbac568ebd28fbbc51861",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.4.21",
+    "dest-filename": "kotlin-build-statistics-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.3.0/kotlin-assignment-2.3.0-gradle813.jar",
-    "sha512": "a0f09594bc931bf5422f86c86defdb478caf277815510f051b065c90fbb496ac7a09780f824cec46e08827c31220fa9da2924bf90b837b3ae591a7a81b0f2bc1",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.3.0",
-    "dest-filename": "kotlin-assignment-2.3.0-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.5.0/kotlin-build-statistics-2.5.0.jar",
+    "sha512": "77c4dc8d15dd21df7d1d8fd10da720c1cb1ddeec34b342d1cd70e3b97a538c88aefd1cdbb12019f491b831a9c50fa890d8ec4f204347e21190a56df8da2172aa",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.5.0",
+    "dest-filename": "kotlin-build-statistics-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.3.0/kotlin-assignment-2.3.0.module",
-    "sha512": "4d1eaf9f9eec3060477e0f28316b10717341cce241d0bdf7f43c1d246d01a1e98d476a8b8ce9f44932aa86595b2ce9dc43cb84cbdf04c1f17f37f3fd0a88ac60",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.3.0",
-    "dest-filename": "kotlin-assignment-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.5.0/kotlin-build-statistics-2.5.0.pom",
+    "sha512": "3d82bade74380986a10d2e904325e71c807aa9e916550da62e8dee2557459f7e90847f3731e801ca6a1229dcfbf0713e3704331c5efb500ccfe7bad5022821ac",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.5.0",
+    "dest-filename": "kotlin-build-statistics-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.3.0/kotlin-assignment-2.3.0.pom",
-    "sha512": "a8e0a2962a82e20a091fec61fa2a6bad641bf675fe36ec6c04e4102b13022d2e7b15ee83e613a0e3c7513c94aa096aeda843b0d14a696e359a0c8db5d7856b00",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.3.0",
-    "dest-filename": "kotlin-assignment-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.0/kotlin-build-tools-api-2.4.0.jar",
+    "sha512": "e78eed46c18fce4a193aecb91930d08ddfb0e0f7c09ee89f4cea95ca3717555e6e2ce027ee6a8cc17ddc00e147bf890e21b5cdecc91e4a814e829753c5ddc440",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.0",
+    "dest-filename": "kotlin-build-tools-api-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-assignment/2.3.20/kotlin-assignment-2.3.20.pom",
-    "sha512": "10b404aa688552f8fcdcf4db5133f37db365ffdf6c48d94e8cee37159f10e56f4c0fc8f99590f8154ba4abcb80239541ec04b93695bdb6b437e0186cd78e39a8",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-assignment/2.3.20",
-    "dest-filename": "kotlin-assignment-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.0/kotlin-build-tools-api-2.4.0.pom",
+    "sha512": "7f7f82143e51c30ca822cfa058195174c9e908f1390492461f6fa18442632f572059271ed441e22af914efd86c05700b21faacc0a5823959623b869a027273b1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.0",
+    "dest-filename": "kotlin-build-tools-api-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.3.0/kotlin-build-statistics-2.3.0.jar",
-    "sha512": "5c1bd0c8813bbb44ada6967549e72d2b9a96629f282b3ff704885d2fca883e44ecff1da279bbb128c97595d13db44545ff18c9976fb99dcf0879153d4fd3b716",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.3.0",
-    "dest-filename": "kotlin-build-statistics-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.21/kotlin-build-tools-api-2.4.21.jar",
+    "sha512": "ce90464efa7c51f5b13074ab0e3480e4015dc6ec39a47013b47a13db097d5cc093d2373b823233b334e32edbe161043c65c900dfa6ed219bd3df1a380509be57",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.21",
+    "dest-filename": "kotlin-build-tools-api-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.3.0/kotlin-build-statistics-2.3.0.pom",
-    "sha512": "7ce561e7d27fa0022d81d1a956da0d9b14d2535d543c34bc5ac18f04e0f5b83503a074bbc0e1ab298df3dcb8136798b572b893ce860b31b861d418e4cb8c33b4",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.3.0",
-    "dest-filename": "kotlin-build-statistics-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.21/kotlin-build-tools-api-2.4.21.pom",
+    "sha512": "a97f7e61a838f11160e290e52c91fe54d38b3a1040b07004c59728a0e12803502df89227affe9fe682caf1e7a8c0bd0c0d4dfd3bef1d6efc2643b2c7e433d1f0",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.21",
+    "dest-filename": "kotlin-build-tools-api-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.3.20/kotlin-build-statistics-2.3.20.jar",
-    "sha512": "c33d73fa8f688138802564a4ea3ddef4d8c1111d26734a86219f00260e380952c58fa609bee2e8be342f89b83465fdf31104920d404a00d91353836842f41673",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.3.20",
-    "dest-filename": "kotlin-build-statistics-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.5.0/kotlin-build-tools-api-2.5.0.jar",
+    "sha512": "b71d48cc4f15f01853a30bb623ab9e2088254fd0a319a94f42f8ba81216b8ee16b430080b233049d464d1393534714730787f72b29c1d9ab4cf0672dbbaf019c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.5.0",
+    "dest-filename": "kotlin-build-tools-api-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-statistics/2.3.20/kotlin-build-statistics-2.3.20.pom",
-    "sha512": "35b144243d5e1eb3d12339a6fd6459e74056129bbe53c53b75f32125a3ac3b226c696888e4342185db7e32b153c696e13c8f56c93a264e27d88e1e4cdb3a824c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-statistics/2.3.20",
-    "dest-filename": "kotlin-build-statistics-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.5.0/kotlin-build-tools-api-2.5.0.pom",
+    "sha512": "c91aea1f89618e6c357512f062cc424a571e4638747106658cfd38bc495953b76eca45aeed140d168256e9dcc2c19f60d19487704c373bd4711a601829230a82",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.5.0",
+    "dest-filename": "kotlin-build-tools-api-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.0/kotlin-build-tools-api-2.3.0.jar",
-    "sha512": "e6ab7cdb3d762ea101fb5469bb58c3b946289721b8c24b5bcdf5e728d9d5b5a58381cf8a0d61c8419e50ec764dd35597a3611b4fe843b2059a385b802695d7d5",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.0",
-    "dest-filename": "kotlin-build-tools-api-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-compat/2.4.21/kotlin-build-tools-compat-2.4.21.jar",
+    "sha512": "e23f3f7e1f78c5d022a433655e0418c74e5f6a1e4b718190d5615774caedda51a59dc18de8d99d4d86e28d9626ec239f3b54c3d11549611899c8e751cf37898b",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-compat/2.4.21",
+    "dest-filename": "kotlin-build-tools-compat-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.0/kotlin-build-tools-api-2.3.0.pom",
-    "sha512": "9630756f66195f855d72f7afb14700fc2724ecdc199418ea1c0b91ddf746c9bada7b5f5e848e75d2014f3b15018c4707e105c3df5459fe286d1b517e83c86a6a",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.0",
-    "dest-filename": "kotlin-build-tools-api-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-compat/2.4.21/kotlin-build-tools-compat-2.4.21.pom",
+    "sha512": "01958b1725c9fb853d84fc0960ad7b47994556565409653ec0386ffd8fdafe157404f19229278d1b64176920e6663a0f4884dd13b07e4b1ee363410cecdb4fd3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-compat/2.4.21",
+    "dest-filename": "kotlin-build-tools-compat-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.20/kotlin-build-tools-api-2.3.20.jar",
-    "sha512": "728237a6259d8a0f0e1cb0a49c67520159a885fd5d1586892f1322c2d69acc319dc29d27f085267752576c222446575a6f572200654cb95c371a4530b7276cd0",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.20",
-    "dest-filename": "kotlin-build-tools-api-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.0/kotlin-build-tools-cri-impl-2.4.0.jar",
+    "sha512": "40846dc3a50e03dfe114b5732f75aae16c8be6646dab98347ab3cb2d7da9b2e5426c49e11f036e5530d5bc9778e31d4bd60ccb95060e390d45932ee958afc435",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.0",
+    "dest-filename": "kotlin-build-tools-cri-impl-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.20/kotlin-build-tools-api-2.3.20.pom",
-    "sha512": "4d8a6d3539a8f40da3658d7b9f13fecc3d62106c164dcabd154f5048c2d405ac05a4b2603c4c5768a8fb4438164ec5e66d31ff57efc0319865b999d46a18d3ae",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-api/2.3.20",
-    "dest-filename": "kotlin-build-tools-api-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.0/kotlin-build-tools-cri-impl-2.4.0.pom",
+    "sha512": "cf0ebfefd6f113db34b714eff40aac00e0e2046d8f423e18e787db2afd7c77f1d23d31be7185aa88fb86a48811663ae224f95225b2a93266e0fc42d00fb7b0c2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.0",
+    "dest-filename": "kotlin-build-tools-cri-impl-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-compat/2.3.0/kotlin-build-tools-compat-2.3.0.jar",
-    "sha512": "1148225dab7329969dd4062cf7523ff01494cd388ccfaee145f512f87c488183007822f177af3dba1cddb03305487efeae43c2385659c0cc2573da45d760cafa",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-compat/2.3.0",
-    "dest-filename": "kotlin-build-tools-compat-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.21/kotlin-build-tools-cri-impl-2.4.21.jar",
+    "sha512": "b46b4f383f043c4ed59d4744b9d1b93c6227f2be15a63384b619f09c56280262418d04af5cc14814e461a88d72cb5901421f5c69e37105f0b1046bea656bdd22",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.21",
+    "dest-filename": "kotlin-build-tools-cri-impl-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-compat/2.3.0/kotlin-build-tools-compat-2.3.0.pom",
-    "sha512": "45267db21f75dead562eafaf2503b42a9a9476c7994dae97afc662e18d521742a3a73b4105e8a6e539e8a0f68ce1589ddf7184c0fde111eafc8285c30e749cfb",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-compat/2.3.0",
-    "dest-filename": "kotlin-build-tools-compat-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.21/kotlin-build-tools-cri-impl-2.4.21.pom",
+    "sha512": "71ab11b48a2737233cbd28a90894d33bea8924a73a97c66b87ae0e7a094154cd4b88e2e908f3a3788f91b7d51b86dee5a93ca7e4111f7f6a5115c17a28dc9c98",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-cri-impl/2.4.21",
+    "dest-filename": "kotlin-build-tools-cri-impl-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.3.0/kotlin-build-tools-impl-2.3.0.jar",
-    "sha512": "825056f96906c6c5e0ba1c4dc7369e4208c2de867d4a418a6e0224bba236115ffd4a19fd7058f3558fb2841a00b2620d76d41eae5be35275a9ad064ae95812bf",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.3.0",
-    "dest-filename": "kotlin-build-tools-impl-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.0/kotlin-build-tools-impl-2.4.0.jar",
+    "sha512": "6604d3b797056bf8ef3717de35ed6ab8c37682309516ecef6088a38ed3554df28a925ead642e9b699d07ed5efad60f7040900e434fc1db8e7bfaa5c32b9373e5",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.0",
+    "dest-filename": "kotlin-build-tools-impl-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.3.0/kotlin-build-tools-impl-2.3.0.pom",
-    "sha512": "c614baab70c0936382d690830d5916aadd06c38e534ac93283d498d9c7765252e9e85adce982bf1d7a1d7d9d49399fabb7c7c48b8d349d086746dbdfe82b3268",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.3.0",
-    "dest-filename": "kotlin-build-tools-impl-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.0/kotlin-build-tools-impl-2.4.0.pom",
+    "sha512": "2fd3f6b9aad327f7adc4203972171b4dd80b5ef0af1ced7a9dba787f59edc10ea41734260a307cb063f58d19a2638306b96863504003d2cd176b450102b8678e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.0",
+    "dest-filename": "kotlin-build-tools-impl-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.3.0/kotlin-compiler-embeddable-2.3.0.jar",
-    "sha512": "7fee82ea8c74a14531f176b4836f0c42a80032271750b95ec2970bcc6de5b7669fd09e27c9bc6bac31a73d4ab6b460a307092981aa5501267c6c077b11bcc0be",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.3.0",
-    "dest-filename": "kotlin-compiler-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.21/kotlin-build-tools-impl-2.4.21.jar",
+    "sha512": "b0edacbf56ca6047f24bd4037897df6b4a0550a707feaeea3ed9483e68adb3e5f50f77755f460e4813c4dd81960f6197cb5bdb4a3093a161d3cb52f71562c9b9",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.21",
+    "dest-filename": "kotlin-build-tools-impl-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.3.0/kotlin-compiler-embeddable-2.3.0.pom",
-    "sha512": "4295dba018e64a81ae67e73a5da09b33b6fca9da0e64790c797d6700ffbf8665efb307886a591f3ff2a558ea276df3d478b7735bcc9e1daf2a14065c26d0b82c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.3.0",
-    "dest-filename": "kotlin-compiler-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.21/kotlin-build-tools-impl-2.4.21.pom",
+    "sha512": "fafe857946c862c5a71923d2fa0de46a30a0ec1f5ba4b49a6562863d5a72dd830fcf51590292a58f6eb4b496beffdeffb1bd82b59a7c02024447e9c7ae8326db",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-build-tools-impl/2.4.21",
+    "dest-filename": "kotlin-build-tools-impl-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.0/kotlin-compiler-runner-2.3.0.jar",
-    "sha512": "300ee10871ef0b6c6774c5b40347efa1804b2363abb8f10902f1c618f153e5158e2d6a34c284695c148b41d09861a8843ab1413a47395baf0836288c32b4f4ec",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.0",
-    "dest-filename": "kotlin-compiler-runner-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.0/kotlin-compiler-embeddable-2.4.0.jar",
+    "sha512": "28cd52ea0df2fe34bc30516106d522a331c13dfab05458954e49f4a4430cb6292586282fbd0d278b17ec0ce97dc866691c10359506b6ebc9a53f0db8247c3d87",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.0",
+    "dest-filename": "kotlin-compiler-embeddable-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.0/kotlin-compiler-runner-2.3.0.pom",
-    "sha512": "51263e32560594076f0ddbafa6455b2196f455a5e05d0d77e9e670e1e88203fc5c41f2b6b49c1be7b94c60beadad3360358b6e0e3e6b6725ac4b785711033f24",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.0",
-    "dest-filename": "kotlin-compiler-runner-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.0/kotlin-compiler-embeddable-2.4.0.pom",
+    "sha512": "6d35085a15b81fca006037aeab0c03cd54b421f02bcf5ba10fb5b2df2cd2915a590b3fa09668100446f8c7662e2fd01cf19c8c9a4534d3db35def2e9f799361a",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.0",
+    "dest-filename": "kotlin-compiler-embeddable-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.20/kotlin-compiler-runner-2.3.20.jar",
-    "sha512": "fb248d43317b0b5e2e08bfb992a23f63410ec786efac6abb5a7507e374a65dceb5fca5fdd41c94149ff3a892cccd1c4e1d2cd8a18fd7fb9f5ce880498047de13",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.20",
-    "dest-filename": "kotlin-compiler-runner-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.21/kotlin-compiler-embeddable-2.4.21.jar",
+    "sha512": "fe0660b4f491ec0f160036fff77e3ea2080bc1b4d0e7e3a5f1e193107da8b58a784d4658c8dbf6384cceabf53f541c5ae5a5369a99773363e66c26e80e237bfd",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.21",
+    "dest-filename": "kotlin-compiler-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.20/kotlin-compiler-runner-2.3.20.pom",
-    "sha512": "80883b0ea6c047d03f77bfc0bf080dfc16ca62dd084672b7cd304e62d4ddd2c8b2dc5c0f2de75191c01de146e7854e0262bcfb4fc3abeb3b9bd10676788463e2",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.3.20",
-    "dest-filename": "kotlin-compiler-runner-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.21/kotlin-compiler-embeddable-2.4.21.pom",
+    "sha512": "04c4f6035c0c545bd560327f38ab777241bb3456a9d3af36ac16b7666e75eefd67a9194037f897a86382116ba31536b6629c538db0833fda43edd674cb03235c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.21",
+    "dest-filename": "kotlin-compiler-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.3.0/kotlin-daemon-client-2.3.0.jar",
-    "sha512": "fccee49d083a87e37ae547030e0d6d3dac7bc5e27104a442a21e1588094b55ea3e1335339b36df1e8b6bd9d371ab4d1bf2514c8baf94c0323fe3a741da4ccdaa",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.3.0",
-    "dest-filename": "kotlin-daemon-client-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.0/kotlin-compiler-runner-2.4.0.jar",
+    "sha512": "3edc036410548e3b1a564ae73e615376c275338a2a3355c4827a9d9d60855ad8fdab01bd0a7bcb85fcc51e961f0a1d0599f575e96b20aab9c40a36b0a5e7bc35",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.0",
+    "dest-filename": "kotlin-compiler-runner-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.3.0/kotlin-daemon-client-2.3.0.pom",
-    "sha512": "3aa6987195d5ac23f8a840b214265b3db371b66f99b3341c7f13b1d1fde0a209e97425cfac648c7751dd084f2039eb41f0536eca37672759cf219547738d8e47",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.3.0",
-    "dest-filename": "kotlin-daemon-client-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.0/kotlin-compiler-runner-2.4.0.pom",
+    "sha512": "31317e97d25a621b562e72819179a80853a62c528d7a01f79bda898a57524370dd725a5a6f0b770e5116f9a3d26593807382e5d7700fb931c0747a438503d1b6",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.0",
+    "dest-filename": "kotlin-compiler-runner-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.3.20/kotlin-daemon-client-2.3.20.jar",
-    "sha512": "89422fa79465f1968664b62fa386e1cbdc3419a06041becc63176b8aba277f6dcf6b38d9522335406f8840b4f0cab6f75bca9728a43e63b8ec5f533a3718e66e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.3.20",
-    "dest-filename": "kotlin-daemon-client-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.21/kotlin-compiler-runner-2.4.21.jar",
+    "sha512": "b25dddc08344ac029f8749c6c7113dc070db623f0e1826587b5ee0f9d097504c61909a7a26ff181ec72b47597e7d62b50be38c9068e7852a911a366712eb327d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.21",
+    "dest-filename": "kotlin-compiler-runner-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.3.20/kotlin-daemon-client-2.3.20.pom",
-    "sha512": "ef66255d89235afe3d1d0cc2728c3adf60be703a6415d4d9ba30e48a9820bfa2e47433425dfd6e4c9b68a841ee86d6dd7b1b81e2957b3fc75bf09b502927477f",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.3.20",
-    "dest-filename": "kotlin-daemon-client-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.21/kotlin-compiler-runner-2.4.21.pom",
+    "sha512": "829b0f8542b89b3acf177bedfd827352e95dc31223c03c288b8b2c29ea70c1cd2cd8865d639cb336863a71508260f53f808ffee89d3cb4abe18bcbeceff88cbc",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.4.21",
+    "dest-filename": "kotlin-compiler-runner-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.3.0/kotlin-daemon-embeddable-2.3.0.jar",
-    "sha512": "984f8d294ac8ee0033578689965b7f9c4618680f63e9f97b8f9ee8084d17740c7fcae521ffafe0bcd9bacdab9dcfd04864a26a10ad02787c818a129c41bfee0c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.3.0",
-    "dest-filename": "kotlin-daemon-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.5.0/kotlin-compiler-runner-2.5.0.jar",
+    "sha512": "4b725dfb4b525d8fd5be29da9f44633e3600308c1646344021c49f8a15648d9b53b3f4933863df2d941d839361a9f04f4668909d5e9c9b7da3aeef20cedcdc72",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.5.0",
+    "dest-filename": "kotlin-compiler-runner-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.3.0/kotlin-daemon-embeddable-2.3.0.pom",
-    "sha512": "a128a2261512294ca298e617f960636181cfcc599f6d754e204bbfd37ba3cedaf64f9010262c429decf03600a21d212a6e1867b3803ade7a5cc7e399be0588ee",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.3.0",
-    "dest-filename": "kotlin-daemon-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-compiler-runner/2.5.0/kotlin-compiler-runner-2.5.0.pom",
+    "sha512": "7a7dd8f208d49680a435b5f6a0a0b32dcde57c1347614a757ec9d231ddc0b5aa42a2ce5e2e8307de64fdb0692d5eb5f003fb36ddc88c5bfb61ed0f754061ad3b",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-compiler-runner/2.5.0",
+    "dest-filename": "kotlin-compiler-runner-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-dataframe/2.3.0/kotlin-dataframe-2.3.0.pom",
-    "sha512": "4e762ef987274fbacdbe234d6707dcd4cee624aa55783d39dac92d5de0ac60e6f7a56f761c72c871bc56b66a7df82ca7cab0c191c7e9aea71a57329b0ac5d554",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-dataframe/2.3.0",
-    "dest-filename": "kotlin-dataframe-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.4.0/kotlin-daemon-client-2.4.0.jar",
+    "sha512": "46aaba5a5e260031cb88615e627e487f103595b62d0dbce0990e38abc3830318006ca35a18fb052c6cfad0c1971c0c4b68c001d4e651982d1d740e4eac53d349",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.4.0",
+    "dest-filename": "kotlin-daemon-client-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-dataframe/2.3.20/kotlin-dataframe-2.3.20.pom",
-    "sha512": "dacf8d1942c4e1671409149f3fc70c031449ded9dadb07b406c0739356183a69e395ef68a6374fa2f531c03ca6f0dbc48f9712f92063c06cdd9f66506c9d0c2c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-dataframe/2.3.20",
-    "dest-filename": "kotlin-dataframe-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.4.0/kotlin-daemon-client-2.4.0.pom",
+    "sha512": "e732183118c1ede809fe642466e84d4e5d171b209d25a0b50ec8ef85f144e160bb4b83da94f6faeada6d1a8de380174350ac8202ca143ae630890a4bd3123f08",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.4.0",
+    "dest-filename": "kotlin-daemon-client-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.3.0/kotlin-gradle-ecosystem-plugin-2.3.0.pom",
-    "sha512": "a517b3a8637a90e1bc320ca48cd2c67621a9ac358a8aed03133e4e43d69f2988f016d138f58a553b1b41f02403abe2a2507545fdbdb0d0819194eb6457879867",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.3.0",
-    "dest-filename": "kotlin-gradle-ecosystem-plugin-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.4.21/kotlin-daemon-client-2.4.21.jar",
+    "sha512": "bcbfb70a8e8e2d90f78298eb2c9350cfa6c488b6952a952ddaa53a8af58bffef2d3124ff2484fa38429ccf2147b9f67f28612bd85abc80115ea154d4e87d102e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.4.21",
+    "dest-filename": "kotlin-daemon-client-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.3.20/kotlin-gradle-ecosystem-plugin-2.3.20.pom",
-    "sha512": "b7e503ef9e7889f2ed174dfb04d93a7a97ec6cda51856c14252b2cdd2de2d8b6748a2041cbb8805222bfee5a5b4e2def90cd41b6cbe2ae7ff624e6ae29bb5203",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.3.20",
-    "dest-filename": "kotlin-gradle-ecosystem-plugin-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.4.21/kotlin-daemon-client-2.4.21.pom",
+    "sha512": "72cda3f335180c260d4b4fc1da1fef41f43d5201f9455315b6d7599c185df4a5c8ade637ed5e3ce2f047be808379f78a87c4266fa27d61dc8ec426f2a309e301",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.4.21",
+    "dest-filename": "kotlin-daemon-client-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.0/kotlin-gradle-plugin-annotations-2.3.0.jar",
-    "sha512": "443a4225c0c3d35f11db20f1a9696551acae0730489a66c5c81b6e8e4c28a845b61f1186a49a1c01f9345639670f6fb5a83252874e6c1c2b570ca90f145f5cb1",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-annotations-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.5.0/kotlin-daemon-client-2.5.0.jar",
+    "sha512": "558d31e44ec71ff5aea02fbd2f1c5b22970e0f8d114050f20cf76c79da0f44fe6ba367958b1422029709563d477809b875d0318c1eb21f3441e2c17769d6e799",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.5.0",
+    "dest-filename": "kotlin-daemon-client-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.0/kotlin-gradle-plugin-annotations-2.3.0.pom",
-    "sha512": "102fe63b982e99b63d70062df2b2d5dbfee5903e73e2f336f5eb480d5fe2c5ed503eec3fc9c2976c57f8e35488ea0bf5553ee15191eac43e296cb6c80a84d014",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-annotations-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-client/2.5.0/kotlin-daemon-client-2.5.0.pom",
+    "sha512": "1cc34cd4565b6b05588e4fcb8af37ffb8da680006d09076626c9ec48a0aafb87eb2869293ce6cbb76dffff3d68d7206a12da089f57465ad3abca7b987c0ef7cd",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-client/2.5.0",
+    "dest-filename": "kotlin-daemon-client-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.20/kotlin-gradle-plugin-annotations-2.3.20.jar",
-    "sha512": "df143063f07e10b7417452f05c213372f3dc025528b8f3bb6714eefb53af80741813299d6f7680951e782ec54b193f0db5bb4ad8d37404a9e3f74e870d2ed6bd",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-annotations-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.0/kotlin-daemon-embeddable-2.4.0.jar",
+    "sha512": "f3f3c7a3256d19928b7edf41061c34a0d0242c664b5ca9547ba45f7940ff15a7d146c065aa436ee302e7a9e0cc3376cd88575ec9bf343b45b100cfded8cd4753",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.0",
+    "dest-filename": "kotlin-daemon-embeddable-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.20/kotlin-gradle-plugin-annotations-2.3.20.pom",
-    "sha512": "db3b7e43e9da65b416ffb23257734e4045fc818a8be06ce59b53ca76108816d72afab8f2ec82c0e0806124c7cc0b3a5823877982c1025df0c327332a815e5556",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-annotations-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.0/kotlin-daemon-embeddable-2.4.0.pom",
+    "sha512": "6846846d6eabb0ba30944477c900f668dab4c302f11d4d4b06619b5dd517a94c185d27b3e77424ced6a309fd08c94eacd8eff505e4044340b8ade3891b5985bb",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.0",
+    "dest-filename": "kotlin-daemon-embeddable-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0/kotlin-gradle-plugin-api-2.3.0-gradle813.jar",
-    "sha512": "3595c441805d0b3c3eb0efa06fcd9f641c691b6faf7de272edfe3f651863818f853e4251d63c3b4ad1d303b068940edf9fcac026f7ac2827aa42102895dd5009",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.0-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.21/kotlin-daemon-embeddable-2.4.21.jar",
+    "sha512": "2183ba9b7dd99fda8cf45f20d9ff2e15b9304e48fe0af78f7575a1e4661c6a1ab5235b966b146d5d61c4d8d76962e2da892201eb37133675fa1ff9f420c1d47d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.21",
+    "dest-filename": "kotlin-daemon-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0/kotlin-gradle-plugin-api-2.3.0.module",
-    "sha512": "f7cc0da8cf42431f179d4fc713194645a74e8b71722e09c560450d6df3895fd70bac986aa24731ee62b43e02a99a6d172b41dce0b03b1378ef358d78d3d1763a",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.21/kotlin-daemon-embeddable-2.4.21.pom",
+    "sha512": "f238d770a4d0302f94aa5022d1f5f824d6200d795728a5d7382ab26eb854bf5fcb8b460b4010a8f20b9636135ddd55b3a70825345c59dd19e67e672bd7d19219",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.21",
+    "dest-filename": "kotlin-daemon-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0/kotlin-gradle-plugin-api-2.3.0.pom",
-    "sha512": "ab7da93207ce8e7454b15cba93a32aa4d2615f423595b64f9f9b7449d7078dbdaa2c9cf11f8bea162ed94cb22bd9d31827c8a9b71dde4b4e42afe105b1fd20ad",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-dataframe/2.4.21/kotlin-dataframe-2.4.21.pom",
+    "sha512": "0c11de8f1918d3983c757895013ff196e3cf06ee3757b9d38e8050e86c6b784238c72c7c18ea302b7202ab088215a59819d4fee8f5fa7a6c39f2e8db3467412e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-dataframe/2.4.21",
+    "dest-filename": "kotlin-dataframe-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20/kotlin-gradle-plugin-api-2.3.20-gradle813.jar",
-    "sha512": "9194f55352a14f90a58e83582835d91eb8617d989009bce0b6ef40496a867055aeddc3b96940b330e7940072361c5b7fb9de3076d8c5fa9ea308331be3f2b537",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.20-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-dataframe/2.5.0/kotlin-dataframe-2.5.0.pom",
+    "sha512": "2d059d5b0b3bf77d89fef197a27ba851c08da9af6e406ec6ea520bd6620b997a53326b003bba870bf6bfd95b7d9ec5659d886526af37e8004cb1b746a07f2ce6",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-dataframe/2.5.0",
+    "dest-filename": "kotlin-dataframe-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20/kotlin-gradle-plugin-api-2.3.20.module",
-    "sha512": "feaf16455cc99bf50c52cac6a679f8a9d8d48ab9642cfac1a83ba0049151b8d4a37decda8cc22a636b41f26e6d60076b80bf451b84b811a1ed06940d0f0401db",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.20.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.4.21/kotlin-gradle-ecosystem-plugin-2.4.21.pom",
+    "sha512": "5bc5351c652a2090f0c1f7462907a2ff1e2b3876b25e76a130209d90e7ef18348b7650e296f1bbdcc4d5be18e9840cfbb5aa1691d7e7d0e188411634876ac7e2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.4.21",
+    "dest-filename": "kotlin-gradle-ecosystem-plugin-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20/kotlin-gradle-plugin-api-2.3.20.pom",
-    "sha512": "dba9b186f57f6108c19dcd92a3faca698e331d2c033fea4371726e7c9602240b60bdcf6b1dda17bf6d27b6cf31cb7bbaaf0c21c003046c13600d96d73fc32929",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-api-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.5.0/kotlin-gradle-ecosystem-plugin-2.5.0.pom",
+    "sha512": "5727f61345d67af7c1d43ba01e2407a613a08d343cea6f55a990724f9fee9b0d59b48fbbf29f4c6b4b64bd1de71f5a8dd2814a66e301aa668baf1c9da1c86588",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-ecosystem-plugin/2.5.0",
+    "dest-filename": "kotlin-gradle-ecosystem-plugin-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.0/kotlin-gradle-plugin-idea-proto-2.3.0.jar",
-    "sha512": "2083e686090664ca793936f91940db75171aa275584db1823afb9fb46b1380e0b004b17b0d64b4a615ad8d3d910531c13b704dd4a97734c7527fa8c7d75fce32",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.4.21/kotlin-gradle-plugin-annotations-2.4.21.jar",
+    "sha512": "a9bfad7de81a011cd80c697911e48224aa31a92d18cf860bbaf4c323ace8876b948eeac6bbeb144eb8d8f5063580f51084625eba53d2aab7159a140500bca1aa",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-annotations-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.0/kotlin-gradle-plugin-idea-proto-2.3.0.pom",
-    "sha512": "2ef6a2fdd67e11755a06cc17dc7e6ee9e024d50e6477efd9731076fc882bbdd38f66d7c21ec199d424e686151bc8517440fd1c8896c9a3bc7ee117b5c9e8fcad",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.4.21/kotlin-gradle-plugin-annotations-2.4.21.pom",
+    "sha512": "b020c39726be7621eca1b6d5ee51d44b1cb29639fa96ee917460fc8e838c8b937e101a6e61b11feea2a9a7ba73c987e8ff5263b42c2d67ad2394cef659575dc2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-annotations-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.20/kotlin-gradle-plugin-idea-proto-2.3.20.jar",
-    "sha512": "2ff3145f99e73fde47d699cb4e46d0dd6f5438a164aa074e967500e368a977a00fb00983abbcb9756a48e93d8a476b5c49e4b849bb5a87fcd66e508a182f183e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.5.0/kotlin-gradle-plugin-annotations-2.5.0.jar",
+    "sha512": "3919de978c211d75642772408aa9a575bf0d4573fa0bed60c99cad5b3a0ec4cba36acc8402db112adea4e10e8ca23ee73957e8f12602b9370cf9d02318f4490d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-annotations-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.20/kotlin-gradle-plugin-idea-proto-2.3.20.pom",
-    "sha512": "2247b27d79c3f3c098c39259e0314bb3ba14a6473b149efba16c4ce073fe47182851f9e810c34878dd0838e4d29b1a279b526e422097164de97a9bed56455280",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.5.0/kotlin-gradle-plugin-annotations-2.5.0.pom",
+    "sha512": "7d3f5a41c37339c7b209a19b74c93e6c8199ef560cdd5ea6558cf36c7f3c92f368ca49a08fd4e1a0773bfdd21e80bd46b5ee51f7b66b749b651ff6e33aac5ab2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-annotations-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0/kotlin-gradle-plugin-idea-2.3.0.jar",
-    "sha512": "82a20b477b6105fa99e83cfeee8ba7a5ca41c34e78ccdffc18405c21a405c865e8c0bd4af246d1604e5c62ac4ff6be16fad8bc2f7f48bc41996203c96fd95ece",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21/kotlin-gradle-plugin-api-2.4.21-gradle96.jar",
+    "sha512": "481c4f0bc5aee10fdab583b2a23eebdf007256584b4340034b27cd2c4cc05b90bd711b911625ff14b48c31b32bc3de6e5947e00d2675bdc58d8f33dca7e76967",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-api-2.4.21-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0/kotlin-gradle-plugin-idea-2.3.0.module",
-    "sha512": "128463afc0fbb59f5f9e04429d3a5d4ee7d5db4ae32b63433902fb7ed0bf2682bad249647fd2c19f6bdc58cbf116dcd96308afe37a4b9d6796171fd92689145b",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21/kotlin-gradle-plugin-api-2.4.21.module",
+    "sha512": "909f2bffdca40da9cf3bb5ae03772095315c0af398d5d26242007093ef62f465ae0c6827c8d1b58ac26b04c9bc92743dd16f6147b08e1e086fd42466ecd50710",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-api-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0/kotlin-gradle-plugin-idea-2.3.0.pom",
-    "sha512": "685182172ab4b92f2bd0b24bcf8c9a26c3981463d985e4a0731388ad781f5a3e445724a29acb0399a8c088a4fec8d7cd5a32fd789e5f5e27167de3ece8f0a7a2",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21/kotlin-gradle-plugin-api-2.4.21.pom",
+    "sha512": "f8dfacc64ea369e98ea6314ed9b1035611f18062b5262d0de8403dec138e8789f3bf15d3d858f885fa4e8ea3c02a5ba6977ed4a797a77db378a6da691c498d09",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-api-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20/kotlin-gradle-plugin-idea-2.3.20.jar",
-    "sha512": "82a20b477b6105fa99e83cfeee8ba7a5ca41c34e78ccdffc18405c21a405c865e8c0bd4af246d1604e5c62ac4ff6be16fad8bc2f7f48bc41996203c96fd95ece",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0/kotlin-gradle-plugin-api-2.5.0-gradle96.jar",
+    "sha512": "9def4ed1e3146eaa43aeacea38764757b024f8a25f51a16a02d977598184d686998dc4fd8ca2e49973cd2045eb4fe4a11470f8a5a5643a94735a6f43e3bee396",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-api-2.5.0-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20/kotlin-gradle-plugin-idea-2.3.20.module",
-    "sha512": "e3e9850395c7e525c04184b6773196e94fd0384a418a557f615ff2d38ca3e3e11218dfd79bba6e30c40d9ac439a0695d591aac5ab3fcf2ce6bea4b847968d302",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.20.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0/kotlin-gradle-plugin-api-2.5.0.module",
+    "sha512": "446e7e011a7b3ba0d13f1b0ab8e6043019634cb04c570b2df3de07374e9be445b1991ac68f286504e47c5f56e351c1ad370c14fa7f4eddd6e097033025ddcaa2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-api-2.5.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20/kotlin-gradle-plugin-idea-2.3.20.pom",
-    "sha512": "97cb695657d40ea66ddb1ce635682070fd3a6c79db2dadd990490bbb7aabf9442edcc159954ba8155a5a07cb23c4db89f134bdc75cbb424a0223fc92d316c427",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-idea-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0/kotlin-gradle-plugin-api-2.5.0.pom",
+    "sha512": "40dbdb1454d7b3091afe9db7d826ce411c3b8a1ffc1846d4c66c3b1d9549c36ee146b744a573d7c9899baeeb85b0674ba37048e634ef96b904493bec1aa20d7e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-api-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0/kotlin-gradle-plugin-2.3.0-gradle813.jar",
-    "sha512": "4a9782de7a9da16308545829cca69677a2e266690a2d81448028768b3b1cfc13b675fcd65abb9fa4d8bd882d4846a2ef60c5be8166c484b3e29f15f1595d7707",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-2.3.0-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.4.21/kotlin-gradle-plugin-idea-proto-2.4.21.jar",
+    "sha512": "8c3c5b36d9a448c18a6d49c80156fa5c30aeb254ee3c0344b1944a1b4c06ac63411fe18b0f07d6db7fed7e1f69a70138f709ac7f576095e61394eba75b49aff7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0/kotlin-gradle-plugin-2.3.0.module",
-    "sha512": "7b2d330e01fd3901af4b775ebb3c145c76dbe1ad16270f823f5bd3220b160ede1ccfe48d50568dc6933adcdaefcf040cd92a42b0558d4c0c8465f7df9590013c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.4.21/kotlin-gradle-plugin-idea-proto-2.4.21.pom",
+    "sha512": "fdb0c59f2e61c2f22616e76478058d7afdbc8f3f064780897c3391592b0ad4d7a9d73cfcb918912edae58e8d0af45983076a5e9c584747c113fa736e1c31d984",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0/kotlin-gradle-plugin-2.3.0.pom",
-    "sha512": "febe965a0aee0d7c84a1828183652a00f91f76197338cf03ab2d9f794409372e388262e772260db03bc25cc9ed2de9516ff8ae70b3f45092a01792aacd53af1e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.0",
-    "dest-filename": "kotlin-gradle-plugin-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.5.0/kotlin-gradle-plugin-idea-proto-2.5.0.jar",
+    "sha512": "e1d58e24bbc8f305a8c33a14e4d195e0802505d3bf74f0834b3f160febc1047dd18752177688e621e4d043ad5daf89596eebcff389aa3e5a8c812ac81a8576dc",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20/kotlin-gradle-plugin-2.3.20-gradle813.jar",
-    "sha512": "d1750c7f317c200c12c82d6e2a24ff0fc3841f4f23702e4c0a3b59c189c4c01720cc37ccb15ab511c7ef7438e2cef867382c1dd4d8bf145504e4b07c4c0e1ed6",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-2.3.20-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.5.0/kotlin-gradle-plugin-idea-proto-2.5.0.pom",
+    "sha512": "b3fe58f2e0c240ee3e8c80544debdfa64659cfcac534343a895ef4f3541fa6c27a5c86c0b468390d8e4adb8c19eba4a485dc06892a4d488958a9fb9c6206da60",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-idea-proto-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20/kotlin-gradle-plugin-2.3.20.module",
-    "sha512": "29e9b6f3e46005d92020da1c66dfecbeda37f7c8edd3791cf891fac56dbfc2e03ca5fbf16fd99b57a71d8dda4fdb3feaddc54da87efc35d21cde399be8986dbf",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-2.3.20.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21/kotlin-gradle-plugin-idea-2.4.21.jar",
+    "sha512": "faa395f08613f5bcbcc4f17faeedbb2ba10967d5aa47377631f0d497533d5db9a2ea631d43e89ad237b8e84b13bdae44dadd7ed43765f4e7d376e5b8a475db8e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20/kotlin-gradle-plugin-2.3.20.pom",
-    "sha512": "d08d458207744715e4fdd414195022d263c8726509d8c61b54899598525d7f62ba12e25c63b6c4d0484e4506f119a14db7c9043c0a5d07b0a6c9a0ae3240c7be",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.20",
-    "dest-filename": "kotlin-gradle-plugin-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21/kotlin-gradle-plugin-idea-2.4.21.module",
+    "sha512": "547c17b9627e5008ae318baee96e3a856f8de58ddbaeee745d34b53729fafc85efb15a257a6b0cdcf7b15bae03af0f764ca425c5fdbc93263e18cd7e2d93b541",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.0/kotlin-gradle-plugins-bom-2.3.0.module",
-    "sha512": "431018f36712ee66c63be1da837fcacf24bb57c02f5557e8a95628ff24c55864746c556011514be4bea9c8f825715ae795ab1e39a55ca2de809af385906a94da",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.0",
-    "dest-filename": "kotlin-gradle-plugins-bom-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21/kotlin-gradle-plugin-idea-2.4.21.pom",
+    "sha512": "c9e3b6736503588406c7466cf72c91646bb7ed21fa38edaa39f90c2b038b7d2fff264158fb198815921187feb5c931e8fa6c2df46f0696cde7680b81b4a7834a",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.0/kotlin-gradle-plugins-bom-2.3.0.pom",
-    "sha512": "8a4d7823e1e47130fb52aaa43c1085ad0a6e20b43e5a9036e69ca36aed812d67426c498b18ef4c763ff5e7a0c695f4c079350bc30fb25b8d9f8cfcabe6add6d6",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.0",
-    "dest-filename": "kotlin-gradle-plugins-bom-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0/kotlin-gradle-plugin-idea-2.5.0.jar",
+    "sha512": "cc15fa71e98514247cfda4d08b1ed51339e4443b64777cc4ebb059d97a1955fafa7b5dcf827e67b70cc77387368daf9bce33ee1eebab34ffd646dd3b56fc292a",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.20/kotlin-gradle-plugins-bom-2.3.20.module",
-    "sha512": "c727ccb3fc3dffab9c3a959b0d6c9c5bed672b8f87d9e2ff67958f0a534db6df694f4c035450ee3e2c9cd20bee7c7a91dc6c7b48dc2d9e02e5f52ac2312e97a8",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.20",
-    "dest-filename": "kotlin-gradle-plugins-bom-2.3.20.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0/kotlin-gradle-plugin-idea-2.5.0.module",
+    "sha512": "ea4337b6b450c1e9c16fb48c8114c474d35d5ea0bf16cc0e390160212e0fb61977c9dd904484bc6bb09a21e7ee19c369894083fabe8c77c593c885e4fa882784",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.5.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.20/kotlin-gradle-plugins-bom-2.3.20.pom",
-    "sha512": "a3c318adbf9e4074332cd0edf75a997f6ae3aa3d365a1526ffa7886d4ea762f7e3d185433f5c729c332f01e2d3e45d6c13d3ddc26856ba50b5f5922eb380bbc3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.20",
-    "dest-filename": "kotlin-gradle-plugins-bom-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0/kotlin-gradle-plugin-idea-2.5.0.pom",
+    "sha512": "ef99a7c7557222e89010bf488e27893bd8015788d035966721efaf14db3b4fa52065990c69a45ac0cb88651cac5d60e11dbd8080b65a1e9cd2c953443ddecc00",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-idea-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-abi-reader/2.3.0/kotlin-klib-abi-reader-2.3.0.jar",
-    "sha512": "2184fdd3a65c1d645475b1bb59ccc086445cd734502e77385b6c8982db48df883e82c1063164f492f64240caf9f035901bc881a87e4258c7d854659064bd3dcf",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-abi-reader/2.3.0",
-    "dest-filename": "kotlin-klib-abi-reader-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21/kotlin-gradle-plugin-2.4.21-gradle96.jar",
+    "sha512": "f1a81115dc9d235322b01783e59602d721fa212ecea621470edd9c309b38cd9896e0462f3e5521c882be1d7fcfe8a83a1865b86c80a6b83e649e2c1d777daac2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-2.4.21-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-abi-reader/2.3.0/kotlin-klib-abi-reader-2.3.0.pom",
-    "sha512": "548d693221e6615c0bf602893808d233cdc155f55149fda07ab6e577dec0dc854d52425e55c4491b7dace374892de5421ce53bddfb0253ba2523fe7411e58c9e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-abi-reader/2.3.0",
-    "dest-filename": "kotlin-klib-abi-reader-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21/kotlin-gradle-plugin-2.4.21.module",
+    "sha512": "ea52840fd1e7e0cf762c4b003b6536fa2fde5175483c021a15c809ab737d18876cc274b9e33a68bc7a4e99ec38e83256901a1597d0d92fdee3889476231ce0a3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.0/kotlin-klib-commonizer-api-2.3.0.jar",
-    "sha512": "d42eb2955a2e7803860f0f72d2107c1954a2eca199d69770b5a66a2d81492af3fa5b84f67c28c197592a996b43352db0449d6111112d54f3ec46602a024ee8d6",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.0",
-    "dest-filename": "kotlin-klib-commonizer-api-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21/kotlin-gradle-plugin-2.4.21.pom",
+    "sha512": "683cad3818e230c62503b91fd006c960fd4dba72822c01fa5b73e0b8a3e808d53f8eb25d9aa326daf2f1cf98ff8c68e0f85722f22b5ea85fedcf57878fa5b2e8",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.4.21",
+    "dest-filename": "kotlin-gradle-plugin-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.0/kotlin-klib-commonizer-api-2.3.0.pom",
-    "sha512": "51ad3e7a0e15eeb12e914f5ecee5837d50499b5d4397312d8541721bb941175ad35bb8471936ad81640e6fb00ff3cdb946aeb83de4f1dde21c3d1eadd8f45005",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.0",
-    "dest-filename": "kotlin-klib-commonizer-api-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0/kotlin-gradle-plugin-2.5.0-gradle96.jar",
+    "sha512": "587a0ac027996943f732da02af3993bbd8b451cee9fb0f30f2077de2634694ac979101e358cca5a60ce2730d3133504264e5a3c6f5fc15e36b43e895e7b051ca",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-2.5.0-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.20/kotlin-klib-commonizer-api-2.3.20.jar",
-    "sha512": "b90718130da2594edcb01df7635656d562e3c3437d841536370d180c598b4839bfb046d32007efc34f3556fad212ae3d9b2da35293d982f9a5c1f6aa2a01bc8c",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.20",
-    "dest-filename": "kotlin-klib-commonizer-api-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0/kotlin-gradle-plugin-2.5.0.module",
+    "sha512": "6024e2f22403d906de1d2298ed4dede6d401a2481b23f7df87c3d1d238f7f7e351c04ad40a0186eb6cb6fd5c53c187c54c3931c95b736487dda9ae08a793da06",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-2.5.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.20/kotlin-klib-commonizer-api-2.3.20.pom",
-    "sha512": "99f224789b67abd0260fa56eb5fc27ce6e7acc872d7c33a3b1dd249de5683746946f0cbd1943b8521d58e72e25d83d2a95557109c0635886bb0201226296b09b",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.3.20",
-    "dest-filename": "kotlin-klib-commonizer-api-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0/kotlin-gradle-plugin-2.5.0.pom",
+    "sha512": "53cf1560d1a876942d4b92ce24a9543797e1949e57d3ddd68ffd176a7a6b23343d55f3248781ef669308e3a818873bdd4d8394c5c08e7e0501518bf2ef89aed3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugin/2.5.0",
+    "dest-filename": "kotlin-gradle-plugin-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.3.0/kotlin-klib-commonizer-embeddable-2.3.0.jar",
-    "sha512": "019c9c917302b155df6b15df14480b2769dce95f7ef00d9623160e1dc308f8d0302462f5f018c20fc4bdc7b8989695b86bc8e956963333378f555d9bfac01a8b",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.3.0",
-    "dest-filename": "kotlin-klib-commonizer-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.4.21/kotlin-gradle-plugins-bom-2.4.21.module",
+    "sha512": "c014af8d013a7a84dbd0a9884f69e8920034b7b80d93d1e0e180cbde5fabe284ef112de1774ecf275d42d8aaa9552b8870a0309ce398f17c0f13646f47d5d18e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.4.21",
+    "dest-filename": "kotlin-gradle-plugins-bom-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.3.0/kotlin-klib-commonizer-embeddable-2.3.0.pom",
-    "sha512": "6262dcb23ec51f44ac1ec4aec197e29c3ec3111dcaca2ee06f035c558db2c7267feb5f8a9ab1466ca46f53215aa57067a630f98ee076e2040c02dcf33efdf463",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.3.0",
-    "dest-filename": "kotlin-klib-commonizer-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.4.21/kotlin-gradle-plugins-bom-2.4.21.pom",
+    "sha512": "4e54e31ce646283efa298dcf38ea490b2e0efa7f6af2c27a7eebb3b0e452ddbec6dbf04bdfecb11f832fa2296f68b1e3b1dfbe56e69e632149e5ed2dee530ef1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.4.21",
+    "dest-filename": "kotlin-gradle-plugins-bom-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-lombok/2.3.0/kotlin-lombok-2.3.0.pom",
-    "sha512": "88d7d30f9053a1654b08b1318acbf01f2400ffa7a968ec9905aa6668150d1d91f0d5835904e4b7e878db31e17efb469b602c7099a5ffef40dedd0963b33ed576",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-lombok/2.3.0",
-    "dest-filename": "kotlin-lombok-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.5.0/kotlin-gradle-plugins-bom-2.5.0.module",
+    "sha512": "77eb2122a7181e1d95d88b7473a06581a6c2f80c021d32922980c72aafc7b1aaf31052e54ae9211c6d86d6582f82f2d21ed7349b2bd901cacbacdbeaa387c51b",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.5.0",
+    "dest-filename": "kotlin-gradle-plugins-bom-2.5.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-lombok/2.3.20/kotlin-lombok-2.3.20.pom",
-    "sha512": "29307ce9dbdfe100a16b61d3148dafda212a913d9f4065637803e14706e9263eadca3d2b696ac7ca7764146580175e3d6e05a6e0eacae61939b4efb2c3139f38",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-lombok/2.3.20",
-    "dest-filename": "kotlin-lombok-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.5.0/kotlin-gradle-plugins-bom-2.5.0.pom",
+    "sha512": "d19490dbae060c1fcdd3047e5cfbf766a5023be742849734f302fdc9987331d5567cf5e969b855e4116c2d49c9e16e9f3619a4c78ba16c294d18ae7f252015ec",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.5.0",
+    "dest-filename": "kotlin-gradle-plugins-bom-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.0/kotlin-metadata-jvm-2.3.0.jar",
-    "sha512": "9e31444f2f83383f2eee22699c1bda4f680dda6694516ecbba5fece86c672b21ed2c0e8f745a70d7b5f50d7988acdbde7e569a602c9378f693c5dab21a23d9d6",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.0",
-    "dest-filename": "kotlin-metadata-jvm-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.4.21/kotlin-klib-commonizer-api-2.4.21.jar",
+    "sha512": "800c278394192398a333fa9af8569fa632e0043ebae0a50ade86a5b02f3c201aa4287b25af6455809aa490a667c659ea20b7a4ec06002e582c35ba10ac2b28bc",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.4.21",
+    "dest-filename": "kotlin-klib-commonizer-api-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.0/kotlin-metadata-jvm-2.3.0.pom",
-    "sha512": "15ca7092b902374f555a1c1e3b228c190b1c91d4b6ed6a3bbe9d5d1b5aec7a66ce3148c14dbd0aeb6ce4e6df08216280e260c4780d0d2b9ae975eeeee2f81b37",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.0",
-    "dest-filename": "kotlin-metadata-jvm-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.4.21/kotlin-klib-commonizer-api-2.4.21.pom",
+    "sha512": "b7aa314b8ce7f36828b199563a087b1748dcb428d5e0512d2f3e67f47129beb0241379d16498a11f3ea0be8b28616198f17c54aa7ea6d63ef5e8d7357239bbf7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.4.21",
+    "dest-filename": "kotlin-klib-commonizer-api-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.3.0/kotlin-native-utils-2.3.0.jar",
-    "sha512": "8b5181a862d86e51e369c9e07567cfd7f968d25835a66a71feeeb467a514d35f21a3ec4025e44fa967011fc852af8369b0a6d2dc7af616a3f924361170472097",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.3.0",
-    "dest-filename": "kotlin-native-utils-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.5.0/kotlin-klib-commonizer-api-2.5.0.jar",
+    "sha512": "b5f6b1bff6b82f22df64adc93f10203f52df6f6bf9efcc0d0b3cdbd6c5c0db57f9681fe76b3712cbd5ab5694b7868f1f663f02fa9393dd06bd8c497b903e07b8",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.5.0",
+    "dest-filename": "kotlin-klib-commonizer-api-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.3.0/kotlin-native-utils-2.3.0.pom",
-    "sha512": "e221f68e25ec032a976bfd751791cbbd70ec71d3334ee46a4d1fb000c00c38d2bb2910927a5ad42258caaa08d103e733f9b68ff135bd1388f8efac9eaee1b228",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.3.0",
-    "dest-filename": "kotlin-native-utils-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.5.0/kotlin-klib-commonizer-api-2.5.0.pom",
+    "sha512": "fcc3b719e556feef2eb24f89e0ada2e7f3e0909a194b7aae999f94aadf59991190f3ab8f835f3c7e5326b739edf380132c50df8f48f729ff33bd2ef8b7a5b5c9",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-api/2.5.0",
+    "dest-filename": "kotlin-klib-commonizer-api-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.3.20/kotlin-native-utils-2.3.20.jar",
-    "sha512": "410c5356c0f86db2715335f41af20e297111b10c9658a5abb9359d99bc3a9fa55eae6dae7a7926da322fef84d29ccbea06791d16be4ba8e3d70fe59fab03966a",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.3.20",
-    "dest-filename": "kotlin-native-utils-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.4.21/kotlin-klib-commonizer-embeddable-2.4.21.jar",
+    "sha512": "e7909d7d1328cd805b33a58f645a11b762d1ef1db4f449077e28cedc79b757e6ddc40e5d741b46d019259cb551c79e49903af3d824d06553975cbac594778ab8",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.4.21",
+    "dest-filename": "kotlin-klib-commonizer-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.3.20/kotlin-native-utils-2.3.20.pom",
-    "sha512": "7867bd2c9832e67d690c8a5d8c22094236543abc44e3d190ce54f5a336872c25958b7065fdb100bb103d7da4e5778043a88117925b9a6b44287e95a8e1be7132",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.3.20",
-    "dest-filename": "kotlin-native-utils-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.4.21/kotlin-klib-commonizer-embeddable-2.4.21.pom",
+    "sha512": "c6353419cf183156bf0b9191512e996189448c9ee7ab80de9db506847f7bab8f96f4c262ce22784153d69b9b2bb396c7fe05fb97eb57cf775efa5bf15e6b4115",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-klib-commonizer-embeddable/2.4.21",
+    "dest-filename": "kotlin-klib-commonizer-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-noarg/2.3.0/kotlin-noarg-2.3.0.pom",
-    "sha512": "452b4f3782b03cd04937d85b13dc9b2f018573e4ec62e0571c4d53c15d82d8c7a767b4348b105025251653530cb0b1c137104ea370cdb5883249c5a2ecb0796a",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-noarg/2.3.0",
-    "dest-filename": "kotlin-noarg-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-lombok/2.4.21/kotlin-lombok-2.4.21.pom",
+    "sha512": "173d53ec6cb839618a50202a058dc6cfc3fe900b036229d6bd284a7aa5ef2748a81db863cc7c3f213483a2456316349dfa969c2b190cdbc98c3d2ce471cbc465",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-lombok/2.4.21",
+    "dest-filename": "kotlin-lombok-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-noarg/2.3.20/kotlin-noarg-2.3.20.pom",
-    "sha512": "df978e3ec77c26fa077a90b87a540a640d708c3b60c903b4eb88572db97cb08ac59ba85e2d2fb9648efe63822bf6a631c02180e750d2b5895c1edbc795b5b3e1",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-noarg/2.3.20",
-    "dest-filename": "kotlin-noarg-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-lombok/2.5.0/kotlin-lombok-2.5.0.pom",
+    "sha512": "0b53512dcf1652863b2851512899b5d1188e8a740e0c99a7530b8d91dc2a68db4093db9fe0d08a3ad6d3c2b4d85c6753281a491ec54ec2f777658b1b383edbc7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-lombok/2.5.0",
+    "dest-filename": "kotlin-lombok-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-power-assert/2.3.0/kotlin-power-assert-2.3.0.pom",
-    "sha512": "8a0e39e6bead6006245b69a7191d595d9f37c453f580ff90ff8cc052916e942ca96b1f3209b56d6abe608f81753feaceec28fc743ebff5344b3811b818a99e51",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-power-assert/2.3.0",
-    "dest-filename": "kotlin-power-assert-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.4.21/kotlin-native-utils-2.4.21.jar",
+    "sha512": "d18236b8dcae532e8b3be26e0bcf2ffc2b2e29abac19d791dfd62d9131e789aa7cd6fccf6abf2c69ce9dd19ac3722a8355d0bd58cf12d828077a24ce7618abfe",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.4.21",
+    "dest-filename": "kotlin-native-utils-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-power-assert/2.3.20/kotlin-power-assert-2.3.20.pom",
-    "sha512": "6954002f58de0e15fb76b38e1e8848c08be81d199f81e9616fd23cef2f3736e097a0e489151145953400c042368cfecd3fe9b56db7f697f99683604365997ad4",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-power-assert/2.3.20",
-    "dest-filename": "kotlin-power-assert-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.4.21/kotlin-native-utils-2.4.21.pom",
+    "sha512": "40ad962303adf82bfde54be81a7b556d2afcd0bd872d4a6fec63f51e8b807e63632e6ded8a5e4efbe08182ec2bb33cac4c743563cd422030dace04ec563d4d64",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.4.21",
+    "dest-filename": "kotlin-native-utils-2.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.5.0/kotlin-native-utils-2.5.0.jar",
+    "sha512": "3862bac838a77560d21a7f90e6484ed54cb4949c199ee739a9d37383d3875e2fe405cbe06027fabc9d14cf1a42189b56d38e9cc5f142ae581d86baee4259627e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.5.0",
+    "dest-filename": "kotlin-native-utils-2.5.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-native-utils/2.5.0/kotlin-native-utils-2.5.0.pom",
+    "sha512": "63d5d0dcf02216464717a1d2346cf9967444e7af0844ef85bb3ba016694eab2dfe6ea8b00e5071f8a530ecf77ab370575f5f6b3a45912d5e64bb40d2e6ba26e1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-native-utils/2.5.0",
+    "dest-filename": "kotlin-native-utils-2.5.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-noarg/2.4.21/kotlin-noarg-2.4.21.pom",
+    "sha512": "7990c3be64f1aa9c74e0f8f757671a83253157e09875351a6a743a17afc6c13f23b696e9c32786b1df530de6eef788c3d2fda27ca0bf6adacc85f4b90a613a31",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-noarg/2.4.21",
+    "dest-filename": "kotlin-noarg-2.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-noarg/2.5.0/kotlin-noarg-2.5.0.pom",
+    "sha512": "66c8d998b09a2caba7efd7df9cf70cd093f2240a5cef408f77390434ff1797c762e1db6a0b3c3b110a28f2970ec9b7e04732c7096edd3f50e27eb812ec655ead",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-noarg/2.5.0",
+    "dest-filename": "kotlin-noarg-2.5.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-power-assert/2.4.21/kotlin-power-assert-2.4.21.pom",
+    "sha512": "6b7ca9332f93c5a384b0362db95114d0307a97f51c3bc0913fc6133d319b30e8b40da23341d0cf2063218e4de293280265a6539f20aad2b0a12fbe225bcce1d7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-power-assert/2.4.21",
+    "dest-filename": "kotlin-power-assert-2.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-power-assert/2.5.0/kotlin-power-assert-2.5.0.pom",
+    "sha512": "f498e8ede112071b9e4bce8b2975eb66f5aa2417a155b920baaf7ddf79c06aa0e77e2afe9c77252d3f7c4bfd88247ebb7b959d472bad40de4533dd7d948d6cc1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-power-assert/2.5.0",
+    "dest-filename": "kotlin-power-assert-2.5.0.pom"
   },
   {
     "type": "file",
@@ -904,150 +925,178 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.3.0/kotlin-reflect-2.3.0.jar",
-    "sha512": "4c015040675028f553d4ebe5edf487a2288d8d20a2b95269a241e141d4087a23a98878d123b31da5a8637bd5f2daf9548a1df9f93a834ffd054e2befd8213de9",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.3.0",
-    "dest-filename": "kotlin-reflect-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.4.21/kotlin-reflect-2.4.21.jar",
+    "sha512": "459b222c4a5bf7e9cc3ee448ba566683fecb0b33a439156c6e337d9c2a5dea25598fa78362447ff03b0189cb33cfb109d4c786435d45ff795e9f00c0d66aad2f",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.4.21",
+    "dest-filename": "kotlin-reflect-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.3.0/kotlin-reflect-2.3.0.pom",
-    "sha512": "12e53c164c83b0f51d0f033107449502b7eb20f32ea6d0efd604e0de0af45d7bc48a73cf104be2791909c7975c127027bede64838ab3df9b1a954bebd7161862",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.3.0",
-    "dest-filename": "kotlin-reflect-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.4.21/kotlin-reflect-2.4.21.pom",
+    "sha512": "242b70865d9bd1f0b41154a43e579e8d1f604c95e4fded8848eafc29bc6b404ee98a1b3425d44cbbb4343c781e92c1562647dab66213ed8999e3acfad3e0d32d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.4.21",
+    "dest-filename": "kotlin-reflect-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.3.0/kotlin-sam-with-receiver-compiler-plugin-embeddable-2.3.0.jar",
-    "sha512": "906e95cd6b6e979d179f29916c83c7aa53304c0d1ece1b7e76804ebb97c8cd68f37bc8145f4562dd599b73b7086334f69f02aab1ba1b371896de33c0f11f736e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.3.0",
-    "dest-filename": "kotlin-sam-with-receiver-compiler-plugin-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.4.21/kotlin-sam-with-receiver-compiler-plugin-embeddable-2.4.21.jar",
+    "sha512": "6a968930ec083801445457be2df1a26a9b017b27dfc0941b8a567b1cda0b5325d6cfc1d5c746cca3ac513b3a0053e22f151d7067bfd2f26aede5094f127c35ba",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.4.21",
+    "dest-filename": "kotlin-sam-with-receiver-compiler-plugin-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.3.0/kotlin-sam-with-receiver-compiler-plugin-embeddable-2.3.0.pom",
-    "sha512": "64c21839b60e17f86618ae6c5d1796d53b12036ec724ac11dc2d6711c832ce4f36bb06f6c12a537f0e74b02c67053524f4295c050b78dad6cd29b8200f1678e0",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.3.0",
-    "dest-filename": "kotlin-sam-with-receiver-compiler-plugin-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.4.21/kotlin-sam-with-receiver-compiler-plugin-embeddable-2.4.21.pom",
+    "sha512": "2e7d0388b467913622ea057163a1a59d1eab18d53aabc59f72f852c5317c44f8c2bca3be9310cbd163035b82cfe5ab2960a97e47d434fc90d5e0e37eeba13b98",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver-compiler-plugin-embeddable/2.4.21",
+    "dest-filename": "kotlin-sam-with-receiver-compiler-plugin-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0/kotlin-sam-with-receiver-2.3.0-gradle813.jar",
-    "sha512": "299742aef69d5bb69e04056af5c903c41e27c77a713deec2ccd15502ee51df7b4b494455367228b9333ac683a6f64ce353ece224892cc70c5fbc3909074db1cd",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0",
-    "dest-filename": "kotlin-sam-with-receiver-2.3.0-gradle813.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21/kotlin-sam-with-receiver-2.4.21-gradle96.jar",
+    "sha512": "116450bbf1d250e17e2d9aae1b7d4410c559d204f1f3ddb1c9240c934c523bb7f7aa4fe9edf3f5bc081bf5a5c0b9164a1d2bddf33e50d019ce1aeefdc3dc1016",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21",
+    "dest-filename": "kotlin-sam-with-receiver-2.4.21-gradle96.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0/kotlin-sam-with-receiver-2.3.0.module",
-    "sha512": "b4a54c115a0f391c6d970be549df410ad8c620e0470d319a78232ed6e130b5ff3df9f13ee2baebcd831635d7fe36781df89a4a736fc1b3c982ba72197c9820fd",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0",
-    "dest-filename": "kotlin-sam-with-receiver-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21/kotlin-sam-with-receiver-2.4.21.module",
+    "sha512": "28adfbdebd8bc82ed42a437824e1f33f3d63491a94b7b29b526750c8ae528df0b11194b5b2355c68e03c0a924b612f7bbc23e72e6fe852e08bee83aaae9a3dd9",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21",
+    "dest-filename": "kotlin-sam-with-receiver-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0/kotlin-sam-with-receiver-2.3.0.pom",
-    "sha512": "f4fc02b53fde700027879d405d564942ff6c431bc5859ee244e5cd28fae4116b8d482a1cf3aabf37d1b26a37a4eef8689bde1c4e135ae9aa6308d666be1835ff",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.0",
-    "dest-filename": "kotlin-sam-with-receiver-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21/kotlin-sam-with-receiver-2.4.21.pom",
+    "sha512": "80e018a9c3c249819a28ee1633967a12505b47bcbc688e4e89be7a9e7dca63da9bec4e0d01ea45f4c27e4db1f8932ef2a4dd42a822fc2ce002b73b879f1761b9",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.4.21",
+    "dest-filename": "kotlin-sam-with-receiver-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.20/kotlin-sam-with-receiver-2.3.20.pom",
-    "sha512": "ea2ce163e8c4cd2b3b7edde677e20c81c9f43bd10af76d122eb1096d2abf0c47b68555b2700b5d057e31deeada5b7c9d52f23cb9000a71d3b30c016ec00c73f7",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.3.20",
-    "dest-filename": "kotlin-sam-with-receiver-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.5.0/kotlin-sam-with-receiver-2.5.0.pom",
+    "sha512": "7fcdc4df34950c0fa1106f1012a3376e0843c6cdaa65925426cbc083a6a024d707f5a2ce2ea06e18ba01be275ef1b0ac9b79c9eb53ffedc11d4d104f2bccd83d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-sam-with-receiver/2.5.0",
+    "dest-filename": "kotlin-sam-with-receiver-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.3.0/kotlin-script-runtime-2.3.0.jar",
-    "sha512": "7755ceb376e7e8df7d96899dd0c38dde88b2ae225f238c203c63ef3b65a2a8cb14297d551448b08a4ab4e5dc08377741344692f41d6617d2ccfdb335a129f3f7",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.3.0",
-    "dest-filename": "kotlin-script-runtime-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.4.0/kotlin-script-runtime-2.4.0.jar",
+    "sha512": "8e94e25c455ca0f9b02c0217dfbfb43ceac3d9bc5a199263396cb044b5072d8cc382f7666b16027476067401b42644786ee5bb6c758c6b755d7c02c11c32d492",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.4.0",
+    "dest-filename": "kotlin-script-runtime-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.3.0/kotlin-script-runtime-2.3.0.pom",
-    "sha512": "8a5a574b65df5ca7b976ca43e10f7ff5cc610e922138547e9979d10d6a87f3b583d0da3fb439b8d343da1604ddbc6ca9958854a773099bd3c3459acad1c78798",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.3.0",
-    "dest-filename": "kotlin-script-runtime-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.4.0/kotlin-script-runtime-2.4.0.pom",
+    "sha512": "f848d1dbb617fb297abe5831c12b22c2debb61e674c352672b44cf454f5a24e7ea0f8d285d1a20a84df59f7f628befcb54350cf9304a492ef42bd7d4cb599516",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.4.0",
+    "dest-filename": "kotlin-script-runtime-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-common/2.3.0/kotlin-scripting-common-2.3.0.jar",
-    "sha512": "2dac7e784b142a1acf7be8753079ba1a87a2ad223242a86f89db526ff333e0f9321c2e28edcdc7cfea1c125c0ce19e70233141388f85d9937beb6f2f2552e607",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-common/2.3.0",
-    "dest-filename": "kotlin-scripting-common-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.4.21/kotlin-script-runtime-2.4.21.jar",
+    "sha512": "911d4270df3e680393f6a508641309178afc741a7e71f6f7a8c87f2f0b8133ba98ca6969ba58fbde431aede2ba3a4049d895a95b26ccc7658953480249e5e4c8",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.4.21",
+    "dest-filename": "kotlin-script-runtime-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-common/2.3.0/kotlin-scripting-common-2.3.0.pom",
-    "sha512": "dee9fa92b4d538c1494acb49eb43b111a7ae0f469d827d98e5f798165db0d67513ca83667a281a95d3434a8edc4ed7a78f472d2333b80edeed87bd3a20a501aa",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-common/2.3.0",
-    "dest-filename": "kotlin-scripting-common-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-script-runtime/2.4.21/kotlin-script-runtime-2.4.21.pom",
+    "sha512": "8f8bf4f7dee79167b6fefac34228a6e9803ab802f06726d33b1f86a2807c422c797319b1a4996fe2c2f7914ce90796b183b309f9deb1048439e49f8c2250246a",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-script-runtime/2.4.21",
+    "dest-filename": "kotlin-script-runtime-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.0/kotlin-scripting-compiler-embeddable-2.3.0.jar",
-    "sha512": "411341b83dfc5624f80f0c150a0f8fb146a842ce0a4326db1e60b710c44c4b9b774613ad586834cc48aa56b9d80dd61d1c93ef67f3396642c0285774780a4209",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.0",
-    "dest-filename": "kotlin-scripting-compiler-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-common/2.4.21/kotlin-scripting-common-2.4.21.jar",
+    "sha512": "393ac500534abdf645220e8f70e8628a292a3f2a17cfa693a5ac97ed7beb4adb66b1f933005979399b9fa0868a54ad4140b52296990c40ea5a4d94b0f7efa009",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-common/2.4.21",
+    "dest-filename": "kotlin-scripting-common-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.0/kotlin-scripting-compiler-embeddable-2.3.0.pom",
-    "sha512": "021d7d29c9e2aa951455d4fd2fae60777873a9798d469d3c2f068d63f535381d986b1fed45b7ebbfb3e547929f886c239782dd1626cdae5132547c22b3fc7759",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.0",
-    "dest-filename": "kotlin-scripting-compiler-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-common/2.4.21/kotlin-scripting-common-2.4.21.pom",
+    "sha512": "a37763010c45eba1bccad2e4e07dadee3b8cb588b57bc008668dd52b4fb5e890d3350fc690a36da6b3b108b94b45bcc7f4ef6494c27f110b70329bb99a6a78df",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-common/2.4.21",
+    "dest-filename": "kotlin-scripting-common-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.0/kotlin-scripting-compiler-impl-embeddable-2.3.0.jar",
-    "sha512": "f321e40a19ff0d260111723d9f4b3a4c58672a112225218920c5e657b6de9d71337089dbbcfb269b2a26eb841db8c95e221505e425ff9b8aaab138b22642334e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.0",
-    "dest-filename": "kotlin-scripting-compiler-impl-embeddable-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.4.21/kotlin-scripting-compiler-embeddable-2.4.21.jar",
+    "sha512": "c4bb5c3ad48c784d0f1f47173affaef9949c4db515681325fb07ae8d10ef5f7e4b6677b5f54cbc15fec81aefcc97a457b2ca8bf930cb5422c89de0bc5f28cc83",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.4.21",
+    "dest-filename": "kotlin-scripting-compiler-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.0/kotlin-scripting-compiler-impl-embeddable-2.3.0.pom",
-    "sha512": "38e242a861e4db6279cf7b5eb57cae17b2cafaeee1f69a658c434f9682bdfdd07da71b32a695bb8ecdbfdd6cfd4a0c6a663cfad6118992d54573aef5d661feb5",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.0",
-    "dest-filename": "kotlin-scripting-compiler-impl-embeddable-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.4.21/kotlin-scripting-compiler-embeddable-2.4.21.pom",
+    "sha512": "d14522b063e27924b8567415daf00c52bfe59325a34a6ed7238728a287f22191db92c6c682fd0dfe65e9f65337dac7c36c8726843be9e7313b8c7d769e8d0252",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.4.21",
+    "dest-filename": "kotlin-scripting-compiler-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.0/kotlin-scripting-jvm-2.3.0.jar",
-    "sha512": "b39e8d6ed29f0e07bd0a8c1fd1ff9c086ad649cb2fc330fd42ce0bbc6ed9fbcae0b3c8b22909385c2e62e0b5dbfec95089aea61b5e1eebd853929b597129ec57",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.0",
-    "dest-filename": "kotlin-scripting-jvm-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.4.21/kotlin-scripting-compiler-impl-embeddable-2.4.21.jar",
+    "sha512": "ca64677629c1c8bec9c18e1963958a9c634cfe35e81647879b3e3e96772054ffed2ead2fa3075f97255d35c4fd35b7f25d64e0a1cefbd012d90136063b29648f",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.4.21",
+    "dest-filename": "kotlin-scripting-compiler-impl-embeddable-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.0/kotlin-scripting-jvm-2.3.0.pom",
-    "sha512": "85a44738d0080d61d985ed6c130b3029f2746a274d8f13636c44308baf0e2a7d16856c70e0e9ebdab4e7f971524e94c48d93fdeadba354f9992d44388ebd5539",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.0",
-    "dest-filename": "kotlin-scripting-jvm-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.4.21/kotlin-scripting-compiler-impl-embeddable-2.4.21.pom",
+    "sha512": "22e894269269e5fe309f5772992e390fb7d4db5af4f69de78e1fc838dfa74698cc17fd60bbfae35ecbdc880d61bb731cd12a7b8104f20b888d25c599a067269b",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.4.21",
+    "dest-filename": "kotlin-scripting-compiler-impl-embeddable-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-serialization/2.3.0/kotlin-serialization-2.3.0.pom",
-    "sha512": "e1501a7d3ab3a384298f545220aa49312da21817a5a6bad7930a0fe967dfbe85cd33a6a9c1b8d5c483943d28a2dc4f1ac4df2f3b15bc3f7b0de35547d1ce7cf8",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-serialization/2.3.0",
-    "dest-filename": "kotlin-serialization-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.4.21/kotlin-scripting-jvm-2.4.21.jar",
+    "sha512": "b2507e2bef42b129ffd19d6c6245eef501d624fc7c12b0da757ac5eed2c456bd68195acc341566534f4f9b3d9ee83d5a71cab7f2f25169f03008ae72757cf4b1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-jvm/2.4.21",
+    "dest-filename": "kotlin-scripting-jvm-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-serialization/2.3.20/kotlin-serialization-2.3.20.pom",
-    "sha512": "8c8b4630a2f799b22814213d4a0a147e347664edfca3344431b24ee7fe6018ae4f3539f8fadd5f162320d60462b6b71edd5d8e8bf46f4b7085bfe1ed8c6cc342",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-serialization/2.3.20",
-    "dest-filename": "kotlin-serialization-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.4.21/kotlin-scripting-jvm-2.4.21.pom",
+    "sha512": "20db6eab4897e48fffce587d49bb79aa6f539619c252c7b0cdd5851f74d5f4b7925e006a4d493cc63d276a0df5a2e30f5594b0ed9a660c728eac75d749522a81",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-scripting-jvm/2.4.21",
+    "dest-filename": "kotlin-scripting-jvm-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.3.0/kotlin-stdlib-common-2.3.0.pom",
-    "sha512": "706f036e03a2084c9bd790f3d2b462629f23b2fb79039a84f5f548b59b4fdfe3a98206a7c05fb2927e847dade6f43a112ee926f411c1261fee5aa7cadd73a623",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.3.0",
-    "dest-filename": "kotlin-stdlib-common-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-serialization/2.4.21/kotlin-serialization-2.4.21.pom",
+    "sha512": "693b5027ea9f83c03f91954a434e398c5b2f29e8ff06d7be1fe03262576459ff79b871c2fb919aa3cc3cde67f06391a332c68ad9884d78e48e6efc9445dfa6af",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-serialization/2.4.21",
+    "dest-filename": "kotlin-serialization-2.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-serialization/2.5.0/kotlin-serialization-2.5.0.pom",
+    "sha512": "71e6650b83652be058aaa285458076e0d81300851d9e5016c7a4a86bc2f0e4d6d10968e232c849577b99975a8a2482dd8c3c44ba10d988a0df3b3e226b53e6fb",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-serialization/2.5.0",
+    "dest-filename": "kotlin-serialization-2.5.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.2.21/kotlin-stdlib-common-2.2.21.pom",
+    "sha512": "5f7c50736d5f73554941d3b66861fd903b9acf82e4519cafc3148b59626141d6d04834fa3fb1b3804efe69fc8e4429b2172fba123fa906b6a071cbb9a881511e",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.2.21",
+    "dest-filename": "kotlin-stdlib-common-2.2.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.0/kotlin-stdlib-common-2.4.0.pom",
+    "sha512": "72a1e21205b7466cd9f77d622039aeeb6edafa36eb676c625f6a27c9af2fcf3fbf49564e054758f365804c57188ff1540e50e5caac3fcc87e0838a98c881b193",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.0",
+    "dest-filename": "kotlin-stdlib-common-2.4.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.21/kotlin-stdlib-common-2.4.21.pom",
+    "sha512": "d5a70786c1905dddab9a8dc920c41664b81f95c622dcac7d8495eca4f7c7b9aa83078f437d90e7930c767f966e957a99a0b238fdca22ca46d5670d160a974565",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.21",
+    "dest-filename": "kotlin-stdlib-common-2.4.21.pom"
   },
   {
     "type": "file",
@@ -1065,136 +1114,171 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.3.0/kotlin-stdlib-2.3.0.jar",
-    "sha512": "2d19829e49ce79b8587ffc1620f95c4773ec85780f45c609017fa411064c0edbd76fc7c1333775814693258cd9c932d82bc94d18d2c545fc90198fdd3087d6a8",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.3.0",
-    "dest-filename": "kotlin-stdlib-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.module",
+    "sha512": "4c44e2226dc8baf91685545d49db558de088241c87ac54d0f4a83af9b641d7d8c1f3ece654e41f3953690b81274e75fd57baffc51f74cd6da4787219ecfeaa99",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.2.21",
+    "dest-filename": "kotlin-stdlib-2.2.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.3.0/kotlin-stdlib-2.3.0.module",
-    "sha512": "04bc39c3d5650bc8b212f995fb81e872fe563ce3ecb2ff5355ca33bd1b73b6c44e02fbe9492f2222bfe000a8646bb7e02761d543bd7f4cdb4e49266e01a350d3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.3.0",
-    "dest-filename": "kotlin-stdlib-2.3.0.module"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.pom",
+    "sha512": "713bba2f5a0e0c320ae5e8446ede182212151f283f66355333c5f427829a655a22d8f3139b86094aed23f1cf5aecfab36a02da780785ad42a31236eef191fae0",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.2.21",
+    "dest-filename": "kotlin-stdlib-2.2.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.3.0/kotlin-stdlib-2.3.0.pom",
-    "sha512": "a19afd768945fd94d9a3167b390a6088cd33fdeba5bbd3817e8bf3946f88b9ba3fb370bbe9441347b4d78e60acd3e0fa3e1a4f0f9ec89dd87e3acd60ef2d0305",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.3.0",
-    "dest-filename": "kotlin-stdlib-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.0/kotlin-stdlib-2.4.0.jar",
+    "sha512": "2bac8b87409ae19aa9d91f8e3faabe9090549d05811249d30dd1811112e37f8650ace8cdcb1f21c96552edecd7d700c448b3ddf80cd4db9f61a3bc7ee3435627",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.0",
+    "dest-filename": "kotlin-stdlib-2.4.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.3.0/kotlin-tooling-core-2.3.0.jar",
-    "sha512": "831ec9092a896fefa8c4b2bd0c2304307dfe812ad83738e83870ae4de75d3d829cd89c576e9daadcda5c8d54777371bb5611482cfd9d6bab5fe1645dda7132a3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.3.0",
-    "dest-filename": "kotlin-tooling-core-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.0/kotlin-stdlib-2.4.0.module",
+    "sha512": "c8b8970e1ccf8000b962e1d7aa68d49b50ae2a7d3fb324c532ea798c43d6be65e2f04820778f0edbf00660afcda43d7b660bd6c1d3d620bb3f92284b04fb378c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.0",
+    "dest-filename": "kotlin-stdlib-2.4.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.3.0/kotlin-tooling-core-2.3.0.pom",
-    "sha512": "eb97ea2ec1b75fe8b0566efb3c4d301ac70b3eb8050a011ee9829358066019627d4ea5e3cbeb64f4e9de86fdc7c1bc1105a1fc4002d0f393b55651d14ffd9e4f",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.3.0",
-    "dest-filename": "kotlin-tooling-core-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.0/kotlin-stdlib-2.4.0.pom",
+    "sha512": "ce37bd679da72a793e1e2c717a1ad792ddf59832e02120c9d358db543916de2991ec2d3a574c05bd08e06afba0b082e5637bb2c2b8f8b3a043d2104e508fc9e1",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.0",
+    "dest-filename": "kotlin-stdlib-2.4.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.3.20/kotlin-tooling-core-2.3.20.jar",
-    "sha512": "831ec9092a896fefa8c4b2bd0c2304307dfe812ad83738e83870ae4de75d3d829cd89c576e9daadcda5c8d54777371bb5611482cfd9d6bab5fe1645dda7132a3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.3.20",
-    "dest-filename": "kotlin-tooling-core-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.jar",
+    "sha512": "ddb4bd429a33d7a007f71c0f82e420bab314ee86367df1bd9c2399ccc22a2d2f820b8f0934fb39cfc6477d1d23c68e3edda3c7613fe3aa0b62372e4ee97f85b5",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.3.20/kotlin-tooling-core-2.3.20.pom",
-    "sha512": "a25a0e9477e8ac547f3888e2101c6513b4a5d6ecd62192a41eeb5c24e55e9a01df54242d9d0c5f58b133daa62545a369306a3b5fc83495f233c576f8f97a2706",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.3.20",
-    "dest-filename": "kotlin-tooling-core-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.module",
+    "sha512": "eabd6adc38c3339d50d24a827698a7088ffefedd80f4bed2b5b8b94762a6a630a98582a756ef661f95695b53e955aa1f0a94de985c9b445f67b56929b1c97c38",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.3.0/kotlin-util-io-2.3.0.jar",
-    "sha512": "7cb41fc5a2542595bc2cfe2cf8e15b05641dbcb35e319c124ecc014f7e67ddf453e3c61ebf0a524f2460d8453777bd27fafe0653d7e790f1596519943b3c818a",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.3.0",
-    "dest-filename": "kotlin-util-io-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.pom",
+    "sha512": "1aab1fa73ed54c17bd27716a9f75891ae93ed1d298311118854094c82092f854a55ffebc8c9cdb620e625dfa02fb91f070cd64cb2d6bb85abb84482716a6897d",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.3.0/kotlin-util-io-2.3.0.pom",
-    "sha512": "03a068c8b75c81c7998ae826edcf7b504445bda651351744d9125869e075b0a0d579911ab5aa97bc17783ab032073015b8e5cfc9363a4817bfbd78f14baf6257",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.3.0",
-    "dest-filename": "kotlin-util-io-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.4.21/kotlin-tooling-core-2.4.21.jar",
+    "sha512": "c79d26c5ba8a9b2c42b7842c0256a983228e37c93126b7c5b961af350c4cda62787cbe1ab3bcb2da98af3c6ace752d794ffb8c38ccf9f1ef961d79ed44f4febf",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.4.21",
+    "dest-filename": "kotlin-tooling-core-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.3.20/kotlin-util-io-2.3.20.jar",
-    "sha512": "3bad55f9e22384c212d59c5de8a7dc14ef64e1f8a01285423d6ec7c805489de6b60067993bf449aa56c2c6b8002ea3fc03c2214fdac6e6e8321ff500d2fcf6e1",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.3.20",
-    "dest-filename": "kotlin-util-io-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.4.21/kotlin-tooling-core-2.4.21.pom",
+    "sha512": "719370060bda49ac1a7786d00821dbd880f36435ba0e4b68c211a2ed2054f74353c615fbef7da28ffa61954fb8a24a537294c651ef2596b1a0399ffd52af9ab2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.4.21",
+    "dest-filename": "kotlin-tooling-core-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.3.20/kotlin-util-io-2.3.20.pom",
-    "sha512": "6f8d3fbe8b170080552290932523b0db4ac4eaa360c1c95fdbbe4eb7272a0c59b3d817e4e5ef07ae96d5956e9c87a97bc92e3915d6096e2ee0ce6587510f6208",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.3.20",
-    "dest-filename": "kotlin-util-io-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.5.0/kotlin-tooling-core-2.5.0.jar",
+    "sha512": "4b835263ceb3ff7ee721e71d7c60b80f5a1157db62b646fc9c9c9fb5c59f437912a72cffb62451035f66adfe324b4efb3384aac0a40b128cd95185146342f321",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.5.0",
+    "dest-filename": "kotlin-tooling-core-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.0/kotlin-util-klib-metadata-2.3.0.jar",
-    "sha512": "5e568c0f409ba9144375e6af7be303d443e95471ff05aa7b04b9b058dc14f0c985d720e4d2989d2d256d4212f8b1e9e1d1a51b98241b1c6109cb680b4b712800",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.0",
-    "dest-filename": "kotlin-util-klib-metadata-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-tooling-core/2.5.0/kotlin-tooling-core-2.5.0.pom",
+    "sha512": "b7813fda54381637b677ef69fd047251abe31d3ee15e4f322ec73c62503050a7348ccd19783a030d13f17c6b4e35f56deb96bf7d2f946e03175e77b6d8676056",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-tooling-core/2.5.0",
+    "dest-filename": "kotlin-tooling-core-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.0/kotlin-util-klib-metadata-2.3.0.pom",
-    "sha512": "fb2f15c64f10958f6124e6f7740ce67e3ee019849d7c6dba290674c4953b03ab49f885ca3f6f8350825c229d283efcf6ac952d34828bb04b9ce3888c2920d7c5",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.0",
-    "dest-filename": "kotlin-util-klib-metadata-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.4.21/kotlin-util-io-2.4.21.jar",
+    "sha512": "228c7bc8ee079102d339ca73a04f7d0d1406fe23259eb83dd1a5a7bbf0e0421a632c74f622feb1df7d744f4c58e7e7a828e19e4d09a3f41737a2c1ca9670e6a7",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.4.21",
+    "dest-filename": "kotlin-util-io-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.20/kotlin-util-klib-metadata-2.3.20.jar",
-    "sha512": "6df32c88a03cfb410860d31a2bcb2376af0737a0024b4fb3722f0c9d9c5111a5b13c3c5ca2645319b3c05a0f5f207146a46328ab711ab7ee66eeeb19143fe51e",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.20",
-    "dest-filename": "kotlin-util-klib-metadata-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.4.21/kotlin-util-io-2.4.21.pom",
+    "sha512": "bbb238bfd8a39b5971ad34ec52fcfb5f980e4a8fad90af662a525e3815100647b8d6351baa3000903d8a5d1be58e5274f67e639a318daa0ff4b94fc56adc7aa2",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.4.21",
+    "dest-filename": "kotlin-util-io-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.20/kotlin-util-klib-metadata-2.3.20.pom",
-    "sha512": "f62c656e5e0d287aceb990824d683b9f9fc876cac59b7aa3894290192ec821e097c8c8c1b04d3b4c5ff11dd97b70a25f6eb9570369c350fe25fa53c57a116381",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.3.20",
-    "dest-filename": "kotlin-util-klib-metadata-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.5.0/kotlin-util-io-2.5.0.jar",
+    "sha512": "01cb9d17a659bddcae664f436f12fade5afc597ad95b37079fce029b8b03b12f4a1bb8f4570b483cacdd6ee9ac208c25aff659c115df745347b8a1feb1c0d5c4",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.5.0",
+    "dest-filename": "kotlin-util-io-2.5.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.3.0/kotlin-util-klib-2.3.0.jar",
-    "sha512": "2bdbbe56ceaaf9cd4ec981042f3109626c311db7981ee623e6c64d381d137061f3ac02fc408a5092f4af2e8dafd94cf7a8a73b967918fd46317a165727be327d",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.3.0",
-    "dest-filename": "kotlin-util-klib-2.3.0.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-io/2.5.0/kotlin-util-io-2.5.0.pom",
+    "sha512": "efd1d0920ed62d9d3a0b3d3a9ebe2ba510da9cf42d9b893cb1570b0e528cb3d9621b88542cf9970c9df333c10ebe2966ce9b2153ee11ba8bd510d6968dfa07a3",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-io/2.5.0",
+    "dest-filename": "kotlin-util-io-2.5.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.3.0/kotlin-util-klib-2.3.0.pom",
-    "sha512": "7f40c80e7c8f65739e892e01ba536f5e57db816af3f94e1ebf660a986e03dd5bb6a71df670a2c03a25148b917d4fee8a13ba7d05975250ac57f12c0186cebed1",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.3.0",
-    "dest-filename": "kotlin-util-klib-2.3.0.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.4.21/kotlin-util-klib-metadata-2.4.21.jar",
+    "sha512": "e9a7cdcdf3d8355b0678ed7fdf18d04fbc1a5896966d25e00c6c9b46b2997290f2087b543a5b10805da4072843896dc3b5e98a55d7c2f682dd174bfd047bfa49",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.4.21",
+    "dest-filename": "kotlin-util-klib-metadata-2.4.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.3.20/kotlin-util-klib-2.3.20.jar",
-    "sha512": "f209926b4c968d477f937f5e8b2a77be5e23b5f7f83265f1195b3e99137d3a5a261f1d26a6d5f3b05e9554f2e51806a065ede87526d031269f38bfd2a8e69f92",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.3.20",
-    "dest-filename": "kotlin-util-klib-2.3.20.jar"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.4.21/kotlin-util-klib-metadata-2.4.21.pom",
+    "sha512": "3cd65191aec97a577877c152733933681f8cb19e939647beb8985dea17cf135f84afdc135a55283c07b6c110f1b38faf200f74c4c57ac7b7783635580a80533c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.4.21",
+    "dest-filename": "kotlin-util-klib-metadata-2.4.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.3.20/kotlin-util-klib-2.3.20.pom",
-    "sha512": "243572d543df5b6986f43e572019968074d2aa4ae5154ba0659b4604d21fe6c34f21637475b8ede4f820171f1904365dda55e5f95f84089a2a5a4090cdcb18e3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.3.20",
-    "dest-filename": "kotlin-util-klib-2.3.20.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.5.0/kotlin-util-klib-metadata-2.5.0.jar",
+    "sha512": "65c7fb61d1f41e83aa20d3fa49d65923b291e978cb5d7b0975df383e6eae42e1bc62152534014df92ddbc821f863d17b3844cf198e0676dbe0262628714b6d7c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.5.0",
+    "dest-filename": "kotlin-util-klib-metadata-2.5.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.5.0/kotlin-util-klib-metadata-2.5.0.pom",
+    "sha512": "c1528cf5cca84099130400053b0c1a72e3b183dfe5c8d9d8817a280c78d830a6785991a6eddbf358887b03ed67e07e4f9506420c8ddca49774981d13e08d1f22",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib-metadata/2.5.0",
+    "dest-filename": "kotlin-util-klib-metadata-2.5.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.4.21/kotlin-util-klib-2.4.21.jar",
+    "sha512": "60a38df5f07f1f2d38fe9823d98c1c46b80421bf1ffdbdb227dfe5de41360acf3ad1116d83bd5c6339d28afc3c4ed8226d0b0fe6ae336d5adc82ed7732d8886c",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.4.21",
+    "dest-filename": "kotlin-util-klib-2.4.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.4.21/kotlin-util-klib-2.4.21.pom",
+    "sha512": "6ed24a12f87860b159bfbbe85347e5a473af3cc9c849a65803c631d37e8f3d936949622721ca36b462eb0a1aa1dcb613cc334ad60b37cec291a560246b72e024",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.4.21",
+    "dest-filename": "kotlin-util-klib-2.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.5.0/kotlin-util-klib-2.5.0.jar",
+    "sha512": "f328aea705ffbdfabc75d80aae70bce318b8ee310e3a609714f69f210990c90ec4803d40894ebdcdffaa15ee22d68596b79d1ab6c774036b44173d108b6bedf6",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.5.0",
+    "dest-filename": "kotlin-util-klib-2.5.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-util-klib/2.5.0/kotlin-util-klib-2.5.0.pom",
+    "sha512": "fe50b912af22563c88df23eafc225ba25359d46a5f81d1c67533135bd4474f91bf5249887cb873e337a139ab8f023b51813e58c9474ae3b1580266e7b9ac5284",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-util-klib/2.5.0",
+    "dest-filename": "kotlin-util-klib-2.5.0.pom"
   },
   {
     "type": "file",
