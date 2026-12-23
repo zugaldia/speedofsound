@@ -1,4 +1,4 @@
-# Gradle wrapper: keep it on the version bundled in the Flatpak OpenJDK extension (9.9.2), which builds offline from the
+# Gradle wrapper: keep it in line with the Flatpak OpenJDK extension (9.9.x as of 9.9.1), which builds offline from the
 # generated sources and needs the matching kotlin-dsl plugin. Kotlin 2.5.0 is fully supported up to Gradle 9.8.1.
 # https://github.com/flathub/org.freedesktop.Sdk.Extension.openjdk25
 # https://kotlinlang.org/docs/gradle-configure-project.html#apply-the-plugin
