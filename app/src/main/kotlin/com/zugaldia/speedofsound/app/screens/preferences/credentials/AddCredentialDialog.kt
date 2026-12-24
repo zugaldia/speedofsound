@@ -52,7 +52,7 @@ class AddCredentialDialog(
 
         val preferencesGroup = PreferencesGroup().apply {
             title = "Add Credential"
-            description = "Use descriptive names like \"Anthropic (Work)\" or \"Gemini (Personal)\""
+            description = """Use descriptive names like "Anthropic (Work)" or "Gemini (Personal)""""
             vexpand = true
             add(nameEntry)
             add(apiKeyEntry)
