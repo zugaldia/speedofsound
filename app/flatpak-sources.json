@@ -15,66 +15,66 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/2.75.0/anthropic-java-client-okhttp-2.75.0.jar",
-    "sha512": "db3eaa9d7911d69328639fbd717203a236aa4ceb50e6365e1b355b12511f98f81f4ae3ef80103f0a997b069c1793acd989f1a9bc07ef0e908d96e2f6880c28f9",
-    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/2.75.0",
-    "dest-filename": "anthropic-java-client-okhttp-2.75.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/3.27.0/anthropic-java-client-okhttp-3.27.0.jar",
+    "sha512": "77f050a35c288faa7e379161f920463a9b98598e1f0e695ecb553bd6f1bc7c07fbcea5acd32d5d32e097a568b23b5e50f8fe22d43a6884fb0403e47375ce7b6a",
+    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/3.27.0",
+    "dest-filename": "anthropic-java-client-okhttp-3.27.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/2.75.0/anthropic-java-client-okhttp-2.75.0.module",
-    "sha512": "6c5281cc31ed8f337a7d1f6d26cd4e8cd424182e967a0f147f52bfce0f12f754eed52cb48baee91c3393947bdd6f0de187b861108af8776ddc5f7becac002389",
-    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/2.75.0",
-    "dest-filename": "anthropic-java-client-okhttp-2.75.0.module"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/3.27.0/anthropic-java-client-okhttp-3.27.0.module",
+    "sha512": "94de22331ad6f4514f59c1ff9d4b687e0fc76a1ba194ab9d52f8f1c5de88a7f3e117a52b38303a263872d038c9f9c495305af7d9f9bc06b2b0ede8a25c8986a3",
+    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/3.27.0",
+    "dest-filename": "anthropic-java-client-okhttp-3.27.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/2.75.0/anthropic-java-client-okhttp-2.75.0.pom",
-    "sha512": "6983bfa8615707941c2a7715757992ebe07ef05e90876a77f5703b0fcbfd74656f7663fd722467c28cc2e7e988d55e4716a17691a2e31c8b780a87236548ba28",
-    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/2.75.0",
-    "dest-filename": "anthropic-java-client-okhttp-2.75.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-client-okhttp/3.27.0/anthropic-java-client-okhttp-3.27.0.pom",
+    "sha512": "4a93044720df987e7e89ec97ae40eeb102436f07bb92571ef71547cbb005747a66b974ecfcbee9f8dc511a49c882df6a00b412b49b708650a993d8a64eab7848",
+    "dest": "offline-repository/com/anthropic/anthropic-java-client-okhttp/3.27.0",
+    "dest-filename": "anthropic-java-client-okhttp-3.27.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/2.75.0/anthropic-java-core-2.75.0.jar",
-    "sha512": "2902bdef95a6b9fa3921a6a2ff652faedefae8bafa9ba74cbf1b146f2d2c78de5f8fe1a24e5d6e81b5c4b6688c14492215c14e39051449c5fbd1698d02a26b9e",
-    "dest": "offline-repository/com/anthropic/anthropic-java-core/2.75.0",
-    "dest-filename": "anthropic-java-core-2.75.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/3.27.0/anthropic-java-core-3.27.0.jar",
+    "sha512": "15afd8237c4c696a5deb86ed3d621be4884b97a1fad1ac776ee5ba98a3f35b2034c5c70ef406c7a9619dbe9a408ccce612833a80e8a7d217996dd19dbd75a850",
+    "dest": "offline-repository/com/anthropic/anthropic-java-core/3.27.0",
+    "dest-filename": "anthropic-java-core-3.27.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/2.75.0/anthropic-java-core-2.75.0.module",
-    "sha512": "46ee4bc05fafc2e382a7ec5917c1a4b58e0bf0ef9bef4160921359aa8579cad7f34371ba9e6ed88b1be73dd4f85d7132046940b5d92d50ee636822defac1b707",
-    "dest": "offline-repository/com/anthropic/anthropic-java-core/2.75.0",
-    "dest-filename": "anthropic-java-core-2.75.0.module"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/3.27.0/anthropic-java-core-3.27.0.module",
+    "sha512": "0d95a033e2552c4dd98786a108c28d1362ce2a7468906fb8a66c0690e4d9ad074e7c4a976e37218776c8e82bd2d334c161e36457fcf447f17beb50a36dc8e1df",
+    "dest": "offline-repository/com/anthropic/anthropic-java-core/3.27.0",
+    "dest-filename": "anthropic-java-core-3.27.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/2.75.0/anthropic-java-core-2.75.0.pom",
-    "sha512": "492e1b1da3a18baa4af981579a84a0f3851d9bc7fa901c4b80a3369b2cacf1f47dafbb0e38ae851e3bd9ebd33bf54bb002a51ce9e35a090807142c556b84589f",
-    "dest": "offline-repository/com/anthropic/anthropic-java-core/2.75.0",
-    "dest-filename": "anthropic-java-core-2.75.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java-core/3.27.0/anthropic-java-core-3.27.0.pom",
+    "sha512": "051ed8b34a3f708470d413a7e3871bc58aea86ec5cbdc2c7b76f082d830ba55d894f1f858208c4ba58d5b08b7acd11ef46d77014775c0f94d2be5b2e204c65a8",
+    "dest": "offline-repository/com/anthropic/anthropic-java-core/3.27.0",
+    "dest-filename": "anthropic-java-core-3.27.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/2.75.0/anthropic-java-2.75.0.jar",
-    "sha512": "d786c38dd337effb1e7176de3f0f9533096160b06e98981b28a8d0dbaaaa0b44b4d386038bb13b9e3aefe0bc862e545bb04a0cf1cffd8a882852ef42623d4f1b",
-    "dest": "offline-repository/com/anthropic/anthropic-java/2.75.0",
-    "dest-filename": "anthropic-java-2.75.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/3.27.0/anthropic-java-3.27.0.jar",
+    "sha512": "4ef7e0bd8f1e2c57ca9fb066bd71cc7888d50143643894eaffb0d10c3f88560beeac9fafbbb6477f2d420b65440fcf4b4017707e6829c67430d2b1c58d2f1066",
+    "dest": "offline-repository/com/anthropic/anthropic-java/3.27.0",
+    "dest-filename": "anthropic-java-3.27.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/2.75.0/anthropic-java-2.75.0.module",
-    "sha512": "33fac93cc313b2ec6ce3a847b0ea2ae46858b1209651efd6a86e8baf8143b776bae3463d55ac4a085def4ac86f9c597ad10afd51017e4ab9addad388b69249fb",
-    "dest": "offline-repository/com/anthropic/anthropic-java/2.75.0",
-    "dest-filename": "anthropic-java-2.75.0.module"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/3.27.0/anthropic-java-3.27.0.module",
+    "sha512": "044795ee2d69e4dae662fb119c57596081c04edc23d9ec0d6e14dd5ae48662a96be7d773938f3472e2f2a1089b1836bb76be9679ec3460fd4c5db3c5c020e5c0",
+    "dest": "offline-repository/com/anthropic/anthropic-java/3.27.0",
+    "dest-filename": "anthropic-java-3.27.0.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/2.75.0/anthropic-java-2.75.0.pom",
-    "sha512": "bd75e134e66ffe642f5d688c7d59446d3c3101b7a67f4806a39ab0d1bed255405d21b87a56bdeda79bcf24547c04190f372495d3800f4cc1324e31d8e78d2683",
-    "dest": "offline-repository/com/anthropic/anthropic-java/2.75.0",
-    "dest-filename": "anthropic-java-2.75.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/anthropic/anthropic-java/3.27.0/anthropic-java-3.27.0.pom",
+    "sha512": "a0a18beeac670482b34e703238a72b3f2a79fda09c6ffa8e25dfd73ef01133c3be043d3dc8c1ba3113addb4e8865e76aa2ed93822d053da4b88acb8c9bc05a17",
+    "dest": "offline-repository/com/anthropic/anthropic-java/3.27.0",
+    "dest-filename": "anthropic-java-3.27.0.pom"
   },
   {
     "type": "file",
@@ -106,38 +106,38 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.9/jackson-annotations-2.18.9.module",
-    "sha512": "48f352ce64351b97c64d7864f58e2154f5a7f38334d8dcb89f335248529e2efc83d00bdc81383a8de61ea6f26a4e11c85793a06f248a672792f863936dd51079",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.9",
-    "dest-filename": "jackson-annotations-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.13/jackson-annotations-2.18.13.module",
+    "sha512": "bcdd8a4879fdcd528214b1dcebd5878fdf65360257d603625786726e3e1d902a9f48dedf8ac1bdf3755665c435781536b67849db85820b89dfc8d1b5368d4aaa",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.13",
+    "dest-filename": "jackson-annotations-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.9/jackson-annotations-2.18.9.pom",
-    "sha512": "763caaa7d5967870162aab46f5854abbb04aa961654d7085480c3368507f4c7d6606b524ac87d77db9299149c94d03530dec2457f0717e4b96dac88e1eeb27dd",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.9",
-    "dest-filename": "jackson-annotations-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.13/jackson-annotations-2.18.13.pom",
+    "sha512": "cbcc0e503260f568d23ac461a102a6a48199bbf6c916a216c5e48233cbffc2b97c8ea1af71c1f8097189f0a16ffc52d2df228bcdef71eacadd24c36949bf2181",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.13",
+    "dest-filename": "jackson-annotations-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar",
-    "sha512": "22a2ce8150c380b9dc00bfbdd026f26e626f483e8ceebfbb2087e9abd63462781daf4e18ca09543a7d0eb7b5c5625f02332d3251e29c2abc6016d69a7194a565",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4",
-    "dest-filename": "jackson-annotations-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar",
+    "sha512": "d832a99867acc2d5afb2596da760c50e6a6b54c1bbc8e6c4186f267a16e1d55c7a916ef8b034ad6b277c41e3342b91dcdc2e3dcea8bdccfe89e7c147894591be",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.21",
+    "dest-filename": "jackson-annotations-2.21.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.module",
-    "sha512": "e5fa85ff66c9e674f6dd1969ddaa4644e4f594d630848bde0c8a1f476638de3b33288b0c009029831ac85f5b011398d557326062d2b2b6241294c057440dfe15",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4",
-    "dest-filename": "jackson-annotations-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.module",
+    "sha512": "c3aa4b8d600135abc68cdbaa19277861960172a9baa76f125a2ea58392787edb1ae69047ffc2ce77e8c93ecc3c24302a8b842eb745c0137f93f6be3ad3e2dc25",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.21",
+    "dest-filename": "jackson-annotations-2.21.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.pom",
-    "sha512": "704d79fdd1a452e34c2ada68b446fe1aacfe29c07fa10cca0ae729bbd620bab4f4a5662bfef08cbdf80cbaafafcc11d48d3fcc9e76d260766545bbe02a5e76c5",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4",
-    "dest-filename": "jackson-annotations-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.pom",
+    "sha512": "fe4b58ec957920026916ddf034cf6e200e17310da01bc58bfa176d06d14f084a64f195701f68cf62ddd656f33cd9ff66bab8705059a67b5a2ece86e5addbea15",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.21",
+    "dest-filename": "jackson-annotations-2.21.pom"
   },
   {
     "type": "file",
@@ -155,38 +155,38 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.18.9/jackson-core-2.18.9.module",
-    "sha512": "647dd183c07041646b0761ab7a3568f898f82a25191da34654a2db37556b9f4d028ad5dca00a15464f7b24f9c24dbe01aea88289ed31174348bcad4a9861dbc4",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.9",
-    "dest-filename": "jackson-core-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.18.13/jackson-core-2.18.13.module",
+    "sha512": "27a7afe9ea13498f158de8bc0f0b3e64b8fa74fc1657bb4cefc9bd0dcdf8e981d2b921846e325dda27b7e0077a85bb19d579693db111573f8072593675e417b3",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.13",
+    "dest-filename": "jackson-core-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.18.9/jackson-core-2.18.9.pom",
-    "sha512": "328a12416944ff0795c35dd726e98022ad502564fcd119c659d9b909509ac853335aaddbab6f5329e3163f1ed0d4e55ef182d31a6112f1fc33a1787b56b39a9f",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.9",
-    "dest-filename": "jackson-core-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.18.13/jackson-core-2.18.13.pom",
+    "sha512": "23a5456673c2d1184c3161ff859f78cd0f8f96e1ab7e9f86960425e2c76c078f2818fc067d8e82a5ec83f64d1b75cde2b581ccd55ed9e1af0d818636083f67da",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.13",
+    "dest-filename": "jackson-core-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar",
-    "sha512": "987de559d452fb78557c038a02289454cf1354985bdb79df1087c5bc33db35c9510ee6c1c1dd3816e220a86a35d19820a8c32176a7d4fc4e5d3c7e65df5536d4",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.19.4",
-    "dest-filename": "jackson-core-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.21.8/jackson-core-2.21.8.jar",
+    "sha512": "afdde0d5cf8ea50c34968e02c4cfbf2c79cef2498bec3eaa4c85e2ac69bcd4b30884ebbbf22d52de35fae19095a2d624d3602e5c6b5c514a4ea9a6a8e4e97f10",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.21.8",
+    "dest-filename": "jackson-core-2.21.8.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.module",
-    "sha512": "f2a42feb64953724ffce011fce6881bcfe07abd64b0c4df1b021f28295534c52a0a22f1c7698e35871cd4ff8fdff6c152d692e615db4ce0a9986b4d82bcb2490",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.19.4",
-    "dest-filename": "jackson-core-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.21.8/jackson-core-2.21.8.module",
+    "sha512": "ed6c19c60eaf926479643b7764e8b8b13e776649026dfbbdd733079c0ae6ad8a425b3c95e8bfa3350fa28ff9d39b6cc3ad3fd0c91ad5ebdf365d6d51a7def949",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.21.8",
+    "dest-filename": "jackson-core-2.21.8.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.pom",
-    "sha512": "ad2ac9ca939c025bbc04291d04ce388fc07be4cb474f5dfa59aaddb49123284c87c660b9795fbc6986092d893456b815e7dd9c218f685794cf0c657e426cb110",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.19.4",
-    "dest-filename": "jackson-core-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-core/2.21.8/jackson-core-2.21.8.pom",
+    "sha512": "245a80b7f02e3eeef528a96b82ed781935b36523888f2af4e0eaa0d4ac59357ea14203bb9d70c3480a6f82b5018d8a8e6223ffd7a6ed5fc58ab56843368bac40",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.21.8",
+    "dest-filename": "jackson-core-2.21.8.pom"
   },
   {
     "type": "file",
@@ -218,178 +218,185 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.18.9/jackson-databind-2.18.9.module",
-    "sha512": "0778e71ad81bcb04c7e1dbf10594a00c67c03c0af18d994f04e53a24527db6db7aba422bac6d9cb584db191becde1257ff725b485bd0da953a1ecf82185bc432",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.9",
-    "dest-filename": "jackson-databind-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.18.13/jackson-databind-2.18.13.module",
+    "sha512": "677b2cd113a2382e72dab212a1039895708b60f92434e6ed4e9a135099743de6a078f11134d181446c8e836b69602a64dec61421ddeed92311936e3e9ee2c72c",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.13",
+    "dest-filename": "jackson-databind-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.18.9/jackson-databind-2.18.9.pom",
-    "sha512": "4f1dac109b5fae4e5d73511b6781986e08ce5e0a7e0a88454185ca29409eb429345d0ae00618d8f4d02a2718c98e80bfae1e661ceca10efe8ab5247893b274c0",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.9",
-    "dest-filename": "jackson-databind-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.18.13/jackson-databind-2.18.13.pom",
+    "sha512": "bb1a6f17f29f26240ca91945026b38c39b8ad7cc5ee29827e833eeaf4b423692b96789c5bbcf54a9e2600f9f3b639d002b4687e67bd3d5dab81b7476fe4e8156",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.13",
+    "dest-filename": "jackson-databind-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar",
-    "sha512": "02a80c97ea12874f66802cb2c8909e5358639b41050bd04da495c0ee8db496a0d9d609a3c62a1dca7cbd89681bf340d6f6dbc507d4f21602aa1a7f31b2285ba8",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.19.4",
-    "dest-filename": "jackson-databind-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.21.8/jackson-databind-2.21.8.jar",
+    "sha512": "c59dd9b44473a279ac1d558257df10c121adc910d125e045ae72aa5df441b9512f3a57e659cfe0b74f027191b8b6adca8139ad58325f49e48d2f9a37cb4f40b7",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.21.8",
+    "dest-filename": "jackson-databind-2.21.8.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.module",
-    "sha512": "2ee0083346f98ce70f6fc4e95378147366110ac16f228e24576e86cc12fb46c3195918e2ff88898b495928ca14f9ba765e88752ca9806caff748cc2530e4cca6",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.19.4",
-    "dest-filename": "jackson-databind-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.21.8/jackson-databind-2.21.8.module",
+    "sha512": "8e5f3b750d4dcbc7b0f5cb0a58c124e417eacf0a75c3b00e48a61b8d5035330e51c7264600794699bc821b79647474077fdbdf357223a9209fb17dcf230de232",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.21.8",
+    "dest-filename": "jackson-databind-2.21.8.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.pom",
-    "sha512": "2a3fd920fbe86e161ac638f214576b6d2345ff7533e6e412d3fcfd4b4be5c0840999b99d8fc3ed17532668e13130a399cb50b16f890a8e9d7d103d6894ce8f70",
-    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.19.4",
-    "dest-filename": "jackson-databind-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/core/jackson-databind/2.21.8/jackson-databind-2.21.8.pom",
+    "sha512": "add4ee4c80afd545fa5eb843d81c34337af290dc1c6a1abe8f1699ee77e64c42cffee27317946080c5212b512c51c903b139128257daab55d2b8e384d53a1e75",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.21.8",
+    "dest-filename": "jackson-databind-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.19.4/jackson-dataformat-avro-2.19.4.pom",
-    "sha512": "a8611ec1d87aa856e5bf40420ec7f81cd90a6bbe41aa4bfe98bd6e7c546f8a5476c645fb34478223a3431ba65d313d3e789a3f1634541f7e8ebdd6310cf9c224",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.19.4",
-    "dest-filename": "jackson-dataformat-avro-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.21.8/jackson-dataformat-avro-2.21.8.pom",
+    "sha512": "3c9694f49d665030377c2f0c6518ad70d816e64d3385996cd451c8deb18a53b7afce2225509518366ca79d450578a903a011805267b86625d590cd7dce3ba4d2",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.21.8",
+    "dest-filename": "jackson-dataformat-avro-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.19.4/jackson-dataformat-cbor-2.19.4.pom",
-    "sha512": "20a4c8b2de609e092625b33238c1a053247c842c394cdc31e77c52b4c1d93e03c66fd57daea9f85960ddaa6658fe1782e8e20da4f83f06c0ed777c37e89fbb88",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.19.4",
-    "dest-filename": "jackson-dataformat-cbor-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.21.8/jackson-dataformat-cbor-2.21.8.pom",
+    "sha512": "c72fdebc7127e356b088fa8b659c127510e4bbc53cfdf8f83adc9e1efa1913ada7c6eebb9a16a137119275081da01cc633a9c83aaa88830d5369b378fad45d95",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.21.8",
+    "dest-filename": "jackson-dataformat-cbor-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.19.4/jackson-dataformat-csv-2.19.4.pom",
-    "sha512": "521cc599036e08d66f4e664bc22a2b9efd7ce411a8e493de9dfcdc851646513cca390ef34ef22fbfd27382fbab67b7c8f239cf306c499840462c78b06ae675db",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.19.4",
-    "dest-filename": "jackson-dataformat-csv-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.21.8/jackson-dataformat-csv-2.21.8.pom",
+    "sha512": "5116187c0f0451454a9b7ec8cf1b7218708f665dc6c941ba37d8bde4495eb358fe02e158176277949cafa04d11957fc09f4f2a35fdcd1bee897fa9cd7b150e9d",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.21.8",
+    "dest-filename": "jackson-dataformat-csv-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.19.4/jackson-dataformat-ion-2.19.4.pom",
-    "sha512": "1bf302c1d8d53ac67d8ab78786455a767f97b2553129b20a6df506ba76f09c48452993508c420d9027623d175a895a99239412060d4302a40c73abe968cacc7e",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.19.4",
-    "dest-filename": "jackson-dataformat-ion-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.21.8/jackson-dataformat-ion-2.21.8.pom",
+    "sha512": "ceae9d8de34d3bc9c58fea613b19e998ea2a8b94a79df5c608841b620d16f3c6dad93a01dbe347f8f3da9608abfa3a79322995a03ba40dcf1040e213b3240490",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.21.8",
+    "dest-filename": "jackson-dataformat-ion-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.19.4/jackson-dataformat-properties-2.19.4.pom",
-    "sha512": "09aaeb94b48e9e78858bd93ec6fcb19ff61b3e3c4c23325f9c69e383caed79e303fdf73ad85e28d8f6fe16f774145754d2cfec09186cc5ebd541a2f7f4f45eb5",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.19.4",
-    "dest-filename": "jackson-dataformat-properties-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.21.8/jackson-dataformat-properties-2.21.8.pom",
+    "sha512": "737fd12781b86a4df7c77429fca1079abbcabc64f43cc4f8fabc8afd2567c5753f65249137e960a67a1bdcf8bb8aa0f71ad9535ff5b50edb78455fb8a11b96fb",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.21.8",
+    "dest-filename": "jackson-dataformat-properties-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.19.4/jackson-dataformat-protobuf-2.19.4.pom",
-    "sha512": "fbb024d3114646e1a29ab8eecc4a692a10c7120f1ac3f93aa444b987e642819869beab8672907215c0eae67f92c82a8bcfa2b92a207f40a026630c286da84bb5",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.19.4",
-    "dest-filename": "jackson-dataformat-protobuf-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.21.8/jackson-dataformat-protobuf-2.21.8.pom",
+    "sha512": "8a1bccdf2e37f51007866e9af7bbcb44b4d06f15cf9516a910d63463991e8f358596c414d27c74a68292367293e9d00769e4d39a8210b57933f2d734dbb41e0f",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.21.8",
+    "dest-filename": "jackson-dataformat-protobuf-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.19.4/jackson-dataformat-smile-2.19.4.pom",
-    "sha512": "a706dfa3185957ace2a03c9cdd1a727acd53f658cb0a860bf938ef5645fc442647630f29ff0dda5bfbcd123a9792b19c9722d38023b81c550fa8b3ec2eaed413",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.19.4",
-    "dest-filename": "jackson-dataformat-smile-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.21.8/jackson-dataformat-smile-2.21.8.pom",
+    "sha512": "9ab8ed84d8d8cb6d97296bbca625152415a8ad1a420a05f8632ce79f63ba08b272b15921d42e710f257aa831d294e4955cf2080863e0e3939b2e6d9853c4b17d",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.21.8",
+    "dest-filename": "jackson-dataformat-smile-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.19.4/jackson-dataformat-toml-2.19.4.pom",
-    "sha512": "e9a9bf365b3aa05488809b5757faa7f13038c06196b5f538e222a006d2ba3493409539521565c0f4daa7b6f905620fb176d80228dbe3dee38fae96778f955362",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.19.4",
-    "dest-filename": "jackson-dataformat-toml-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.21.8/jackson-dataformat-toml-2.21.8.pom",
+    "sha512": "977d035282bb49b83fbdfa9fe3dce30a2c7956f5599d93f4a928d203e8c85ac991eb22c754183b855bcd8e8c3e009145aff3b78503903456e61443993e764eb6",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.21.8",
+    "dest-filename": "jackson-dataformat-toml-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.19.4/jackson-dataformat-xml-2.19.4.pom",
-    "sha512": "898121444c7b38e7e6bd3ee282315cd15cb81f8e3331543797b6071f076ba5eb3e11e3e3560a6490338093dde13d75ef41563b8646a36ce25d8caab123edb20d",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.19.4",
-    "dest-filename": "jackson-dataformat-xml-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.21.8/jackson-dataformat-xml-2.21.8.pom",
+    "sha512": "c17e86d071160b7581716b78b130acd096ad22d7dc4e3670f9bbad1b84f7e459151b3bfca53b36e80a28bb6fe4c4aeb5a011480065701c460b76747b1d53444d",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.21.8",
+    "dest-filename": "jackson-dataformat-xml-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.19.4/jackson-dataformat-yaml-2.19.4.pom",
-    "sha512": "7573ab48db5c0280300fc602e1b262b1e60d1581a224bdeec881aa1c8b71e093b249be61667053e0bd9066381a934dc7f3b4ca8d6adf21187262ef851008cf81",
-    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.19.4",
-    "dest-filename": "jackson-dataformat-yaml-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.8/jackson-dataformat-yaml-2.21.8.pom",
+    "sha512": "8df6b0cab77bfd44697def4346a26e93ee635a44aafd3ccb1cb97c645469e972bbd360a8c152a0b3719b7630b9a4a0762cb91ef0959c52716bad3e9c298d2d99",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.8",
+    "dest-filename": "jackson-dataformat-yaml-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.19.4/jackson-datatype-eclipse-collections-2.19.4.pom",
-    "sha512": "a6bc1b4d178947931f1a2c1f3bee8b48884bd7d3e2c4c981e2a403993c8c2e4043773f8f5b9fb596c3d71fa1c4458bd953e4f853c7352882b542e935d9ed8ae9",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.19.4",
-    "dest-filename": "jackson-datatype-eclipse-collections-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.21.8/jackson-datatype-eclipse-collections-2.21.8.pom",
+    "sha512": "ef64eb4f638bfb69f9ca193ac993855b964f439871b7b1ba6e6a5b5328d99e23b8111e330937e23480802e609ab5cdd4da17a939791aa9d16293cf0372056e45",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.21.8",
+    "dest-filename": "jackson-datatype-eclipse-collections-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.19.4/jackson-datatype-guava-2.19.4.pom",
-    "sha512": "3d99711aaf5d372983f12b2f756b323de9ba49a95c88b3e73237d26301320c9e231a8c70082bc678a7476aeb450571e357fdcfb11eca8374e569649d806a29b5",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.19.4",
-    "dest-filename": "jackson-datatype-guava-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.21.8/jackson-datatype-guava-2.21.8.pom",
+    "sha512": "e2466665c9140ee0e7638ec6b9f8358841843eba2f3bbf0479cd1c510937ec5eabfc3b0f25b00eb742417257c347b7fa155376c499e77aa9a0f4062d260c894d",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.21.8",
+    "dest-filename": "jackson-datatype-guava-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.19.4/jackson-datatype-hibernate4-2.19.4.pom",
-    "sha512": "39ce15328c7adff20821838467053fbc7e123246830f66eb8a2e1066e1fb83466589c23d19d1a3d904ace650b1adcdceff3f2af8ec141b6e8e89c3b3626a0618",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.19.4",
-    "dest-filename": "jackson-datatype-hibernate4-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.21.8/jackson-datatype-hibernate4-2.21.8.pom",
+    "sha512": "3a8c84cdfc5e3986e2cb29e4bdd3fce8bb23fa031006cf612db1355a03852ca51f109cc17ad813791173c26b107ad6f5676367972fde72c25450989915098d75",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.21.8",
+    "dest-filename": "jackson-datatype-hibernate4-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.19.4/jackson-datatype-hibernate5-jakarta-2.19.4.pom",
-    "sha512": "4a29e13b955623d97cec6e3b0d74950a4f57b3162a4af455dadde562f502122d078152fd2d90b50c765460aa4443435fddb43868cf222ca9321412d340dc383c",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.19.4",
-    "dest-filename": "jackson-datatype-hibernate5-jakarta-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.21.8/jackson-datatype-hibernate5-jakarta-2.21.8.pom",
+    "sha512": "4d2673c7205c3c9b7767fcb2dfe0df5e31e855338d6c8e80f64dd7bb42d0173394bb121a9c929d87766ac5b35d36e74b373ac20835bee92f4d3acdbef79a39b4",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.21.8",
+    "dest-filename": "jackson-datatype-hibernate5-jakarta-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.19.4/jackson-datatype-hibernate5-2.19.4.pom",
-    "sha512": "fae496ac83b699ed080b1cb40025161973884899f800f463e6901dd07c7e160768a76655c8dbfc153ff86d522fe030e1f1fc5a1d977bcf5c0fe0a07a29ed47b4",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.19.4",
-    "dest-filename": "jackson-datatype-hibernate5-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.21.8/jackson-datatype-hibernate5-2.21.8.pom",
+    "sha512": "aa0d4ee6a9edb0bb0e61fbd91d67c8ef61f7263b45daa460a5ae4ce1bb4aad017a9d26294c9e70db9b9c6635913694d57df64e30cc88c6764a563f3bb29bc947",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.21.8",
+    "dest-filename": "jackson-datatype-hibernate5-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.19.4/jackson-datatype-hibernate6-2.19.4.pom",
-    "sha512": "6f369719a138d190e1e38b10db72c28ee1187062d8e892a716a4a9364d563f75e0841fb46bb690982492f1111eda7a7e19b07d03875c04ec69280f243182ea78",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.19.4",
-    "dest-filename": "jackson-datatype-hibernate6-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.21.8/jackson-datatype-hibernate6-2.21.8.pom",
+    "sha512": "69978f76ca159a89700ca7a70cc2a399f93e4d92c068d39d4bcd7faeba134f0c678a047b8e50ca8fcb639ae0770d6c8200e8703e1b1b1142f4af129c22be6e74",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.21.8",
+    "dest-filename": "jackson-datatype-hibernate6-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.19.4/jackson-datatype-hppc-2.19.4.pom",
-    "sha512": "73d98a14ab353da70480ff863d0a6ac90b8c1179ed52b93ace241f44e0a5b35212feec49c8f80bfda58f270845e48eddf8bbba339e55684d7ae0d3b057eb3432",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.19.4",
-    "dest-filename": "jackson-datatype-hppc-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate7/2.21.8/jackson-datatype-hibernate7-2.21.8.pom",
+    "sha512": "5662f263d4a4381a9296e2ed781d8a6647d870336a70b9f9c528141029ef94fd02808b8f3777a1b54929d29791f062e66706bb0e5492fb140efb79c9ba88d741",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate7/2.21.8",
+    "dest-filename": "jackson-datatype-hibernate7-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.19.4/jackson-datatype-jakarta-jsonp-2.19.4.pom",
-    "sha512": "d1bfdf3925dcd4f552f49380e1195e4307fde513bb55e6d48fe4e8ef79f844b7b2a215487b2c9fc1948d35c88b5dc43574108c80391d68d732ca9d1a0789cd36",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.19.4",
-    "dest-filename": "jackson-datatype-jakarta-jsonp-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.21.8/jackson-datatype-hppc-2.21.8.pom",
+    "sha512": "7dcdd2edd27ba52c4309e2459c06364cf27a4733acab5e9e7c16e3a28e32dacfb63b328fac87959999afbdd56011fa00e90fb802da0f38d825511d9c30342caa",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.21.8",
+    "dest-filename": "jackson-datatype-hppc-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-javax-money/2.19.4/jackson-datatype-javax-money-2.19.4.pom",
-    "sha512": "85962aeb82d8d528d8613c0fba264996afecb213cfaf643d0c403a1be91a9015ba98d38e6cbbdc248812fa5b36d7673a8a8f04ab3b046c07e7a65c6ea3f0c8e0",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-javax-money/2.19.4",
-    "dest-filename": "jackson-datatype-javax-money-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.21.8/jackson-datatype-jakarta-jsonp-2.21.8.pom",
+    "sha512": "687fd785b1d231c694615fcdb7a2dc3f01304ce4064e591045c4e655fe072eb5a3a738280e581a54dbbb4996c9361608d865fef6fa46943eea3bdd134b66c39e",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.21.8",
+    "dest-filename": "jackson-datatype-jakarta-jsonp-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.19.4/jackson-datatype-jaxrs-2.19.4.pom",
-    "sha512": "36699a0ac8d7998e4a4f1d2eaafe1468ccc955db6ef85763d57f4272039963be97d4c94b08082a59b15cd0a8e832529234ae00f84108da0ff3da0085d8efb565",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.19.4",
-    "dest-filename": "jackson-datatype-jaxrs-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-javax-money/2.21.8/jackson-datatype-javax-money-2.21.8.pom",
+    "sha512": "a5a19e4dbf12715060e6834bc8965125235f28976b8b9a8b26f85c8d3dcfa597eccf2c3f92cf81b8c530a82f0371ca6777348747b6f18ad93477e99969308e57",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-javax-money/2.21.8",
+    "dest-filename": "jackson-datatype-javax-money-2.21.8.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.21.8/jackson-datatype-jaxrs-2.21.8.pom",
+    "sha512": "2392e30d5b6a47739c078396d31516803d4825427f640bd72bb1149e90157fdd03535185e3611968d965dbbdb85326c3f75275f24500a7c2cb5a4d4d64c6dbef",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.21.8",
+    "dest-filename": "jackson-datatype-jaxrs-2.21.8.pom"
   },
   {
     "type": "file",
@@ -407,59 +414,59 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.9/jackson-datatype-jdk8-2.18.9.module",
-    "sha512": "2ca22d537123c8d27d1ccc7c4b39f4251904e6ffd13bb52ede3b661aeb62810541cf9a9529074656b49c8d0090af0f0343660830049704499f8722e4a6ccadb2",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.9",
-    "dest-filename": "jackson-datatype-jdk8-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.13/jackson-datatype-jdk8-2.18.13.module",
+    "sha512": "599895d3467bd837864fad52de3566850bf59c591afe1ea3daf5c6ae3ca37b9809c9dd19297dbc5c06c13e4f8ce1500c8ec0b183c1f0d4d2f5dde207f1d2344b",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.13",
+    "dest-filename": "jackson-datatype-jdk8-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.9/jackson-datatype-jdk8-2.18.9.pom",
-    "sha512": "0ad8931ec15de214e8058f8604b0aaa0ae624961968e22535a48fdf333180d57f3680ea8e7189239ff590a4da61cac021b55e0ca353c5f38405919f94abcade7",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.9",
-    "dest-filename": "jackson-datatype-jdk8-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.13/jackson-datatype-jdk8-2.18.13.pom",
+    "sha512": "f002f22d20b58246e3419d2dafa15beed0840603277a8109f22ece388abe1d36a3af7a463b9f3a0ccea821f886c13f7a363e3d450c38ce054b57d251602d015a",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.13",
+    "dest-filename": "jackson-datatype-jdk8-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar",
-    "sha512": "ffc5c97117066efbbdb2a06aaeef8c5b0fbb156eda24016743e292c6038c64efb825dfbaff4f9e7aefa1db0cae6d945b29ae80d0411bb4159c597da5e0e77598",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4",
-    "dest-filename": "jackson-datatype-jdk8-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8/jackson-datatype-jdk8-2.21.8.jar",
+    "sha512": "b912cf9c498a500e4f13d24afbcfe5b1a2678807790c683593d13a9a648cebd1fef886d380addef4156b0f005b809ef099c6dc7ccf3a301a1ef9c700e66695b6",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8",
+    "dest-filename": "jackson-datatype-jdk8-2.21.8.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.module",
-    "sha512": "fb313a31582077649e27178127e83fcf95d21cabbde3f9733da60f484fc0efa6d2654e7f150f614fb1e920941ea7401ec50cd5c70ea19031420320bbf23c33e4",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4",
-    "dest-filename": "jackson-datatype-jdk8-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8/jackson-datatype-jdk8-2.21.8.module",
+    "sha512": "e764414b72435b2ac5da84437c557d657665d94aae8691ea277d4a97e693e40f6bc784f1498618c92588711d5298ea1e8776554505584df118d6237668dff1ba",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8",
+    "dest-filename": "jackson-datatype-jdk8-2.21.8.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.pom",
-    "sha512": "6c654e7408bea9355c118a39d4e153f5c55b4da0b63784086f0c33c2392db6c95e0c631b093113628003b79d64ae6d4d46fe9bf259c4bef1b600dda2c36fbc37",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4",
-    "dest-filename": "jackson-datatype-jdk8-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8/jackson-datatype-jdk8-2.21.8.pom",
+    "sha512": "1e19969f0a67905358a5160b689c37fa59c65bf215096df36d26af0044e0d199a357a825022231340db1d36d365d77fb9ceef57cc521e21faae14398d388540d",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8",
+    "dest-filename": "jackson-datatype-jdk8-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.19.4/jackson-datatype-joda-money-2.19.4.pom",
-    "sha512": "bae37bb3561fdfb42bd4e5533cf4e7677844316e665b8dc7cbea61b95e2986650bc39eb755f179eca83b83f24acff79782743a1806ecfb5d63ab073c13cddabb",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.19.4",
-    "dest-filename": "jackson-datatype-joda-money-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.21.8/jackson-datatype-joda-money-2.21.8.pom",
+    "sha512": "75db1ddacbe2b5173409c01fddece3058e29039acd7def6e70e7ac5b30c8410507873232e48545572e4f55137c5b19c10e3ddde796421dcda3653060dded8332",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.21.8",
+    "dest-filename": "jackson-datatype-joda-money-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.19.4/jackson-datatype-joda-2.19.4.pom",
-    "sha512": "f307953c46e26cb90fbca004e49ec837b9e5cdf24040fbe0e66e351d2b346ba588a11e456b52102bd56f1506ca8efa9d3688a1a7c6b0cfdd4aa8cc658970affd",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.19.4",
-    "dest-filename": "jackson-datatype-joda-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.21.8/jackson-datatype-joda-2.21.8.pom",
+    "sha512": "cdb925a0f8527c2d681d019a1aa44c30fae1bb4e167414efd31fc1e1a8fc4b1adc283b5f855189488559b83e83eb3a10d2379e6bf2d0af1a686a7d95825f0ad9",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.21.8",
+    "dest-filename": "jackson-datatype-joda-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.19.4/jackson-datatype-json-org-2.19.4.pom",
-    "sha512": "e52c61a10ee22600bf26d78542eb31e2e92eaf70ea1fdab8d1c1ccb796b524fdbcdb364e03cc86b01fc96d0b3da44a23cfbc1f2be89bd8a2ab5fd8a592dea783",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.19.4",
-    "dest-filename": "jackson-datatype-json-org-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.21.8/jackson-datatype-json-org-2.21.8.pom",
+    "sha512": "e7105349d84d26a2d91641137ddfdd5b48f2697ae184229045fcabae724f7516b81e915a986c5722b36d2881333b04572ec80ce079c08cc7dddd23cc86c625b4",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.21.8",
+    "dest-filename": "jackson-datatype-json-org-2.21.8.pom"
   },
   {
     "type": "file",
@@ -477,59 +484,59 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.9/jackson-datatype-jsr310-2.18.9.module",
-    "sha512": "0d4e3c715f6249103a4773a33bbec543d5e9c8566a34adddea980d71fdf37f9f87ebc061fff4f88bd7d7f2f6d5c3c94a80f8c8b047594f3c70ad7b4c27ebf489",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.9",
-    "dest-filename": "jackson-datatype-jsr310-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.13/jackson-datatype-jsr310-2.18.13.module",
+    "sha512": "a0aad2f9b70d4633b105d7808987b84d43180de7827023d888bdc96fc0c6af94ce32e1d84a1b12e1cafc36d410cb35b25d3dfcd988e235e70045621dad264d55",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.13",
+    "dest-filename": "jackson-datatype-jsr310-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.9/jackson-datatype-jsr310-2.18.9.pom",
-    "sha512": "ac2740917ce1cc13fe5bd01dfeaa6568ee253a6c4b3b84a1659aaa44cc2d5cebdb14c4ec9891f41f9e4fb40774dc946e41f934ba1b478875c972250b12d830d5",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.9",
-    "dest-filename": "jackson-datatype-jsr310-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.13/jackson-datatype-jsr310-2.18.13.pom",
+    "sha512": "b1c072a3242272774e0c42175f2a74a6d17379bc3a775628c08f981a40a3b687df1f72e8568cecb1f49b852327a348b277a80a778cf844e8af381546475c6587",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.13",
+    "dest-filename": "jackson-datatype-jsr310-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar",
-    "sha512": "0d5497a704e5142f711c5ead85ebcd72518528e0a6ff3a31ae8cf886140c30e20be6a947ffc9aec3b2b3e7b168281345944f762d0d6e44a55e75fd21bcc1e4d1",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4",
-    "dest-filename": "jackson-datatype-jsr310-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8/jackson-datatype-jsr310-2.21.8.jar",
+    "sha512": "39843722aaa707f82430f16542ce2d15a960cae43a2594866aab8de624048162bcba25b9fe59af31d0e4d0fc9ff44bb455466e99d93940e5477643b5555b8b3d",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8",
+    "dest-filename": "jackson-datatype-jsr310-2.21.8.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.module",
-    "sha512": "ba8b5e42c15fff6f7d35d1fe3334e9dd732283bfd1ad0a15eb3ac9b2906e85339fbdaed4c0543b3ab3eab7ea6a080046fb4a2b403c4d3971e2054f86394a7dbc",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4",
-    "dest-filename": "jackson-datatype-jsr310-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8/jackson-datatype-jsr310-2.21.8.module",
+    "sha512": "af071049aeb11d5e56b47700f7cee5680c586a06cd5baf6ffe41d5e3de50e09c3ba4c6a3ae32735194033542d1f7823065544470eec74e429c945db8ea27e88e",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8",
+    "dest-filename": "jackson-datatype-jsr310-2.21.8.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.pom",
-    "sha512": "083ec67db04cee99129aa972cecf531e26b39c3ea8bb7078353aeda0066e805ecb356995a76ceea0d92a3b7ac6ed39f6c7e5a252ae3c9c2241c63409371b5be9",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4",
-    "dest-filename": "jackson-datatype-jsr310-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8/jackson-datatype-jsr310-2.21.8.pom",
+    "sha512": "76292958c3967e27d112e73a1874175793167db7b0cf9b8edd8aea9eef5952afbfce3ffb266c35f8e342612a6a98f17567f4a1433a36f25cdea65c5e566bb5c5",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8",
+    "dest-filename": "jackson-datatype-jsr310-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.19.4/jackson-datatype-jsr353-2.19.4.pom",
-    "sha512": "5d38237a8ec10ebe83afe93163e5ed8320d9d582ed45422f497c386c6387d0755b5a0f6fd45a462598aecc1ec0f76eeda3f1f13f399bf076f9225d4134165bee",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.19.4",
-    "dest-filename": "jackson-datatype-jsr353-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.21.8/jackson-datatype-jsr353-2.21.8.pom",
+    "sha512": "25eecd15b5b3c2f692c3939b10b4d51792583fb8344da1c04053aa7ce352eefe239769c669aaaf2d2ae5089d9738339a326b15496e04ebc620b6f1a18aa926e1",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.21.8",
+    "dest-filename": "jackson-datatype-jsr353-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-moneta/2.19.4/jackson-datatype-moneta-2.19.4.pom",
-    "sha512": "4200f93cc4ce7d7c2e2d3200a71379d1f8733687a1c65914468be7eaf50b7ae3c01160b72ee9f11fa025484bd8f4ef0676fddcc5fe86d34c5b9459f19e59bb25",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-moneta/2.19.4",
-    "dest-filename": "jackson-datatype-moneta-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-moneta/2.21.8/jackson-datatype-moneta-2.21.8.pom",
+    "sha512": "1af0ad602e3382f899524a507c5ef8d95c12e3aef42ae7585d958db86d9acbe821ad005a7d7dca0beb37d797da1a5f3d7fbe43837ac4aed6f73cb253908a2e32",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-moneta/2.21.8",
+    "dest-filename": "jackson-datatype-moneta-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.19.4/jackson-datatype-pcollections-2.19.4.pom",
-    "sha512": "829676478d0e16ebb42d86c1193b3f745a8a670e35d9e7052fed569bec75e58e033406ac804ddcd45458df67de2f1a8adfd3064e6c92b95ce8cabade77d99aeb",
-    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.19.4",
-    "dest-filename": "jackson-datatype-pcollections-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.21.8/jackson-datatype-pcollections-2.21.8.pom",
+    "sha512": "152973fc75c64cf8ddec52f4df4b9aa03c4cbdc31c1a77a6ba1c26a44ab27844edf112bba3af59af0dd1bd9133c6ecc17e5418ba56003229d06a1cb2a549bba1",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.21.8",
+    "dest-filename": "jackson-datatype-pcollections-2.21.8.pom"
   },
   {
     "type": "file",
@@ -547,17 +554,17 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-base/2.18.9/jackson-base-2.18.9.pom",
-    "sha512": "87b092f3630fa67d9e56bcdc57ee79ec1bf9fe4db4fb5bc2c441d59770545bd16028b584c91bfd468f5dadaff4f27ea0be7dca0c91631727d8784783110fb90c",
-    "dest": "offline-repository/com/fasterxml/jackson/jackson-base/2.18.9",
-    "dest-filename": "jackson-base-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-base/2.18.13/jackson-base-2.18.13.pom",
+    "sha512": "373ebbae372b8920a87bc126fd01d44890bab76cf7877d1815dd733f9b42dd46781eca1ca767db42563073f7d74a9d9bc5d858fac665ee642f43c0420aaed66e",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-base/2.18.13",
+    "dest-filename": "jackson-base-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-base/2.19.4/jackson-base-2.19.4.pom",
-    "sha512": "2866d654e20cae84c558f5028927f41db31656b2b157e5d6fc0e0e7e5856eeea971c841dcd55bde4d69a1bfd73d7b1e3e26413f02a07e5b84148fd9040bf48b0",
-    "dest": "offline-repository/com/fasterxml/jackson/jackson-base/2.19.4",
-    "dest-filename": "jackson-base-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-base/2.21.8/jackson-base-2.21.8.pom",
+    "sha512": "529d7954475ff2f93625987f3e1c0bef1f995d2340d844adb94255d92d4a00c07a18f93c86e6bf5e91ff1711358f47ff117699551448b8b4ae5e846ce97b99aa",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-base/2.21.8",
+    "dest-filename": "jackson-base-2.21.8.pom"
   },
   {
     "type": "file",
@@ -575,10 +582,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-bom/2.18.9/jackson-bom-2.18.9.pom",
-    "sha512": "f5d00f69bf70dfd5d13cbeb974f9431e406468a8b24b701d91603222053381b65e4733b5498ca0ecdbe82e7b87f71d8e956ce9cd3938272bbedb25346ec6ea19",
-    "dest": "offline-repository/com/fasterxml/jackson/jackson-bom/2.18.9",
-    "dest-filename": "jackson-bom-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-bom/2.18.13/jackson-bom-2.18.13.pom",
+    "sha512": "595f4dd9ccbe91b1c76255b3e0fe1801d879baddc5a256ff10305abb0406064caf3ea977927927a32b209e646722d77e80d404528f015165f2f38b14b58279d1",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-bom/2.18.13",
+    "dest-filename": "jackson-bom-2.18.13.pom"
   },
   {
     "type": "file",
@@ -589,10 +596,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-bom/2.19.4/jackson-bom-2.19.4.pom",
-    "sha512": "c1b3e5acb74e8c4d76997b0ad51efab850589b14c530201ecd7643b2a61830ee2bac370635127a5df9f6ae7d63680a6b99fb8c49699a4bd443e2f180ae732a45",
-    "dest": "offline-repository/com/fasterxml/jackson/jackson-bom/2.19.4",
-    "dest-filename": "jackson-bom-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-bom/2.21.8/jackson-bom-2.21.8.pom",
+    "sha512": "a7161961431c266eb3e6e2428a30372ad35e73c3cd4786f93f8d9ab075ee612b5e1148a76d8e641ccc8d077952e993e95b5d0945ef0f04d3011a03a717c77f54",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-bom/2.21.8",
+    "dest-filename": "jackson-bom-2.21.8.pom"
   },
   {
     "type": "file",
@@ -617,290 +624,297 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.19.4/jackson-jakarta-rs-base-2.19.4.pom",
-    "sha512": "e15dfdf9d5c4e2dea92a6b536a8efba7da64d8df08f6d1fea71b52aa0ad92f601a53289ea6e016ac3f2d21fabdf6d7f84669864bbb464535e398252588b47032",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-base-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jackson-parent/2.21/jackson-parent-2.21.pom",
+    "sha512": "7f09fb690e700a20962f72bc3139acaea67b670a071599282cfafacb6995e887d9e6872e875526f5e17cfbad282cde0633c157a67e05ba66e17c76e9329bf5e1",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-parent/2.21",
+    "dest-filename": "jackson-parent-2.21.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.19.4/jackson-jakarta-rs-cbor-provider-2.19.4.pom",
-    "sha512": "4c8d55f013f0c50b985a2508dc383892bb902684808d9c6f423325ff1fafa6d0d5572f2aa55a1a4f115f0390ba4886d6ce7a9f03f9a0631d7755d5f394774fc5",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-cbor-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.21.8/jackson-jakarta-rs-base-2.21.8.pom",
+    "sha512": "8edd694dd2827677f4df24f08ccb97077a7d2e260f7dc9a3b2e65f52f7b17170a1a399d90bb75dbd74e25edc50e3ed6720f58333f1a5084bbbc16f72c55c234f",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-base-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.19.4/jackson-jakarta-rs-json-provider-2.19.4.pom",
-    "sha512": "0bcd57f3823d0576fd78bc519fb42ba4bca75f79de869867e4bc1e580868e87feb27ffc50799fb8ab764e10ed2f395b68343ac477620e2d9043dca16410569ca",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-json-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.21.8/jackson-jakarta-rs-cbor-provider-2.21.8.pom",
+    "sha512": "5be79ec0d66b5ae609e36a7f252b6c87e68bdb377952e6a19eef813796390040874ba1edbc5387cddc12d1f30cc67ceb2db85113f807eb2ce60d8fd4ca874180",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-cbor-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.19.4/jackson-jakarta-rs-smile-provider-2.19.4.pom",
-    "sha512": "ca9af3f11353dcaa1e913c72ea2abe628adcd25147749f19e2e6d61d1d785f425cfff049ee233ee0572b1b889cfe76023a37d73ad619573fc908857488f223ff",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-smile-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.21.8/jackson-jakarta-rs-json-provider-2.21.8.pom",
+    "sha512": "81b5528f7672261b50a1af453eab76b838ac1d820e1c9b293101a532c030a7823a02399d399ef80ddb498d2325e341c484a9892b62f9aab8002a420705ca096a",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-json-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.19.4/jackson-jakarta-rs-xml-provider-2.19.4.pom",
-    "sha512": "f1de27b1149190a97b81669c8234233d01496a542bbd37c015cffe2d210a0dcc0cfd4dc53c5b828110e8f47d705931219346e1db06a9e968c874c2b5d0547366",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-xml-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.21.8/jackson-jakarta-rs-smile-provider-2.21.8.pom",
+    "sha512": "ddf9f6ab7be727cced737c764fbb403bcdf0288ecc3f664ca3cd7768def9a2bedb79a9423ed749b768ce72eb970913cec074317ed82a304997ea89b841758059",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-smile-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.19.4/jackson-jakarta-rs-yaml-provider-2.19.4.pom",
-    "sha512": "524b22f7264d98293b9ec4511444c950ff620815fd19af8c1a7aad1792692e9b819b8ac5962a66ad07e003c4d2d111cefaf36911d20e340953ca0c2b86fd833a",
-    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.19.4",
-    "dest-filename": "jackson-jakarta-rs-yaml-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.21.8/jackson-jakarta-rs-xml-provider-2.21.8.pom",
+    "sha512": "90730325c8613bc5fb343980e496e0e9f99a5df4de1ef35104112ddb291a9c3690616320ef421bc21571319f5137ce28b930ba1f017774d48a8f3bcada582e76",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-xml-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.19.4/jackson-jaxrs-base-2.19.4.pom",
-    "sha512": "d5b494a03a7dddcc04c477a231e0afefa5c250402795d7baa9a94c938d1a7f3b706f7d5d3ffb43f4e6d81fa453d31b6b9a369ca0a3582757c0e9b2540f1b54ef",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.19.4",
-    "dest-filename": "jackson-jaxrs-base-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.21.8/jackson-jakarta-rs-yaml-provider-2.21.8.pom",
+    "sha512": "41d0afaebf680e13f0cb83b4aad72b4268ec70f927a096390465abc88d4725bce3efbc30f35c1910ca9ae4d31415871a99b08c3adad4f837810cb552559f7172",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.21.8",
+    "dest-filename": "jackson-jakarta-rs-yaml-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.19.4/jackson-jaxrs-cbor-provider-2.19.4.pom",
-    "sha512": "b85afdec3675e3578c89f51569e82698a05dd2a41e498927f4a9b08c44ebe5777c59a8255ca41ce5cea960d899354449f422a7bd485670655fb1ea0c112b730c",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.19.4",
-    "dest-filename": "jackson-jaxrs-cbor-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.21.8/jackson-jaxrs-base-2.21.8.pom",
+    "sha512": "4f3adac6f6bdb6557b53eefad622ae7f902863f6a7e4af9908ec98c8f2ba03b2b2cf6833d66b5ce9956a6fea04bdff967eaec60de765b35848df6f7266fc2e06",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.21.8",
+    "dest-filename": "jackson-jaxrs-base-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.19.4/jackson-jaxrs-json-provider-2.19.4.pom",
-    "sha512": "7d74cba13ddcfef46b0097e8a0d1aa4ffb4a25b13fa92c9aa3a9e883466f636626054479e73687580942ec395f1e1925376595b7e15248dc99f2b949481ff9af",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.19.4",
-    "dest-filename": "jackson-jaxrs-json-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.21.8/jackson-jaxrs-cbor-provider-2.21.8.pom",
+    "sha512": "74609b8fc1a5a8c771ef48fe18f7be2294be3018cb5aa9f9eea602f9de08fbc4dbe9b96f1958fa39b8ca0290fab1249ad11575377e0c8acc72bca43cf35868f9",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.21.8",
+    "dest-filename": "jackson-jaxrs-cbor-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.19.4/jackson-jaxrs-smile-provider-2.19.4.pom",
-    "sha512": "8fb5b4156639043fb387abe3028c96f0ef3c6b9db73cffa561de2e7482c44da505ba53651f539fb717f70885de013d3513d694325d3c5c35a1446da9f36df28e",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.19.4",
-    "dest-filename": "jackson-jaxrs-smile-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.21.8/jackson-jaxrs-json-provider-2.21.8.pom",
+    "sha512": "197f7635b88331faa5cb8399cc8c40447ff9d0510694ab7cde2faa67d89755fe91b6b00cff3967db4cb13450191aad0bfa42effff67772f5b6b5bc6604b1858e",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.21.8",
+    "dest-filename": "jackson-jaxrs-json-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.19.4/jackson-jaxrs-xml-provider-2.19.4.pom",
-    "sha512": "232e8bcd879b2f704f871fad4764ee4c1e5f9925ca9e1ddaf42d36107871f02dcb81e28b48f92d9cf86472022f4de92e6f5919e2187195268da589307d86641a",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.19.4",
-    "dest-filename": "jackson-jaxrs-xml-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.21.8/jackson-jaxrs-smile-provider-2.21.8.pom",
+    "sha512": "6eb733764d1274ad991356c293b43e17b6b64d06e9e467dc541873a685672aa646728dc30565427ade9683eb50fd0e777c01df0374cdeb629230c4266bd679c8",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.21.8",
+    "dest-filename": "jackson-jaxrs-smile-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.19.4/jackson-jaxrs-yaml-provider-2.19.4.pom",
-    "sha512": "ce291e1c4332a85a294b870046e277b9d195c44bfe036d5d8637d48370b3a286c2ab7e5229ab636c31043a933c914be181db1ed76716fe1d84b0d95999893934",
-    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.19.4",
-    "dest-filename": "jackson-jaxrs-yaml-provider-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.21.8/jackson-jaxrs-xml-provider-2.21.8.pom",
+    "sha512": "d86649a6bc36f2944c77e6fb32287c1e20437d9a08438872e0d3ed3525e99e4a2f9f74e148c5fc700f2ce573f1f7d04174d69042db389ee5440d4f85dc5b5229",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.21.8",
+    "dest-filename": "jackson-jaxrs-xml-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-all/2.19.4/jackson-jr-all-2.19.4.pom",
-    "sha512": "24f4ea70190368d605f9cde6fe6ce3f77b90536e88a37446e21fbb5ee8c34464ded2ac00094e5b3fdff1e69a8f4d6595eff3daaf323317d143e7f94fab1b91b9",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-all/2.19.4",
-    "dest-filename": "jackson-jr-all-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.21.8/jackson-jaxrs-yaml-provider-2.21.8.pom",
+    "sha512": "21e82e1b19514311da40bee19b68e3889413f80e8daf90dfcfee97d81f96a571a4f2aea0b80b4d7b4bf062d3777cdfe3491e7d35405b66582e23cfb43b3f5404",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.21.8",
+    "dest-filename": "jackson-jaxrs-yaml-provider-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.19.4/jackson-jr-annotation-support-2.19.4.pom",
-    "sha512": "d77c1cb3b8a110725e100b314d09f39eb777d826b70694af657b36387c61de67b831f64b84374b7a8548fcdb025116af027c0e46c712bdee6cfbbbdc2f4ae009",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.19.4",
-    "dest-filename": "jackson-jr-annotation-support-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-all/2.21.8/jackson-jr-all-2.21.8.pom",
+    "sha512": "3b060146ac72a7bbb1124778c45c6c8cef923318c7d20daf8ad6528ba56310534d7590d29c451dec994530ca6f3c615d472007ac507bc900b000a876498edda9",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-all/2.21.8",
+    "dest-filename": "jackson-jr-all-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.19.4/jackson-jr-extension-javatime-2.19.4.pom",
-    "sha512": "2d39450546d9e5b156f5c493658147fc88899163c219d7801d8ccdb92d8105f16922ea426928eac782b01e4b49f1879ca14472e592541bc2c7696f347b18042f",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.19.4",
-    "dest-filename": "jackson-jr-extension-javatime-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.21.8/jackson-jr-annotation-support-2.21.8.pom",
+    "sha512": "9042c9697640d4e493d86c6e83fd0a322713a44608d618499313df3b03146949143d45efa361868436e37196e5a0b407c92fceaf2e6d3f4057d60e375a78baf1",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.21.8",
+    "dest-filename": "jackson-jr-annotation-support-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-objects/2.19.4/jackson-jr-objects-2.19.4.pom",
-    "sha512": "32a9ea0b23880d5c8406c7a94fe969d32572722259519c0ccfb953f9adcfe8cd7e6af7ad9edfa3c90c409fa4bb5734c49c99203110929de387de52e3215148d8",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-objects/2.19.4",
-    "dest-filename": "jackson-jr-objects-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.21.8/jackson-jr-extension-javatime-2.21.8.pom",
+    "sha512": "d27c0f9684576ed03e57cd2981874acc414d05e9384831d0f06e7e35ecf65b19cf7701a74f9e40886b00f72dbfa81c8fd948043990d495d521735be5e4ba43e0",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.21.8",
+    "dest-filename": "jackson-jr-extension-javatime-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.19.4/jackson-jr-retrofit2-2.19.4.pom",
-    "sha512": "495ca586ebc62f22f9bb88891be7bbc0c1706cba15ee36b4115d9e68762c2550687d97278724a02b066c5b7c8f780a9e49cf6f88d745e6e2d8ba7a14875415f9",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.19.4",
-    "dest-filename": "jackson-jr-retrofit2-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-objects/2.21.8/jackson-jr-objects-2.21.8.pom",
+    "sha512": "2f373ace343dbc8d05fc91c8edd0c31ef28ad20193d444c01845df0c05184559b2a6f734bbf5b0d8c7b96c25c2c7cfd593a986388bfe5b75f37390286bf7fd16",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-objects/2.21.8",
+    "dest-filename": "jackson-jr-objects-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-stree/2.19.4/jackson-jr-stree-2.19.4.pom",
-    "sha512": "ca1121ec57d51d1b960f2fb3f68329772cd6e9db0cebafe1a72d5a5f492ec010739da82a6a67dd906e15d7e1954571608fe18355e813919f701b1c028cca1dea",
-    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-stree/2.19.4",
-    "dest-filename": "jackson-jr-stree-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.21.8/jackson-jr-retrofit2-2.21.8.pom",
+    "sha512": "0bd12ad97e9a92848bda607b3475c071c29ee4c84e3cb2285873d5aa90a89806827503c531510b97274ff3568876eed2377ea86a3ac235d2137056db09f39479",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.21.8",
+    "dest-filename": "jackson-jr-retrofit2-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-afterburner/2.19.4/jackson-module-afterburner-2.19.4.pom",
-    "sha512": "52b8bbbf28e9b011698bc0ae7b495533ebb5bc50022e6c2133da6098f8fb65d84ffa869c096575266d360d362e5278bb25e21ff6f23e083c22bd862575e39e63",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-afterburner/2.19.4",
-    "dest-filename": "jackson-module-afterburner-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/jr/jackson-jr-stree/2.21.8/jackson-jr-stree-2.21.8.pom",
+    "sha512": "ff8f94afe761a1d7722f1867c3bb12ad061f3da7f2fd1fe099b1b4c813c322c6305554751af2cdb8ee5cefe3fce43571521b9458d999d194842a9ff0a1df202a",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-stree/2.21.8",
+    "dest-filename": "jackson-jr-stree-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-android-record/2.19.4/jackson-module-android-record-2.19.4.pom",
-    "sha512": "449c79cb5d50ab25caa7a4055c661420ec9360c6ffed15fde0c4140b53030e6948f80d30417780b7d7750cd0d303bfd35012e5610a5476b8b87ec8c42b025e71",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-android-record/2.19.4",
-    "dest-filename": "jackson-module-android-record-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-afterburner/2.21.8/jackson-module-afterburner-2.21.8.pom",
+    "sha512": "b1609eda9783a2a333cd10e937776dd8cda4a7bf17724c4fc3e59ffd5bb6aa5a4c2f1215779dfebe2bd5126bafe4ab5c07680c07973d6794582c556a38f79fc5",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-afterburner/2.21.8",
+    "dest-filename": "jackson-module-afterburner-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-blackbird/2.19.4/jackson-module-blackbird-2.19.4.pom",
-    "sha512": "cd67c1f4ae0ce58192d87ef9158d8e9fbe067d60f223558abdd04a7e824f13713d8a192fbd5bd85dde1b9905f50a1d7f58322cd5ff14061a715f99eac27dfc46",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-blackbird/2.19.4",
-    "dest-filename": "jackson-module-blackbird-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-android-record/2.21.8/jackson-module-android-record-2.21.8.pom",
+    "sha512": "2a599a8b52604dd7e606eb44d448bdf4c960a4acef482161154038d395ebf2c14919fd9f05b16d63d9b9a7082866ebefb42e477334b20a80a9a495249653dd48",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-android-record/2.21.8",
+    "dest-filename": "jackson-module-android-record-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-guice/2.19.4/jackson-module-guice-2.19.4.pom",
-    "sha512": "073aefc4cafbe48b610c65bc844437771edeba6ddd1284f9dea726218166e1026c9de5e3730bea0b1dea4cae846bf538ea4ff858235967313e565fa8f2265c9c",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice/2.19.4",
-    "dest-filename": "jackson-module-guice-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-blackbird/2.21.8/jackson-module-blackbird-2.21.8.pom",
+    "sha512": "73e97488d429c491a4ee482faf8322daa3a82700bb8cce60fafa7c412f8e9db0853897d7ec52e3a10174587cb5e4cbe9d2a0ae51fc28fcf4f997503e5748faaf",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-blackbird/2.21.8",
+    "dest-filename": "jackson-module-blackbird-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-guice7/2.19.4/jackson-module-guice7-2.19.4.pom",
-    "sha512": "db2a25e84ae38cd387a7f8759d98d49ffe10e3e3e7572b59e473a1a09a425180050e5a99de81e27d5df51bd87e4a6151e559cb6b933b0e8d19de79fb3b8a3362",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice7/2.19.4",
-    "dest-filename": "jackson-module-guice7-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-guice/2.21.8/jackson-module-guice-2.21.8.pom",
+    "sha512": "5b9112ab929a588e62954c60058aed241730ff71bae0b0b8c1aad5aaede5c1d442e96773e092f5594d4e1d56034efa35c8da7b6d06cfc156548b0bf15c5451d2",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice/2.21.8",
+    "dest-filename": "jackson-module-guice-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.19.4/jackson-module-jakarta-xmlbind-annotations-2.19.4.pom",
-    "sha512": "b7f9865c963774b93536ec7b4d4e783268d2bf8db2ea12df8333c6fef3fa5ff4cbe428c824e9982f2bf50896c12257cb5a9cf2b884396eaaec1a8900747cc5e2",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.19.4",
-    "dest-filename": "jackson-module-jakarta-xmlbind-annotations-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-guice7/2.21.8/jackson-module-guice7-2.21.8.pom",
+    "sha512": "6a5f9463f422f12980773fac4b4e9f3dff5078ae009d6aa695a5d67974b5b1ca7ec02b4753c74d8798397c6bb2e23da42032e8784061a9d44ad156767fda8529",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice7/2.21.8",
+    "dest-filename": "jackson-module-guice7-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.19.4/jackson-module-jaxb-annotations-2.19.4.pom",
-    "sha512": "36732826f44ad332246cf3afef2b8315759ce0fbdf4926b0439794168b05845355d26fadc68bcf7ca458600436342b6e872345bb288601db73c4deb0bc9ec782",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.19.4",
-    "dest-filename": "jackson-module-jaxb-annotations-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.21.8/jackson-module-jakarta-xmlbind-annotations-2.21.8.pom",
+    "sha512": "0d43a1fcb028baecf087cda4da7159ed8b6e6377bb3e45f402bae67129db0af6dcdf41752f9932828440ae4a834014603bac5065d41d12e313b3aaaf2b8ee1f3",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.21.8",
+    "dest-filename": "jackson-module-jakarta-xmlbind-annotations-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.19.4/jackson-module-jsonSchema-jakarta-2.19.4.pom",
-    "sha512": "87262c577223f5c451884075c29f6bb23db90346711f3cf96aa400c67ae916f3f1b12f6c8a8beaaba7a656667207843656637b23a4fc0ee247a7416d2429b022",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.19.4",
-    "dest-filename": "jackson-module-jsonSchema-jakarta-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.21.8/jackson-module-jaxb-annotations-2.21.8.pom",
+    "sha512": "c72a9f44b390e51c264001a8e12b148d67b149fd5ba34c8697d9d6d5d7c593360fa6611970c8fafa4172482f7f3f07520384698597f8bbf4c7fff08dd0bc5cb2",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.21.8",
+    "dest-filename": "jackson-module-jaxb-annotations-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.19.4/jackson-module-jsonSchema-2.19.4.pom",
-    "sha512": "a0c8e24090f9ef317809e844cf17f7f84ddb338a1a241d81af53f48fc439a0523d9eeb5900b476d1b9a0ee7d9c80184cf99a9b1b204777e52a53c586217a804e",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.19.4",
-    "dest-filename": "jackson-module-jsonSchema-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.21.8/jackson-module-jsonSchema-jakarta-2.21.8.pom",
+    "sha512": "c58901379df48e78b0a67fa699f2e29e4745dd688441549b5d92880f6ccb7c4304829585c9523608ba2fbbbe25c386ecd99f77e2dc706107440f1bd4f774f74f",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.21.8",
+    "dest-filename": "jackson-module-jsonSchema-jakarta-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.9/jackson-module-kotlin-2.18.9.module",
-    "sha512": "fb0622178e156e12a65416b22cbba8662b58c3a064cb6d20c88d93c79f7daaf9f8b6ea3e003a5c0daf84e2700094c61179a2c996481913f8e9f1626374b848bb",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.9",
-    "dest-filename": "jackson-module-kotlin-2.18.9.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.21.8/jackson-module-jsonSchema-2.21.8.pom",
+    "sha512": "9cf6329cb9d0dcea33ad0cc2cceab3290b518bf268e60630f8145278b2e4b1d66c9475f3bad8badfa3fe95d23548eb3d7b5ba1096cd707207b7a6937d3087197",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.21.8",
+    "dest-filename": "jackson-module-jsonSchema-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.9/jackson-module-kotlin-2.18.9.pom",
-    "sha512": "a28cc08fc746f65654acf147672654d2da245482192bde1efb29ca6535d48571b5d32be7be3c907a96b4daf684445f35bcf581053871ed8fd5f9f94c492c6efc",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.9",
-    "dest-filename": "jackson-module-kotlin-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.13/jackson-module-kotlin-2.18.13.module",
+    "sha512": "459e3cbb6c204d1fde59680c7ca720410504b557db30a9c63b5f0c249ba848b280faa876c918a27b902f1bba0add21a3c9ad240a4aa605ed8e663048467b0f30",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.13",
+    "dest-filename": "jackson-module-kotlin-2.18.13.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4/jackson-module-kotlin-2.19.4.jar",
-    "sha512": "337c52e00cd32f763efe333d22a23fa077776314d87a322aec5ff1d24c73aa731c8576a8841742cccf2c6a3de41bd8c16f02621282845d300446497800302363",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4",
-    "dest-filename": "jackson-module-kotlin-2.19.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.13/jackson-module-kotlin-2.18.13.pom",
+    "sha512": "7417dfe629c700b3c12954c4d06b14baf005ae117d5351124b6976279a637e88f011c528d2da7c166fdcbe5f61b059bbd671c0d5c922b1a40ad5140b7b3c48e7",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.13",
+    "dest-filename": "jackson-module-kotlin-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4/jackson-module-kotlin-2.19.4.module",
-    "sha512": "bf5862497338dbaa63f7a9cf0b4d5398a02315fcc56ca94c29252e00649abb878659655591acc23125df82cb09970e38cfcd1e2016c3479ce45852f1011c6841",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4",
-    "dest-filename": "jackson-module-kotlin-2.19.4.module"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8/jackson-module-kotlin-2.21.8.jar",
+    "sha512": "758630aa90ca8ee55df250b5e55c994af65ff33663facc9a177f6681de9196fa027ec550a78b1692a5da0345b76c7e0ec6fbf77b6139928b3e0a33d9d85e0464",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8",
+    "dest-filename": "jackson-module-kotlin-2.21.8.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4/jackson-module-kotlin-2.19.4.pom",
-    "sha512": "4569dbe4672d6c66cbcfad35625a0daf9342cf373b537239637780545d0d3e8d37cbb5a7870ffe9ff622eb24a005f750ba7677ef2400e4ccadaa7acac70f0fe0",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.19.4",
-    "dest-filename": "jackson-module-kotlin-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8/jackson-module-kotlin-2.21.8.module",
+    "sha512": "40c00fe2f00e52ff0340dbdb6d855d12fbab627fda002685d43ec5bbef7f3b767c7f214c89b5b3a1590915b98c6daf350999dc64dd3c6e8c4a85d83d57658de3",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8",
+    "dest-filename": "jackson-module-kotlin-2.21.8.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-mrbean/2.19.4/jackson-module-mrbean-2.19.4.pom",
-    "sha512": "48c37bf8fe7c6d42cdbc2418ad49cc818a4fedd6093c7dbe2e8d6d3b2644381d418941776a99ba1173213621b0ead371a10b7296346e0c7b2f8fcd5b308a2240",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-mrbean/2.19.4",
-    "dest-filename": "jackson-module-mrbean-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8/jackson-module-kotlin-2.21.8.pom",
+    "sha512": "de1e86db8e24dc50bd6cb6b08286cb5d8063d321e65008c7908be093696423bf1ee906c9daba69df871814c7b3c937c0e38b661bb1aee45202c41aa6b5a7e933",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8",
+    "dest-filename": "jackson-module-kotlin-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.19.4/jackson-module-no-ctor-deser-2.19.4.pom",
-    "sha512": "b970fd4f54fe70285284efea4cae7f691c52bcac38dd2c33061c4d7f705df6c6c0f4e3173f1ef732771c84073eabb95fe7f9fb5d615e3830334ce69ba03d82c2",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.19.4",
-    "dest-filename": "jackson-module-no-ctor-deser-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-mrbean/2.21.8/jackson-module-mrbean-2.21.8.pom",
+    "sha512": "043b1ed4c4a8b9475c61519a62276033afb54166f589ba2fafc57a5828a600f8bf0d43782197b4dd7bf84a8cb88717f9269e6c6a30d1c0c090f00d686b752781",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-mrbean/2.21.8",
+    "dest-filename": "jackson-module-mrbean-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-osgi/2.19.4/jackson-module-osgi-2.19.4.pom",
-    "sha512": "166c8415ce7f21e578eb9a4af4a5b88cfe45a66918fc07cd1bd5b24ff46a5c22e226c4bce19fa7379f1df06846ed0867c9713137aa04ae0bc4bfaf18fde5bc82",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-osgi/2.19.4",
-    "dest-filename": "jackson-module-osgi-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.21.8/jackson-module-no-ctor-deser-2.21.8.pom",
+    "sha512": "56cb85003905cd4717a67f04a8f5d4632ea085fa09babb56da8a95ddae4de72ab795e66a1b3632df4b84799e34952a5329e3e47f64d9b48693fc3b356ad07d8e",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.21.8",
+    "dest-filename": "jackson-module-no-ctor-deser-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.pom",
-    "sha512": "3d518d76455a12286a0e5f6d9b532da10ecfa4cad794536aebc0096463b22a977ff7018ae42ecbd3bffba25ec61e819c1e54f1512b9f02f44f74c925ebc1e835",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4",
-    "dest-filename": "jackson-module-parameter-names-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-osgi/2.21.8/jackson-module-osgi-2.21.8.pom",
+    "sha512": "76538b9c0481cdc8b9277b31c5d0fcd5b90f3a52c913b11d05287b47f31e74d1c79962bbccce880ea0be22e495c8656ed0e35dc98d21e3545e88bc40c82ca381",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-osgi/2.21.8",
+    "dest-filename": "jackson-module-osgi-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-paranamer/2.19.4/jackson-module-paranamer-2.19.4.pom",
-    "sha512": "c74b88c8156d4f2318fb5b308f3344a428d9adc3c55b16e10e8a8e5f14d8b8d01f6c13e3367f9635bbd8c570c8055d94c8dbd6283b2500f0040914c88f434e4a",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-paranamer/2.19.4",
-    "dest-filename": "jackson-module-paranamer-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.8/jackson-module-parameter-names-2.21.8.pom",
+    "sha512": "4212e74540035f3d2e702447a6faf1a22f4cdba1ee3135a867186bb191328306d147a38aa864a7cc98999a73754490660ac5dc36deca7f92b8e64e73c681b3f2",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.8",
+    "dest-filename": "jackson-module-parameter-names-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.19.4/jackson-module-scala_2.11-2.19.4.pom",
-    "sha512": "f80222d43b90ce6c4eaa3b0600efbea724405c962566db3312bb14194daceb7407dba014713b0cd7600e91ea3e4292590549f0890411840d370e84bfcdbae0ab",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.19.4",
-    "dest-filename": "jackson-module-scala_2.11-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-paranamer/2.21.8/jackson-module-paranamer-2.21.8.pom",
+    "sha512": "19827c187517830cc3e489cbd671acd9fa7d85aca59e4f81ff7f0c5745064c9da35aa9ce2a3bc3a1275f196dc11d19163977b12bd7ec9faca15f6377a3795021",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-paranamer/2.21.8",
+    "dest-filename": "jackson-module-paranamer-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.19.4/jackson-module-scala_2.12-2.19.4.pom",
-    "sha512": "eec0480fc1b19ed17e20f75795c3da7d4be5998e82d0962911dfccd9256f4bedc043dbd4c98a31020d78884f948dc963acce9fd9a629d4667bf3a4350d73b070",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.19.4",
-    "dest-filename": "jackson-module-scala_2.12-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.21.8/jackson-module-scala_2.11-2.21.8.pom",
+    "sha512": "812221a90ea9f3bb0bad233c3b6207f3b3f011b70be3d4ba322188e26c7ffe61bb9432dae5592d3048ab5f917754e3d667464a7533519d728c302169931cc178",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.21.8",
+    "dest-filename": "jackson-module-scala_2.11-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.19.4/jackson-module-scala_2.13-2.19.4.pom",
-    "sha512": "bedf8e457999ca2bf7381042e26645710a3a3c99bd0ec1e8eb73e1fe2505dffcbefc50e4c79e2d5faf708cbdf3acff02a7654ae82dff0b43db73d967bf2dae58",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.19.4",
-    "dest-filename": "jackson-module-scala_2.13-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.21.8/jackson-module-scala_2.12-2.21.8.pom",
+    "sha512": "1b3ee405dd146cd6398ef329fa43e0ae5d62b02974e9762314735cf763260d79c1599a8c17759d8292caf8e8d5496ac10f95a46521ec279c8eb27dc1517b125a",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.21.8",
+    "dest-filename": "jackson-module-scala_2.12-2.21.8.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_3/2.19.4/jackson-module-scala_3-2.19.4.pom",
-    "sha512": "d8d975048d18ecdaa4790c7c3a908ecf56574978a3069624162f4f8a289ed1f956499a9d8545a0004bb8fde3117edb95ff5b059841a2f48a06f643fda2997258",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_3/2.19.4",
-    "dest-filename": "jackson-module-scala_3-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.21.8/jackson-module-scala_2.13-2.21.8.pom",
+    "sha512": "87910193baa973141eda39bcd47733d9dc8d9e9158ab45e3c91d9a6c0a1c07d82d229840602e09b612e41de0c982181cec7b5caf9d65b8c132cf1e3d83a40356",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.21.8",
+    "dest-filename": "jackson-module-scala_2.13-2.21.8.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-module-scala_3/2.21.8/jackson-module-scala_3-2.21.8.pom",
+    "sha512": "6b77bbcf66a99cbbc55dd5bded097cbc184da41d2057ffeef872118fa23dafc5b0e103a28f601e006e9d561d438a98311210be32527c9e689f2c9324d6ef465e",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_3/2.21.8",
+    "dest-filename": "jackson-module-scala_3-2.21.8.pom"
   },
   {
     "type": "file",
@@ -911,17 +925,17 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-modules-java8/2.18.9/jackson-modules-java8-2.18.9.pom",
-    "sha512": "5fda2790dfb786d22fde0f2d89e99beccee1412d558693a4384ebf584901e0da951048aa58100974fd5897155f2f81875bab0d7b7f9c0d9ccd99d5b4324a3333",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-modules-java8/2.18.9",
-    "dest-filename": "jackson-modules-java8-2.18.9.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-modules-java8/2.18.13/jackson-modules-java8-2.18.13.pom",
+    "sha512": "53a13f5569bb1277e94185e078c467157c0b3abca9224f0f30c1a0c534aa34b25eb7974e448126358750139d7619ea8acc8fa9cf97a9b21a17a9406e960a7e0f",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-modules-java8/2.18.13",
+    "dest-filename": "jackson-modules-java8-2.18.13.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-modules-java8/2.19.4/jackson-modules-java8-2.19.4.pom",
-    "sha512": "3527f3802384e1d0f8d8dc45818d74448a9ae7551611b006a27e20c36622762758b626d9e27b33cce057bdd2a8458d73983bdeb58656d42807df5b9fa6b56d39",
-    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-modules-java8/2.19.4",
-    "dest-filename": "jackson-modules-java8-2.19.4.pom"
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/jackson/module/jackson-modules-java8/2.21.8/jackson-modules-java8-2.21.8.pom",
+    "sha512": "8a358d36cf61acd63b4277a519fced795c3f3c8f1df875f08d6ffee5c43cc2476984e4a4b07120d40abe8a169ec39b1ed61cf8a1499eb4b1557c5f4938a735ee",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-modules-java8/2.21.8",
+    "dest-filename": "jackson-modules-java8-2.21.8.pom"
   },
   {
     "type": "file",
@@ -978,6 +992,13 @@
     "sha512": "30d1c8c01602770276c2713c4ac23e3998fdfb98a5e69b893c62e2a05cb8f09ed41bc0e80acf824c7984447788226c12bf5465ef2bd07204f896b517dc0cba19",
     "dest": "offline-repository/com/fasterxml/oss-parent/69",
     "dest-filename": "oss-parent-69.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/fasterxml/oss-parent/75/oss-parent-75.pom",
+    "sha512": "ad9008fbc1c74e61dbed5ae339d095b47e8fc1e7ff038230f05ddf8a82cec486de73613c67475c4b5eb9ad32c0b2c5291ee675fffcf32cd790c0d80030100e27",
+    "dest": "offline-repository/com/fasterxml/oss-parent/75",
+    "dest-filename": "oss-parent-75.pom"
   },
   {
     "type": "file",
@@ -1513,17 +1534,17 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/genai/google-genai/1.80.0/google-genai-1.80.0.jar",
-    "sha512": "9e71879af6e0c7d5d46210f9858954cc4cc66e6858daed3e9e46e7fefbfbcd64b88aab9feda444b432979e66dffb9b8a16a93e1f0f9c4fccf83526aba1db7455",
-    "dest": "offline-repository/com/google/genai/google-genai/1.80.0",
-    "dest-filename": "google-genai-1.80.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/google/genai/google-genai/2.12.0/google-genai-2.12.0.jar",
+    "sha512": "37d04cf3e1223667e253e0e7494d28b27829ef8e121e0f89830ca1571c5f84092947889722576d33f04e9dc56e02e564021ecdec348f26580aa792990ab7fe47",
+    "dest": "offline-repository/com/google/genai/google-genai/2.12.0",
+    "dest-filename": "google-genai-2.12.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/genai/google-genai/1.80.0/google-genai-1.80.0.pom",
-    "sha512": "7740a234df22d672c479314de83101594f80af0cf644e25fdc93550659c986cd0bab83f8206523e73695e4e1425b1247fcc91f63e566f0590a5e72e886410f31",
-    "dest": "offline-repository/com/google/genai/google-genai/1.80.0",
-    "dest-filename": "google-genai-1.80.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/genai/google-genai/2.12.0/google-genai-2.12.0.pom",
+    "sha512": "d41313b6d9fffe931051318b9fb4df29b53e08af4f5655c8e0c3a92df38534552af7c97dc3fa169d66db6647bc273ff4c2db2a42c755795ca9fde25b00778070",
+    "dest": "offline-repository/com/google/genai/google-genai/2.12.0",
+    "dest-filename": "google-genai-2.12.0.pom"
   },
   {
     "type": "file",
@@ -1779,66 +1800,143 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/4.119.0/openai-java-client-okhttp-4.119.0.jar",
-    "sha512": "3d9c4fb83c7c282b2a4ca9c2d0a8aedccc02100727286324ac5aae1b3733977dd5c46d832460477ad2417159f8e09212c0e9e028a955a29b00982b21d87674a8",
-    "dest": "offline-repository/com/openai/openai-java-client-okhttp/4.119.0",
-    "dest-filename": "openai-java-client-okhttp-4.119.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-bedrock/5.12.1/openai-java-bedrock-5.12.1.pom",
+    "sha512": "812a6c135f6db663833a042e710910f6b04ddd51b44b7df0e988581e207b6c2fceeb4a82a1f4fe2604dbfdb9c040d9d1b35cc269c9b376714bf096b3ad2cff4f",
+    "dest": "offline-repository/com/openai/openai-java-bedrock/5.12.1",
+    "dest-filename": "openai-java-bedrock-5.12.1.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/4.119.0/openai-java-client-okhttp-4.119.0.module",
-    "sha512": "34d1e47aaf9e6f433b82f8f807433168db786d2325cdf8e6d20cb2b35e765ccca7189aff94cce0bccc4316eb4856b7bc668f74511594eaf35e2769feac673f51",
-    "dest": "offline-repository/com/openai/openai-java-client-okhttp/4.119.0",
-    "dest-filename": "openai-java-client-okhttp-4.119.0.module"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-bom/5.12.1/openai-java-bom-5.12.1.module",
+    "sha512": "c9f195aa70abc9b3dbd4a2973f84f7d606899c1c910dab3acf8150f3b5b9344c1ff1cae43cf0642b425b1bb6cf048c1e60bcd21674198492c9c56bd491e7fdf1",
+    "dest": "offline-repository/com/openai/openai-java-bom/5.12.1",
+    "dest-filename": "openai-java-bom-5.12.1.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/4.119.0/openai-java-client-okhttp-4.119.0.pom",
-    "sha512": "fd5bbdf6926d109e89ae20c6f2cd1bf15eb8cb11e9488e46481185e29a0670861c434934fe8833a2da57188d1b61f562461b32170ffc57fc9c3cfb3f76596c0d",
-    "dest": "offline-repository/com/openai/openai-java-client-okhttp/4.119.0",
-    "dest-filename": "openai-java-client-okhttp-4.119.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-bom/5.12.1/openai-java-bom-5.12.1.pom",
+    "sha512": "451a9298451042f66ecb4c4616bcd3b86abccf59e9d54c905948a939d010fc32974959c65644e43fa986e1a50a4f5bb3f0b82ce6a81d01edb97da668e8a64320",
+    "dest": "offline-repository/com/openai/openai-java-bom/5.12.1",
+    "dest-filename": "openai-java-bom-5.12.1.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/4.119.0/openai-java-core-4.119.0.jar",
-    "sha512": "a26c45b48bf8c8e6a61b46202212032405055ec16ac975146cdccbfb57ea32f15547e0fc561e64b670a901fa938ab7f964241a331a933fb6e53b580a7b9e8de0",
-    "dest": "offline-repository/com/openai/openai-java-core/4.119.0",
-    "dest-filename": "openai-java-core-4.119.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/5.12.1/openai-java-client-okhttp-5.12.1.jar",
+    "sha512": "e177383a2d2fcd333720ca76a85a02331af492607ab649878f5f940da3979d7a8d78d0d85b96e7de30d7a2a0ee92012b640436d3c8d79bc152938044e9cf5347",
+    "dest": "offline-repository/com/openai/openai-java-client-okhttp/5.12.1",
+    "dest-filename": "openai-java-client-okhttp-5.12.1.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/4.119.0/openai-java-core-4.119.0.module",
-    "sha512": "b6053b7cda08dd294c16e8e1f54204d63663f87c8924de28d0e722786f96e1c0a8d600656fb8267adf5155ecf0e36b2cf80c308b83a718da8714e006acce35b1",
-    "dest": "offline-repository/com/openai/openai-java-core/4.119.0",
-    "dest-filename": "openai-java-core-4.119.0.module"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/5.12.1/openai-java-client-okhttp-5.12.1.module",
+    "sha512": "b2eb62d860d9deb432a31660637668a534c419aca0b5404960b60c56240ded5cf9f317aa2be3ebf31707458e99e72f421db93a246bbccda8a8818a9ece13ff30",
+    "dest": "offline-repository/com/openai/openai-java-client-okhttp/5.12.1",
+    "dest-filename": "openai-java-client-okhttp-5.12.1.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/4.119.0/openai-java-core-4.119.0.pom",
-    "sha512": "227bae82a3ab986b5ba3fd10217e3f0794df201513641dea901198017c36974ba48bc024b9942d73edc76a245bb48cebca074fbeab346e8f778e89668be19ecd",
-    "dest": "offline-repository/com/openai/openai-java-core/4.119.0",
-    "dest-filename": "openai-java-core-4.119.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-client-okhttp/5.12.1/openai-java-client-okhttp-5.12.1.pom",
+    "sha512": "bce3b689b78068c8b21001678045a2c2523e536e56b758d8cf0df1d4fee2919203e864816a2191a569b3b0c5e0e0d3c994f4523ed46d5a5df5a5a7b7d024b47f",
+    "dest": "offline-repository/com/openai/openai-java-client-okhttp/5.12.1",
+    "dest-filename": "openai-java-client-okhttp-5.12.1.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/4.119.0/openai-java-4.119.0.jar",
-    "sha512": "672ddf303641a3e2f06cfb5e798b6b2d2d8b85957d8c06e6b878c8edd01278f744b6e88f56717f72f749b5e17be95b99d630ae55d5a78c22e5bd82cdd60be35c",
-    "dest": "offline-repository/com/openai/openai-java/4.119.0",
-    "dest-filename": "openai-java-4.119.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/5.12.1/openai-java-core-5.12.1.jar",
+    "sha512": "9e352c4a367da81f7094ac522503f32c2d61b888389bf83a6a55409bdcc73605840ae7fd3a2db1f1a57d075a816c41c04396c126092e1d7a2860e4c175fe515b",
+    "dest": "offline-repository/com/openai/openai-java-core/5.12.1",
+    "dest-filename": "openai-java-core-5.12.1.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/4.119.0/openai-java-4.119.0.module",
-    "sha512": "5192b43259c22dc112a6e9b180868fc249f1fd97a39179c8d9ed9dad619c959d083db7784937116e9aa1dfa5a8a41c1d1a4f093543d744e2f10b1e7eb49e8b68",
-    "dest": "offline-repository/com/openai/openai-java/4.119.0",
-    "dest-filename": "openai-java-4.119.0.module"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/5.12.1/openai-java-core-5.12.1.module",
+    "sha512": "8ee47a2c937b8da9000010565636278b768589056613a2d58129383036df8972616aceb387331223be78807f29e35f1e8435fbb08a26c68f02164100407b4ced",
+    "dest": "offline-repository/com/openai/openai-java-core/5.12.1",
+    "dest-filename": "openai-java-core-5.12.1.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/4.119.0/openai-java-4.119.0.pom",
-    "sha512": "fafd31c3f30132a58a1363c4cb535325bc305b6fc4d5dad27674589c9f1eb4569f451d276e7a901b353f787499e43dfc652e6e9d38a7860fd61b595b3640af18",
-    "dest": "offline-repository/com/openai/openai-java/4.119.0",
-    "dest-filename": "openai-java-4.119.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-core/5.12.1/openai-java-core-5.12.1.pom",
+    "sha512": "eb3ade944772fe0a63a8cff23699821b52398df4b888a1de8b7cbd68911ae5d2c594e10d394c485805b9b19714f861db9405faa43d192e8a59dfc0a955b62ac4",
+    "dest": "offline-repository/com/openai/openai-java-core/5.12.1",
+    "dest-filename": "openai-java-core-5.12.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-http-okhttp/5.12.1/openai-java-http-okhttp-5.12.1.jar",
+    "sha512": "434787718ac0ba6d85f30b3a3238b328ccd84855490efc9471c9272f5cc3ad04ee69e43f6b8fe5d49d6df07021a6d9d160878a5ec5dd322000f6816070fe0a14",
+    "dest": "offline-repository/com/openai/openai-java-http-okhttp/5.12.1",
+    "dest-filename": "openai-java-http-okhttp-5.12.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-http-okhttp/5.12.1/openai-java-http-okhttp-5.12.1.module",
+    "sha512": "bcb8f3df2e754cfd9af60810a67858facdd9e58821400ca4ebe801fe030718649c6a1360be287113e601d19e15068af58cccc2142d29c1da7166c98794985dcc",
+    "dest": "offline-repository/com/openai/openai-java-http-okhttp/5.12.1",
+    "dest-filename": "openai-java-http-okhttp-5.12.1.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-http-okhttp/5.12.1/openai-java-http-okhttp-5.12.1.pom",
+    "sha512": "c2e2f1b5b495bef9e6da8c53066e908263d643420f0629286e5cc4e942caf00e1ee149fefe6c7966b1dced1a7837de35bb7a0672f514f0dc006cf53a111e0b52",
+    "dest": "offline-repository/com/openai/openai-java-http-okhttp/5.12.1",
+    "dest-filename": "openai-java-http-okhttp-5.12.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-responses/5.12.1/openai-java-responses-5.12.1.pom",
+    "sha512": "2ab9e02d2cddc168d0c7fe0cc5e4ce7650a00b9d5cbf074ede45e6330adb75434c9cf449e2a08d8dda29847002c0d1e6270e2c546bd685228491af2df433d077",
+    "dest": "offline-repository/com/openai/openai-java-responses/5.12.1",
+    "dest-filename": "openai-java-responses-5.12.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-runtime/5.12.1/openai-java-runtime-5.12.1.jar",
+    "sha512": "72ec56828bf712dc73f3b8d5dc07e6883fccc59aa45643a6c9bc3ace244cfb8d6c964ababd44dbecb75b12a10bf91989a1f4c8c55f076e22d1a79cdb804d63eb",
+    "dest": "offline-repository/com/openai/openai-java-runtime/5.12.1",
+    "dest-filename": "openai-java-runtime-5.12.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-runtime/5.12.1/openai-java-runtime-5.12.1.module",
+    "sha512": "827aec7208ad637a82fc386f5da29de185822371bfbcb8920d967154aa6ac0758d3665c096ee1a62752089cea61a794db6525efa94840822940fb6950f8bfee2",
+    "dest": "offline-repository/com/openai/openai-java-runtime/5.12.1",
+    "dest-filename": "openai-java-runtime-5.12.1.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-runtime/5.12.1/openai-java-runtime-5.12.1.pom",
+    "sha512": "acd3cd2a1fc0e227905b2b22b7f496195dd0e1088e3b066e3ef77bf6dc1372fd0069ad6912b9506d06cbc65ab08619591122b7fe3917cf403cbbc9065d48ff47",
+    "dest": "offline-repository/com/openai/openai-java-runtime/5.12.1",
+    "dest-filename": "openai-java-runtime-5.12.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java-vertex/5.12.1/openai-java-vertex-5.12.1.pom",
+    "sha512": "d39c7a1ab8cae9b6e08181dbae6eeff3fbf653f90175105b74115d6ba63a06db85eb23a1681a30bf7aaeef30440f73f8fb9c248d38a993af8bae1fe4d0092e8c",
+    "dest": "offline-repository/com/openai/openai-java-vertex/5.12.1",
+    "dest-filename": "openai-java-vertex-5.12.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/5.12.1/openai-java-5.12.1.jar",
+    "sha512": "be44fececacda045d0eb791c330b63324d431202564d613cb150519204537d60b34979157eb2caba1f3c243d6bb651df26a8fd99fdc555b992c5af1144859317",
+    "dest": "offline-repository/com/openai/openai-java/5.12.1",
+    "dest-filename": "openai-java-5.12.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/5.12.1/openai-java-5.12.1.module",
+    "sha512": "46e08b661b9ad9b201aab11b6effa60dee3797d90595f098f81b12d80711ba375f9b4a8c7c6a2114ce783d465c9391b8d6121b6f775d568e9e9cfdff36c3df44",
+    "dest": "offline-repository/com/openai/openai-java/5.12.1",
+    "dest-filename": "openai-java-5.12.1.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/openai/openai-java/5.12.1/openai-java-5.12.1.pom",
+    "sha512": "d2946c0958e126c4f34cb686bf5091bbbd6dd335afece3984a814e83acc04d9b9efb4a312132be227a9ce8116011d4bf0b4ee8b1aa30c4efdf9f596e0f307f0d",
+    "dest": "offline-repository/com/openai/openai-java/5.12.1",
+    "dest-filename": "openai-java-5.12.1.pom"
   },
   {
     "type": "file",
@@ -1898,13 +1996,6 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.jar",
-    "sha512": "da63f77c1cae377b40f6fd00cfbbe8177e760e4e622ae2c66860fffd3bbbdf605c8e8e415762e9263445b2289ee834100237c63949f2e01c30b6704315dd8f7b",
-    "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.0",
-    "dest-filename": "okhttp-4.12.0.jar"
-  },
-  {
-    "type": "file",
     "url": "https://plugins.gradle.org/m2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.module",
     "sha512": "650297e5804bfbd9878179cfd3e3538bb4e1fc0cc3f9b4690b36853d6c8942b27c429cf67d076c26c4757c22203bd891576d4343760dc0898276ef0b9d3192a0",
     "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.0",
@@ -1916,6 +2007,27 @@
     "sha512": "bef467d5298848782c944facac82e3f1b043675acfd3b62912a89de3a82778c0d0fe7dc623e4f324a90c5d4b390ed66bb18e2d71739e1dac99acdb9a848449fc",
     "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.0",
     "dest-filename": "okhttp-4.12.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okhttp3/okhttp/4.12.1/okhttp-4.12.1.jar",
+    "sha512": "5ee0df2ed681b78281b2364581f9af3be84a1efc0bf625051ebfd8f4b01cf25c9c707078b6ebe473228d642ef60611a2143cc50bc60aadc48e7fb983e79cff56",
+    "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.1",
+    "dest-filename": "okhttp-4.12.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okhttp3/okhttp/4.12.1/okhttp-4.12.1.module",
+    "sha512": "e7c15926b6b8d9ea61410f72698708588bda48af63649e9f58654d328357f58e619b346c51862367cb2e3863a827e2fa20305bed7b17adca6c620acfb8b61eaf",
+    "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.1",
+    "dest-filename": "okhttp-4.12.1.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/squareup/okhttp3/okhttp/4.12.1/okhttp-4.12.1.pom",
+    "sha512": "d39719b0875aeb87248edc1adde319aba50ead5b4a937d85972490c5b4dacc9f0eb01e50fb86ba6def1df75cd8b96115aead314cd2e283572dcf279c9fcbf4ae",
+    "dest": "offline-repository/com/squareup/okhttp3/okhttp/4.12.1",
+    "dest-filename": "okhttp-4.12.1.pom"
   },
   {
     "type": "file",
@@ -1979,6 +2091,13 @@
     "sha512": "1b7a0a986a1bd222c0795972daabee4f16e308498f67d62b99749506b5a71e9811deaa323c080517a8184d6481e8281c91bd012d5614b7d5d2ba14aa96f2596c",
     "dest": "offline-repository/commons-codec/commons-codec/1.11",
     "dest-filename": "commons-codec-1.11.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.pom",
+    "sha512": "849cbb8cf29fdf09c5d3374d655d03b05f339ca35341efb549ac94a8a7a3efd3610a58e1f254839137e77276306225776f734afbfdd9536e405d5b437c9b48bb",
+    "dest": "offline-repository/commons-codec/commons-codec/1.18.0",
+    "dest-filename": "commons-codec-1.18.0.pom"
   },
   {
     "type": "file",
@@ -3417,13 +3536,6 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/swagger/core/v3/swagger-annotations/2.2.31/swagger-annotations-2.2.31.pom",
-    "sha512": "3170e9c848dd983b03085c0f4563f97a56e95557ad8c1275961267dd481784f077a55f03efc4e1b2c708fe1d95b642680f76098b3cccaec9698da60f4c8b83b1",
-    "dest": "offline-repository/io/swagger/core/v3/swagger-annotations/2.2.31",
-    "dest-filename": "swagger-annotations-2.2.31.pom"
-  },
-  {
-    "type": "file",
     "url": "https://plugins.gradle.org/m2/io/swagger/core/v3/swagger-annotations/2.2.50/swagger-annotations-2.2.50.jar",
     "sha512": "ae3c9d8da07a2c0ca14937a2afed3c67c32b8e8fb913a8e6ee242dceee892beb53e62e81a798eae844295a2ca95ec5885ce1a6bcb919d1dbf2fc4b37f393f079",
     "dest": "offline-repository/io/swagger/core/v3/swagger-annotations/2.2.50",
@@ -3435,13 +3547,6 @@
     "sha512": "e7ca72ac08b44643ba5bc183a7aef5108a49b72697244389c0785df2cc7e6a7a528f8e6e7e5f5180f0c0b4d9442a9c042541acff0c38c264ced09f320080b099",
     "dest": "offline-repository/io/swagger/core/v3/swagger-annotations/2.2.50",
     "dest-filename": "swagger-annotations-2.2.50.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/io/swagger/core/v3/swagger-project/2.2.31/swagger-project-2.2.31.pom",
-    "sha512": "9d900076540bd9bb18758ee4169ad41d43c8311a7511ace95200384f1170db4cf7791c8b3d3d9a40920c23ab6a97883a78e6382aa1b8a66580221010f64a89d0",
-    "dest": "offline-repository/io/swagger/core/v3/swagger-project/2.2.31",
-    "dest-filename": "swagger-project-2.2.31.pom"
   },
   {
     "type": "file",
@@ -3550,10 +3655,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/net/bytebuddy/byte-buddy-agent/1.15.10/byte-buddy-agent-1.15.10.pom",
-    "sha512": "482267593faa1bb842074aa7beee6bbbe333df30ac9e00d17a4a404d04b8fec8cce3c21231230c00d37f24647342de2541ad616264b65372ec2dde454edbc736",
-    "dest": "offline-repository/net/bytebuddy/byte-buddy-agent/1.15.10",
-    "dest-filename": "byte-buddy-agent-1.15.10.pom"
+    "url": "https://plugins.gradle.org/m2/net/bytebuddy/byte-buddy-agent/1.18.15/byte-buddy-agent-1.18.15.pom",
+    "sha512": "79ab370fa426125ea5417f1194a54e2715ef9a550a92830b8003d31ca351ecd9abe2737aa4dc81de5c182ea670a536278ae3c7e423b2cf67e1ca13cd82cfb949",
+    "dest": "offline-repository/net/bytebuddy/byte-buddy-agent/1.18.15",
+    "dest-filename": "byte-buddy-agent-1.18.15.pom"
   },
   {
     "type": "file",
@@ -3564,10 +3669,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/net/bytebuddy/byte-buddy/1.15.10/byte-buddy-1.15.10.pom",
-    "sha512": "10cc3774980e26c6a59e1a69d6876ba0169436c2777c432bfb1bbc108ee95c3d9bc4b3f54de47212f2ea11d36e23a491294a62d8bc061d4791cbda289872d82a",
-    "dest": "offline-repository/net/bytebuddy/byte-buddy/1.15.10",
-    "dest-filename": "byte-buddy-1.15.10.pom"
+    "url": "https://plugins.gradle.org/m2/net/bytebuddy/byte-buddy/1.18.15/byte-buddy-1.18.15.pom",
+    "sha512": "8de9a6d5891ba75a900054a964b6532f7f20fbe58a87a802d3ef67423f0a4d0d35177581cf13ab5218a42d02fbcf354c6f277d24a1b1aee3251d631b68be558c",
+    "dest": "offline-repository/net/bytebuddy/byte-buddy/1.18.15",
+    "dest-filename": "byte-buddy-1.18.15.pom"
   },
   {
     "type": "file",
@@ -3669,6 +3774,13 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/apache/apache/33/apache-33.pom",
+    "sha512": "17ccc60c4670ded2b9b0986c8549c7f7789afb4a194c81d16c9c8de10b514396f241c8b1622150b38a8d3a889f6733af66554685b7b801647b5ddfaccef5537e",
+    "dest": "offline-repository/org/apache/apache/33",
+    "dest-filename": "apache-33.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/apache/apache/35/apache-35.pom",
     "sha512": "d599ebf085e96ab2c0fa925fec99fc046f1763743a0445e5a4bf255d8259d44aec7bd175881accf1c6562e13efc26b13a54de01c49b46032464366d41869d7e8",
     "dest": "offline-repository/org/apache/apache/35",
@@ -3715,6 +3827,13 @@
     "sha512": "a35d1f7919551adbeada88d9f47a4d6de200380aa43266f91d4b65255120cbf4b11f73bb3f9b98eeb960fd9f1b0793dd48095b46270ed2376ce3b122861a94d6",
     "dest": "offline-repository/org/apache/commons/commons-parent/42",
     "dest-filename": "commons-parent-42.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/apache/commons/commons-parent/79/commons-parent-79.pom",
+    "sha512": "bba843a3588a6fe7490b5b692caa82e7f617724e1d51e8bc498600b82c98dd6028383f81bd6981fbb4a69eab359b94e48fadd7ceaebe7402397e2223870b75e6",
+    "dest": "offline-repository/org/apache/commons/commons-parent/79",
+    "dest-filename": "commons-parent-79.pom"
   },
   {
     "type": "file",
@@ -4663,13 +4782,6 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.8.20/kotlin-reflect-1.8.20.pom",
-    "sha512": "abf4251bec25f73e2f8a74eff9982bfb18e4b81fb4f3144a02df4cddb6d7105fbb1605ada2065d77c0bd9b1c3bb66f63ad5567de2c59f29b3c77e2866ff60b0b",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.8.20",
-    "dest-filename": "kotlin-reflect-1.8.20.pom"
-  },
-  {
-    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.9.0/kotlin-reflect-1.9.0.pom",
     "sha512": "f19a25de9e6fec6c37b567a3283965f4a527a0ab131ccf8b78e70ed9d56327da0ab312a1b7c663e6b173c558daecbab7c241f36c253b9a1f9aa82df1bd6830dd",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.9.0",
@@ -4677,17 +4789,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.9.25/kotlin-reflect-1.9.25.jar",
-    "sha512": "8f5cfaa38d1b9bb203e69707b3e6dcef986fb145163f4e6f4446a340356fa113719350dec51722372c19fa1e70843b7e28b8262837eaea77e8634b08e16172b9",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.9.25",
-    "dest-filename": "kotlin-reflect-1.9.25.jar"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/1.9.25/kotlin-reflect-1.9.25.pom",
-    "sha512": "a91700fb43de7727b0d296893941fa4ce953facd2933f9ee3f0a727ef9e48414eb92873f203948af7fe7eb1d450b103fcbe6d4d6206b8f11610fdacfe5311277",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/1.9.25",
-    "dest-filename": "kotlin-reflect-1.9.25.pom"
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-reflect/2.1.21/kotlin-reflect-2.1.21.pom",
+    "sha512": "0914fc4ae47297d2fa583bd5536ea25e126db5bb959d174c44c875a740fe5e1bc603092a592871360105dacc6fc978e3543e3862f230080f7b14122b6d1a6971",
+    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-reflect/2.1.21",
+    "dest-filename": "kotlin-reflect-2.1.21.pom"
   },
   {
     "type": "file",
@@ -4821,13 +4926,6 @@
     "sha512": "0a382eb25f25bf3d863a727bf6f4a4452c4059226e4ed57ff401b38426a50cfb8befbcb438399f841b0033e4ee54dc5aafb1b19d54a9814c4518df12fb027403",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.10",
     "dest-filename": "kotlin-stdlib-common-1.9.10.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.25/kotlin-stdlib-common-1.9.25.pom",
-    "sha512": "fcccf2743f543c7fd5c893da0dadc4ecba57dd500a0546772fdf3a0c17199c6ef13f56606d5ae8ecdc91702b4bec673c6c579e8bb7b62666f99447ab2a2b82ab",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.25",
-    "dest-filename": "kotlin-stdlib-common-1.9.25.pom"
   },
   {
     "type": "file",
@@ -4975,20 +5073,6 @@
     "sha512": "d1a76621379d2e075949585be004fded4f37ab3cefbf4bad93bbaaf2dd124ca4c4d1993f8ba37f9990419a6c6b860ead598a91352fdfa8f87db661976597d3a1",
     "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.10",
     "dest-filename": "kotlin-stdlib-1.9.10.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.25/kotlin-stdlib-1.9.25.module",
-    "sha512": "d62c32720c4848616c6b7c0e0d9dde1a42e896523d363ba70651142c0b5f8b7475d011257c4d520d255f91bdc45433033aacded798c0cf8e5063ed64d90427e7",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.25",
-    "dest-filename": "kotlin-stdlib-1.9.25.module"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.25/kotlin-stdlib-1.9.25.pom",
-    "sha512": "b0bf2f97ecd97c282d4b2973644b596ee3e5d76dea78e98865d049b9155a493f243b992d66be7ff0c0a114db58905398ba0944e58655f4909d81df1025f837e3",
-    "dest": "offline-repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.25",
-    "dest-filename": "kotlin-stdlib-1.9.25.pom"
   },
   {
     "type": "file",

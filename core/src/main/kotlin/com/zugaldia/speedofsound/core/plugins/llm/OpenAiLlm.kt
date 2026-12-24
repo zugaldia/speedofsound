@@ -3,7 +3,6 @@ package com.zugaldia.speedofsound.core.plugins.llm
 import com.openai.client.OpenAIClient
 import com.openai.client.okhttp.OpenAIOkHttpClient
 import com.openai.models.Reasoning
-import com.openai.models.ReasoningEffort
 import com.openai.models.responses.ResponseCreateParams
 import com.zugaldia.speedofsound.core.LOCAL_API_KEY_PLACEHOLDER
 import com.zugaldia.speedofsound.core.models.text.TextModel
@@ -59,15 +58,16 @@ class OpenAiLlm(
             .input(request.text)
             .model(currentOptions.modelId)
         if (currentOptions.disableThinking) {
-            paramsBuilder.reasoning(Reasoning.builder().effort(ReasoningEffort.NONE).build())
+            val effort = lowestOpenAiReasoningEffort(currentOptions.modelId)
+            paramsBuilder.reasoning(Reasoning.builder().effort(effort).build())
         }
 
         log.info("Sending request to ${currentOptions.modelId} (thinking disabled: ${currentOptions.disableThinking})")
         val params = paramsBuilder.build()
         val response = currentClient.responses().create(params)
-        val responseText = response.output()
-            .flatMap { item -> item.message().map { it.content() }.orElse(emptyList()) }
-            .mapNotNull { content -> content.outputText().orElse(null)?.text() }
+        val responseText = response.outputOrThrow()
+            .flatMap { item -> item.message().orElse(null)?.contentOrThrow().orEmpty() }
+            .mapNotNull { content -> content.outputText().orElse(null)?.textOrThrow() }
             .joinToString("")
 
         LlmResponse(text = responseText)
@@ -80,7 +80,8 @@ class OpenAiLlm(
         val models = mutableListOf<TextModel>()
         currentClient.models().list().autoPager().forEach { model ->
             // OpenAI doesn't provide separate display names
-            models.add(TextModel(id = model.id(), name = model.id(), provider = LlmProvider.OPENAI))
+            val id = model.idOrThrow()
+            models.add(TextModel(id = id, name = id, provider = LlmProvider.OPENAI))
         }
 
         log.info("Retrieved ${models.size} models from OpenAI: ${models.joinToString { it.name }}")

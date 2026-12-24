@@ -3,6 +3,7 @@ package com.zugaldia.speedofsound.core.plugins.llm
 import com.anthropic.client.AnthropicClient
 import com.anthropic.client.okhttp.AnthropicOkHttpClient
 import com.anthropic.models.messages.MessageCreateParams
+import com.anthropic.models.messages.OutputConfig
 import com.anthropic.models.messages.ThinkingConfigDisabled
 import com.zugaldia.speedofsound.core.LOCAL_API_KEY_PLACEHOLDER
 import com.zugaldia.speedofsound.core.models.text.TextModel
@@ -18,6 +19,7 @@ class AnthropicLlm(
 
     companion object {
         const val ID = "LLM_ANTHROPIC"
+        private const val API_KEY_HEADER = "X-Api-Key"
     }
 
     override fun updateOptions(options: AnthropicLlmOptions) {
@@ -35,11 +37,14 @@ class AnthropicLlm(
         val builder = AnthropicOkHttpClient.builder().timeout(Duration.ofMillis(DEFAULT_LLM_TIMEOUT_MS))
         currentOptions.baseUrl?.let { builder.baseUrl(it) }
 
-        // For custom local endpoints, the API key is required but ignored
-        // Refs: https://docs.ollama.com/api/anthropic-compatibility
-        val effectiveApiKey = currentOptions.apiKey
-            ?: if (!currentOptions.baseUrl.isNullOrEmpty()) LOCAL_API_KEY_PLACEHOLDER else null
-        effectiveApiKey?.let { builder.apiKey(it) }
+        if (currentOptions.baseUrl.isNullOrEmpty()) {
+            currentOptions.apiKey?.let { builder.apiKey(it) }
+        } else {
+            // Since v3, the SDK sends API keys as "Authorization: Bearer". Anthropic accepts both headers, but
+            // compatible endpoints may only read "X-Api-Key", so we set it explicitly. For local endpoints, the key is
+            // required but ignored. Refs: https://docs.ollama.com/api/anthropic-compatibility
+            builder.putHeader(API_KEY_HEADER, currentOptions.apiKey ?: LOCAL_API_KEY_PLACEHOLDER)
+        }
 
         client = builder.build()
     }
@@ -59,7 +64,11 @@ class AnthropicLlm(
             .addUserMessage(request.text)
             .model(currentOptions.modelId)
         if (currentOptions.disableThinking) {
-            paramsBuilder.thinking(ThinkingConfigDisabled.builder().build())
+            if (canDisableAnthropicThinking(currentOptions.modelId)) {
+                paramsBuilder.thinking(ThinkingConfigDisabled.builder().build())
+            } else {
+                paramsBuilder.outputConfig(OutputConfig.builder().effort(OutputConfig.Effort.LOW).build())
+            }
         }
 
         log.info("Sending request to ${currentOptions.modelId} (thinking disabled: ${currentOptions.disableThinking})")
