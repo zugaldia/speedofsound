@@ -60,7 +60,7 @@ Desktop Portal via Stargate.
 
 - **Kotlin 2.3.10**, JVM toolchain Java 25, Gradle 9.3.0 with Kotlin DSL
 - **JVM flag required:** `--enable-native-access=ALL-UNNAMED` (for java-gi native bindings)
-- Sherpa ONNX JARs are local in `core/libs/` (x64 + aarch64, version 1.12.23)
+- Sherpa ONNX JARs are local in `core/libs/` (x64 + aarch64, version 2.0.4)
 - ASR models stored in `$XDG_DATA_HOME/speedofsound/models/` (or `~/.local/share/speedofsound/models/`)
 - Application ID: `io.speedofsound.SpeedOfSound`
 

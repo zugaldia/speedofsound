@@ -19,9 +19,9 @@ dependencies {
 
     // Sherpa is not published to Maven Central, we need to add the libraries manually.
     // https://k2-fsa.github.io/sherpa/onnx/java-api/non-android-java.html
-    api(files("libs/sherpa-onnx-v1.13.2.jar"))
-    api(files("libs/sherpa-onnx-native-lib-linux-x64-v1.13.2.jar"))
-    api(files("libs/sherpa-onnx-native-lib-linux-aarch64-v1.13.2.jar"))
+    api(files("libs/sherpa-onnx-jvm-2.0.4.jar"))
+    api(files("libs/sherpa-onnx-native-lib-linux-x64-2.0.4.jar"))
+    api(files("libs/sherpa-onnx-native-lib-linux-aarch64-2.0.4.jar"))
 
     implementation(libs.anthropic)
     implementation(libs.googleGenai)
