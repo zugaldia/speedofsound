@@ -18,6 +18,7 @@ class AnthropicLlm(
 
     companion object {
         const val ID = "LLM_ANTHROPIC"
+        private const val API_KEY_HEADER = "X-Api-Key"
     }
 
     override fun updateOptions(options: AnthropicLlmOptions) {
@@ -35,11 +36,14 @@ class AnthropicLlm(
         val builder = AnthropicOkHttpClient.builder().timeout(Duration.ofMillis(DEFAULT_LLM_TIMEOUT_MS))
         currentOptions.baseUrl?.let { builder.baseUrl(it) }
 
-        // For custom local endpoints, the API key is required but ignored
-        // Refs: https://docs.ollama.com/api/anthropic-compatibility
-        val effectiveApiKey = currentOptions.apiKey
-            ?: if (!currentOptions.baseUrl.isNullOrEmpty()) LOCAL_API_KEY_PLACEHOLDER else null
-        effectiveApiKey?.let { builder.apiKey(it) }
+        if (currentOptions.baseUrl.isNullOrEmpty()) {
+            currentOptions.apiKey?.let { builder.apiKey(it) }
+        } else {
+            // Since v3, the SDK sends API keys as "Authorization: Bearer". Anthropic accepts both headers, but
+            // compatible endpoints may only read "X-Api-Key", so we set it explicitly. For local endpoints, the key is
+            // required but ignored. Refs: https://docs.ollama.com/api/anthropic-compatibility
+            builder.putHeader(API_KEY_HEADER, currentOptions.apiKey ?: LOCAL_API_KEY_PLACEHOLDER)
+        }
 
         client = builder.build()
     }
