@@ -73,7 +73,7 @@ class OpenAiAsr(options: OpenAiAsrOptions = OpenAiAsrOptions()) :
 
         log.info("Transcribing with ${currentOptions.modelId}")
         val result = currentClient.audio().transcriptions().create(params)
-        AsrResponse(text = result.asTranscription().text())
+        AsrResponse(text = result.asTranscription().textOrThrow())
     }
 
     override fun disable() {
