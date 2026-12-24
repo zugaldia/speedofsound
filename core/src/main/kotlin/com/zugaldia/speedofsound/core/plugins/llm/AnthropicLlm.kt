@@ -3,6 +3,7 @@ package com.zugaldia.speedofsound.core.plugins.llm
 import com.anthropic.client.AnthropicClient
 import com.anthropic.client.okhttp.AnthropicOkHttpClient
 import com.anthropic.models.messages.MessageCreateParams
+import com.anthropic.models.messages.OutputConfig
 import com.anthropic.models.messages.ThinkingConfigDisabled
 import com.zugaldia.speedofsound.core.LOCAL_API_KEY_PLACEHOLDER
 import com.zugaldia.speedofsound.core.models.text.TextModel
@@ -63,7 +64,11 @@ class AnthropicLlm(
             .addUserMessage(request.text)
             .model(currentOptions.modelId)
         if (currentOptions.disableThinking) {
-            paramsBuilder.thinking(ThinkingConfigDisabled.builder().build())
+            if (canDisableAnthropicThinking(currentOptions.modelId)) {
+                paramsBuilder.thinking(ThinkingConfigDisabled.builder().build())
+            } else {
+                paramsBuilder.outputConfig(OutputConfig.builder().effort(OutputConfig.Effort.LOW).build())
+            }
         }
 
         log.info("Sending request to ${currentOptions.modelId} (thinking disabled: ${currentOptions.disableThinking})")
