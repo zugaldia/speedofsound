@@ -3,7 +3,6 @@ package com.zugaldia.speedofsound.core.plugins.llm
 import com.openai.client.OpenAIClient
 import com.openai.client.okhttp.OpenAIOkHttpClient
 import com.openai.models.Reasoning
-import com.openai.models.ReasoningEffort
 import com.openai.models.responses.ResponseCreateParams
 import com.zugaldia.speedofsound.core.LOCAL_API_KEY_PLACEHOLDER
 import com.zugaldia.speedofsound.core.models.text.TextModel
@@ -59,7 +58,8 @@ class OpenAiLlm(
             .input(request.text)
             .model(currentOptions.modelId)
         if (currentOptions.disableThinking) {
-            paramsBuilder.reasoning(Reasoning.builder().effort(ReasoningEffort.NONE).build())
+            val effort = lowestOpenAiReasoningEffort(currentOptions.modelId)
+            paramsBuilder.reasoning(Reasoning.builder().effort(effort).build())
         }
 
         log.info("Sending request to ${currentOptions.modelId} (thinking disabled: ${currentOptions.disableThinking})")
