@@ -263,6 +263,7 @@ class AddTextModelProviderDialog(
             }
 
             runCatching { plugin.shutdown() }
+                .onFailure { error -> logger.warn("Failed to shut down temporary plugin", error) }
             GLib.idleAdd(GLib.PRIORITY_DEFAULT) {
                 result.fold(
                     onSuccess = { models -> onModelsFetched(models) },
@@ -285,6 +286,7 @@ class AddTextModelProviderDialog(
             }
 
             runCatching { plugin.shutdown() }
+                .onFailure { error -> logger.warn("Failed to shut down temporary plugin", error) }
             GLib.idleAdd(GLib.PRIORITY_DEFAULT) {
                 result.fold(
                     onSuccess = { updateMessageLabel("Connection successful", STYLE_CLASS_SUCCESS) },
