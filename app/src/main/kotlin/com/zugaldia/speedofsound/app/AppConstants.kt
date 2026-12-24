@@ -77,6 +77,8 @@ const val DEFAULT_ADD_TEXT_PROVIDER_DIALOG_HEIGHT = 560
 const val APPEND_SPACE_TEXT = " "
 
 const val TRIGGER_ACTION = "trigger"
+const val PRIMARY_LANGUAGE_ACTION = "primary-language"
+const val SECONDARY_LANGUAGE_ACTION = "secondary-language"
 
 const val SIGNAL_STAGE_CHANGED = "stage-changed"
 const val SIGNAL_RECORDING_LEVEL = "recording-level"

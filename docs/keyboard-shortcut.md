@@ -67,9 +67,12 @@ You can use this information to build any custom script, desktop environment int
 - **Destination:** `io.speedofsound.SpeedOfSound`
 - **Object path:** `/io/speedofsound/SpeedOfSound`
 - **Method:** `org.gtk.Actions.Activate`
-- **Action name:** `trigger`
+- **Action name:** one of the following:
+    - `trigger`: start or stop listening
+    - `primary-language`: select the primary language
+    - `secondary-language`: select the secondary language
 
-Using `gdbus`, the call looks like this:
+Using `gdbus`, the call looks like this (replace `trigger` with any of the actions above):
 
 ```bash
 gdbus call \
@@ -82,3 +85,6 @@ gdbus call \
 If you installed Speed of Sound as a Flatpak or a Snap, D-Bus activation will automatically launch the application
 when this call is made (we set `DBusActivatable=true` in the `.desktop` file). For other installation methods,
 the application must already be running for this call to succeed.
+
+The language actions work like the `Left Shift` and `Right Shift` keys in the main window, but from anywhere. They only
+take effect while Speed of Sound is running, and the app always starts with the primary language selected.

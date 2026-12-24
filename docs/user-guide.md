@@ -70,6 +70,8 @@ There are 4 groups of settings here: Global Shortcut, Language, App Behavior, an
 
 **Language** — Set the primary language used for speech recognition. You can optionally configure a secondary
 language and switch between the two using the `Left Shift` and `Right Shift` keys while the main window is focused.
+To switch languages from anywhere, bind a custom shortcut to the
+[D-Bus language actions](keyboard-shortcut.md#option-3-advanced).
 
 !!! tip "Regional spelling and vocabulary variants"
     ASR models do not distinguish between regional variants of the same language (e.g. British vs. Australian
