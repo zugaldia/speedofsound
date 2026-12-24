@@ -9,6 +9,7 @@ dependencyResolutionManagement {
     @Suppress("UnstableApiUsage")
     repositories {
         mavenCentral()
+        gradlePluginPortal() // The versions plugin is not published to Maven Central
         maven { url = uri("../offline-repository") } // Used by Flatpak Builder
     }
 
