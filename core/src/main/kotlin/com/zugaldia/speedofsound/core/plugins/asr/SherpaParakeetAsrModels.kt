@@ -50,6 +50,24 @@ val SUPPORTED_SHERPA_PARAKEET_ASR_MODELS = mapOf(
             Language.UKRAINIAN,
         ),
     ),
+    "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8" to VoiceModel(
+        id = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8",
+        name = "Parakeet TDT 0.6B v2 (English only)",
+        provider = AsrProvider.SHERPA_PARAKEET,
+        dataSizeMegabytes = 631L,
+        archiveFile = VoiceModelFile(
+            name = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8",
+            url = "$SHERPA_ONNX_ASR_MODELS_URL/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2",
+            sha256sum = "6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714"
+        ),
+        components = listOf(
+            VoiceModelFile(name = "encoder.int8.onnx"),
+            VoiceModelFile(name = "decoder.int8.onnx"),
+            VoiceModelFile(name = "joiner.int8.onnx"),
+            VoiceModelFile(name = "tokens.txt")
+        ),
+        languages = listOf(Language.ENGLISH),
+    ),
     "sherpa-onnx-nemo-parakeet-tdt_ctc-0.6b-ja-35000-int8" to VoiceModel(
         id = "sherpa-onnx-nemo-parakeet-tdt_ctc-0.6b-ja-35000-int8",
         name = "Parakeet TDT-CTC 0.6B (Japanese only)",
@@ -84,19 +102,21 @@ val SUPPORTED_SHERPA_PARAKEET_ASR_MODELS = mapOf(
         ),
         languages = listOf(Language.ENGLISH),
     ),
-    "sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8" to VoiceModel(
-        id = "sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8",
-        name = "Parakeet TDT-CTC 110M (English only)",
+    "sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8" to VoiceModel(
+        id = "sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8",
+        name = "Parakeet TDT 110M (English only, compact)",
         provider = AsrProvider.SHERPA_PARAKEET,
-        dataSizeMegabytes = 126L,
+        dataSizeMegabytes = 130L,
         archiveFile = VoiceModelFile(
-            name = "sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8",
-            url = "$SHERPA_ONNX_ASR_MODELS_URL/sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8.tar.bz2",
-            sha256sum = "17f945007b52ccd8b7200ffc7c5652e9e8e961dfdf479cefcabd06cf5703630b"
+            name = "sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8",
+            url = "$SHERPA_ONNX_ASR_MODELS_URL/sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8.tar.bz2",
+            sha256sum = "f628312e9fdf8686374cb01a69425c41732529d540860311f16f37cbc32cfe9b"
         ),
         components = listOf(
-            VoiceModelFile(name = "model.int8.onnx"),
-            VoiceModelFile(name = "tokens.txt"),
+            VoiceModelFile(name = "encoder.int8.onnx"),
+            VoiceModelFile(name = "decoder.int8.onnx"),
+            VoiceModelFile(name = "joiner.int8.onnx"),
+            VoiceModelFile(name = "tokens.txt")
         ),
         languages = listOf(Language.ENGLISH),
     )
