@@ -65,9 +65,9 @@ class OpenAiLlm(
         log.info("Sending request to ${currentOptions.modelId} (thinking disabled: ${currentOptions.disableThinking})")
         val params = paramsBuilder.build()
         val response = currentClient.responses().create(params)
-        val responseText = response.output()
-            .flatMap { item -> item.message().map { it.content() }.orElse(emptyList()) }
-            .mapNotNull { content -> content.outputText().orElse(null)?.text() }
+        val responseText = response.outputOrThrow()
+            .flatMap { item -> item.message().orElse(null)?.contentOrThrow().orEmpty() }
+            .mapNotNull { content -> content.outputText().orElse(null)?.textOrThrow() }
             .joinToString("")
 
         LlmResponse(text = responseText)
@@ -80,7 +80,8 @@ class OpenAiLlm(
         val models = mutableListOf<TextModel>()
         currentClient.models().list().autoPager().forEach { model ->
             // OpenAI doesn't provide separate display names
-            models.add(TextModel(id = model.id(), name = model.id(), provider = LlmProvider.OPENAI))
+            val id = model.idOrThrow()
+            models.add(TextModel(id = id, name = id, provider = LlmProvider.OPENAI))
         }
 
         log.info("Retrieved ${models.size} models from OpenAI: ${models.joinToString { it.name }}")
