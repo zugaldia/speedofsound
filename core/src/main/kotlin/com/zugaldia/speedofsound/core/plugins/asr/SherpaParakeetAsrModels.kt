@@ -14,7 +14,7 @@ val SUPPORTED_SHERPA_PARAKEET_ASR_MODELS = mapOf(
         archiveFile = VoiceModelFile(
             name = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8",
             url = "$SHERPA_ONNX_ASR_MODELS_URL/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2",
-            sha256sum = "5793d0fd397c5778d2cf2126994d58e9d56b1be7c04d13c7a15bb1b4eafb16bf"
+            sha256sum = "a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1"
         ),
         components = listOf(
             VoiceModelFile(name = "encoder.int8.onnx"),
