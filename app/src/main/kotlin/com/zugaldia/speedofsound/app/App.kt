@@ -60,6 +60,7 @@ class SosApplication(applicationId: String, flags: Set<ApplicationFlags>) : Appl
             portalsClient = PortalsClient()
             mainViewModel = MainViewModel(settingsClient, portalsClient, onShortcutTriggered = { handleTrigger() })
             registerTriggerAction()
+            registerLanguageActions()
         }
 
         onActivate {
@@ -166,5 +167,19 @@ class SosApplication(applicationId: String, flags: Set<ApplicationFlags>) : Appl
         val triggerAction = SimpleAction(TRIGGER_ACTION, null)
         triggerAction.onActivate { handleTrigger() }
         addAction(triggerAction)
+    }
+
+    /**
+     * Registers the D-Bus counterparts of the in-window Shift_L / Shift_R shortcuts. The selected language is not
+     * persisted, so these are no-ops until the main window exists (e.g. when the D-Bus call itself starts the app).
+     */
+    private fun registerLanguageActions() {
+        val primaryAction = SimpleAction(PRIMARY_LANGUAGE_ACTION, null)
+        primaryAction.onActivate { mainWindow?.let { mainViewModel.onPrimaryLanguageSelected() } }
+        addAction(primaryAction)
+
+        val secondaryAction = SimpleAction(SECONDARY_LANGUAGE_ACTION, null)
+        secondaryAction.onActivate { mainWindow?.let { mainViewModel.onSecondaryLanguageSelected() } }
+        addAction(secondaryAction)
     }
 }
