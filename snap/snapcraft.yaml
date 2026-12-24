@@ -10,7 +10,7 @@ description: |
   - Optional text polishing with LLMs (Anthropic, Google, OpenAI), with support for custom context and vocabulary.
   - Supports self-hosted services like vLLM, Ollama, and llama.cpp (cloud services supported but not required).
 
-base: core24
+base: core26
 grade: stable
 confinement: strict
 
@@ -36,7 +36,7 @@ parts:
     plugin: nil
     stage-packages:
       - openjdk-25-jre
-      - libasound2 # See snap/asound.conf
+      - libasound2t64 # See snap/asound.conf
       - libasound2-plugins
   speedofsound:
     plugin: meson
@@ -84,5 +84,3 @@ apps:
       PATH: $SNAP/usr/lib/jvm/java-25-openjdk-amd64/bin:$PATH
       ALSA_CONFIG_PATH: $SNAP/etc/asound.conf
       ALSA_PLUGIN_DIR: $SNAP/usr/lib/x86_64-linux-gnu/alsa-lib
-      # LD_LIBRARY_PATH from https://documentation.ubuntu.com/snapcraft/stable/reference/extensions/gnome-extension/
-      LD_LIBRARY_PATH: /snap/gnome-46-2404-sdk/current/lib/x86_64-linux-gnu:/snap/gnome-46-2404-sdk/current/usr/lib/x86_64-linux-gnu:/snap/gnome-46-2404-sdk/current/usr/lib:/snap/gnome-46-2404-sdk/current/usr/lib/vala-current:/snap/gnome-46-2404-sdk/current/usr/lib/x86_64-linux-gnu/pulseaudio${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
