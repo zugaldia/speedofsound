@@ -65,14 +65,20 @@ class OpenAiAsr(options: OpenAiAsrOptions = OpenAiAsrOptions()) :
             .filename("$APPLICATION_SHORT.wav")
             .build()
 
-        val params: TranscriptionCreateParams = TranscriptionCreateParams.builder()
+        val paramsBuilder = TranscriptionCreateParams.builder()
             .model(currentOptions.modelId)
-            .language(currentOptions.language.iso2)
             .file(fileField)
-            .build()
+
+        // GPT Transcribe replaces "language" with "languages". Other models, including the ones from compatible
+        // endpoints, only know about the former. Refs: https://developers.openai.com/api/docs/guides/speech-to-text
+        if (currentOptions.modelId == DEFAULT_ASR_OPENAI_MODEL_ID) {
+            paramsBuilder.addLanguage(currentOptions.language.iso2)
+        } else {
+            paramsBuilder.language(currentOptions.language.iso2)
+        }
 
         log.info("Transcribing with ${currentOptions.modelId}")
-        val result = currentClient.audio().transcriptions().create(params)
+        val result = currentClient.audio().transcriptions().create(paramsBuilder.build())
         AsrResponse(text = result.asTranscription().textOrThrow())
     }
 
