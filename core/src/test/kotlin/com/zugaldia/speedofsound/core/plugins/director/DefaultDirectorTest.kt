@@ -7,6 +7,7 @@ import com.zugaldia.speedofsound.core.plugins.AppPluginRegistry
 import com.zugaldia.speedofsound.core.plugins.asr.AsrPlugin
 import com.zugaldia.speedofsound.core.plugins.asr.AsrRequest
 import com.zugaldia.speedofsound.core.plugins.asr.AsrResponse
+import com.zugaldia.speedofsound.core.plugins.asr.DEFAULT_MAX_RECORDING_DURATION_MS
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsrOptions
 import com.zugaldia.speedofsound.core.plugins.llm.GoogleLlmOptions
 import com.zugaldia.speedofsound.core.plugins.llm.LlmPlugin
@@ -22,6 +23,7 @@ import kotlinx.coroutines.flow.filterIsInstance
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -47,8 +49,10 @@ class DefaultDirectorTest {
         override fun getAvailableDevices() = emptyList<AudioInputDevice>()
     }
 
-    private class FakeAsr : AsrPlugin<SherpaWhisperAsrOptions>(SherpaWhisperAsrOptions()) {
-        override val id = "FAKE_ASR"
+    private class FakeAsr(
+        override val id: String = "FAKE_ASR",
+        override val maxRecordingDurationMs: Long = DEFAULT_MAX_RECORDING_DURATION_MS,
+    ) : AsrPlugin<SherpaWhisperAsrOptions>(SherpaWhisperAsrOptions()) {
         override fun transcribe(request: AsrRequest) = Result.success(AsrResponse("text"))
     }
 
@@ -112,6 +116,33 @@ class DefaultDirectorTest {
         assertTrue(DirectorEvent.PipelineCancelled in events)
         assertFalse(events.any { it is DirectorEvent.PipelineCompleted })
         collector.cancel()
+        director.shutdown()
+    }
+
+    @Test
+    fun `recording stops at the limit of the active ASR plugin`() = runBlocking {
+        val recorder = FakeRecorder()
+        val registry = AppPluginRegistry().apply {
+            register(AppPluginCategory.RECORDER, recorder)
+            register(AppPluginCategory.ASR, FakeAsr("LONG", maxRecordingDurationMs = 60_000L))
+            register(AppPluginCategory.ASR, FakeAsr("SHORT", maxRecordingDurationMs = 100L))
+            setActiveById(AppPluginCategory.RECORDER, recorder.id)
+            setActiveById(AppPluginCategory.ASR, "LONG")
+        }
+        val director = DefaultDirector(registry)
+
+        director.start()
+        delay(500.milliseconds)
+        assertTrue(recorder.isCurrentlyRecording())
+        director.stop()
+
+        // The limit follows a change of model
+        registry.setActiveById(AppPluginCategory.ASR, "SHORT")
+        director.start()
+        withTimeout(5.seconds) {
+            while (recorder.isCurrentlyRecording()) { delay(10.milliseconds) }
+        }
+        assertFalse(recorder.isCurrentlyRecording())
         director.shutdown()
     }
 }

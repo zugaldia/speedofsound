@@ -2,10 +2,17 @@
 
 ## Known Limitations
 
-### Maximum recording length is 30 seconds
+### Recordings have a maximum length
 
-Speed of Sound currently caps each recording at 30 seconds. When that limit is reached, transcription
-is triggered automatically, the same as if you had stopped recording manually. This is not configurable.
+Speed of Sound caps the length of each recording, and the limit depends on your voice model:
+
+| Voice model                         | Maximum length |
+|-------------------------------------|----------------|
+| Whisper, Canary, and cloud models   | 30 seconds     |
+| Parakeet                            | 2 minutes      |
+
+When that limit is reached, transcription is triggered automatically, the same as if you had stopped recording
+manually. This is not configurable, but you can switch to a model with a higher limit.
 For most voice-typing use cases this is plenty, but if longer recordings matter to you, please
 👍 [this issue](https://github.com/zugaldia/speedofsound/issues/18) to help prioritize it.
 
