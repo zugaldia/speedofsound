@@ -61,7 +61,7 @@ class DefaultDirector(
                     AppPluginCategory.ASR) as? AsrPlugin<*> ?: error("No ASR plugin available")
                 llm = registry.getActive(AppPluginCategory.LLM) as? LlmPlugin<*>
                 emitEvent(DirectorEvent.RecordingStarted)
-                startAutoStopTimer()
+                startAutoStopTimer(asr.maxRecordingDurationMs)
                 withContext(Dispatchers.IO) { recorder.startRecording() }
             } catch (e: CancellationException) {
                 throw e
@@ -204,11 +204,11 @@ class DefaultDirector(
         log.info("Pipeline cancelled.")
     }
 
-    private fun startAutoStopTimer() {
+    private fun startAutoStopTimer(maxRecordingDurationMs: Long) {
         cancelAutoStopTimer()
         autoStopJob = directorScope.launch {
-            delay(currentOptions.maxRecordingDurationMs)
-            log.info("Auto-stop timer triggered after ${currentOptions.maxRecordingDurationMs}ms")
+            delay(maxRecordingDurationMs)
+            log.info("Auto-stop timer triggered after ${maxRecordingDurationMs}ms")
             directorScope.launch { stop() } // Launch stop in a separate coroutine to avoid self-cancellation
         }
     }

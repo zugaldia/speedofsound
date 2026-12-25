@@ -12,8 +12,12 @@ class SherpaParakeetAsr(
 ) : SherpaOfflineAsr<SherpaParakeetAsrOptions>(initialOptions = options) {
     override val id: String = ID
 
+    // Parakeet doesn't truncate long audio like Whisper, but it processes it in one go and gets slower with length
+    override val maxRecordingDurationMs: Long = MAX_RECORDING_DURATION_MS
+
     companion object {
         const val ID = "ASR_SHERPA_PARAKEET"
+        private const val MAX_RECORDING_DURATION_MS = 120_000L // 2 minutes
         private const val TRANSDUCER_COMPONENT_COUNT = 4
     }
 

@@ -15,7 +15,6 @@ class DirectorOptionsTest {
         assertEquals(Language.ENGLISH, options.language)
         assertEquals(DEFAULT_CONTEXT, options.customContext)
         assertEquals(DEFAULT_VOCABULARY, options.customVocabulary)
-        assertEquals(DEFAULT_MAX_RECORDING_DURATION_MS, options.maxRecordingDurationMs)
     }
 
     @Test
@@ -51,31 +50,21 @@ class DirectorOptionsTest {
     }
 
     @Test
-    fun `creates DirectorOptions with custom max recording duration`() {
-        val customDuration = 60_000L // 60 seconds
-        val options = DirectorOptions(maxRecordingDurationMs = customDuration)
-        assertEquals(customDuration, options.maxRecordingDurationMs)
-    }
-
-    @Test
     fun `creates DirectorOptions with all custom values`() {
         val customVocab = listOf("Custom", "Terms")
         val customContext = "Custom context"
-        val customDuration = 45_000L
 
         val options = DirectorOptions(
             enableTextProcessing = true,
             language = Language.FRENCH,
             customContext = customContext,
-            customVocabulary = customVocab,
-            maxRecordingDurationMs = customDuration
+            customVocabulary = customVocab
         )
 
         assertTrue(options.enableTextProcessing)
         assertEquals(Language.FRENCH, options.language)
         assertEquals(customContext, options.customContext)
         assertEquals(customVocab, options.customVocabulary)
-        assertEquals(customDuration, options.maxRecordingDurationMs)
     }
 
     @Test
@@ -95,7 +84,6 @@ class DirectorOptionsTest {
         assertEquals(original.language, modified.language)
         assertEquals(original.customContext, modified.customContext)
         assertEquals(original.customVocabulary, modified.customVocabulary)
-        assertEquals(original.maxRecordingDurationMs, modified.maxRecordingDurationMs)
     }
 
     @Test
@@ -104,11 +92,6 @@ class DirectorOptionsTest {
         val modified = original.copy(language = Language.GERMAN)
         assertEquals(Language.ENGLISH, original.language)
         assertEquals(Language.GERMAN, modified.language)
-    }
-
-    @Test
-    fun `DEFAULT_MAX_RECORDING_DURATION_MS is 30 seconds`() {
-        assertEquals(30_000L, DEFAULT_MAX_RECORDING_DURATION_MS)
     }
 
     @Test
