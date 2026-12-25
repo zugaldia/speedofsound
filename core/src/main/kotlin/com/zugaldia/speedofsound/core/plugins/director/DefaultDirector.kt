@@ -14,6 +14,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -102,6 +103,11 @@ class DefaultDirector(
         }
 
         val polishedText = if (currentOptions.enableTextProcessing) { polishWithLlm(rawTranscription) } else { null }
+        if (isCancelled) {
+            emitEvent(DirectorEvent.PipelineCancelled)
+            return
+        }
+
         val finalResult = polishedText ?: rawTranscription
         emitEvent(DirectorEvent.PipelineCompleted(rawTranscription, polishedText, finalResult))
     }
@@ -143,11 +149,14 @@ class DefaultDirector(
         val currentLlm = llm ?: return null
         emitEvent(DirectorEvent.PolishingStarted)
         val prompt = buildPrompt(rawTranscription)
-        val llmResult = withTimeoutOrNull(currentOptions.llmTimeoutMs) {
-            withContext(Dispatchers.IO) { currentLlm.generate(LlmRequest(text = prompt)) }
-        }
+
+        // The LLM clients block and retry on their own, and can't be interrupted. We run the request in a separate
+        // coroutine so that we stop waiting on time, even if the request takes longer to finish in the background.
+        val llmRequest = directorScope.async(Dispatchers.IO) { currentLlm.generate(LlmRequest(text = prompt)) }
+        val llmResult = withTimeoutOrNull(currentOptions.llmTimeoutMs) { llmRequest.await() }
 
         return when {
+            isCancelled -> null // The caller handles the cancellation
             llmResult == null -> {
                 log.warn("LLM timed out after ${currentOptions.llmTimeoutMs}ms. Using raw transcription.")
                 null

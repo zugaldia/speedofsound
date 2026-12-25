@@ -7,8 +7,9 @@ import com.zugaldia.speedofsound.core.desktop.settings.DEFAULT_LANGUAGE
 // Sherpa ONNX offline Whisper recognizer has a hard 30-second limit, longer audio is truncated
 const val DEFAULT_MAX_RECORDING_DURATION_MS = 30_000L
 
-// Default timeout for LLM polishing operations to ensure a quick response
-const val DEFAULT_LLM_TIMEOUT_MS = 5_000L
+// Default timeout for LLM polishing operations. Long enough for long transcriptions, but short enough that
+// an unresponsive provider does not block the raw transcription for too long.
+const val DEFAULT_LLM_TIMEOUT_MS = 20_000L
 
 const val PROMPT_KEY_INPUT = "{INPUT}"
 const val PROMPT_KEY_LANGUAGE = "{LANGUAGE}"
