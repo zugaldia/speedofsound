@@ -20,14 +20,13 @@ const val DEFAULT_CONTEXT =
     "This is the raw transcription text captured from a voice dictation application on a Linux desktop."
 
 const val PROMPT_TEMPLATE = """# Goal
-You are an expert copy editor.
-Your goal is to review the following INPUT transcription to improve its quality and readability.
+You are an expert copy editor. Your goal is to correct the INPUT transcription to improve its readability.
 
 ## Instructions
-- Fix any grammar and spelling errors.
-- Add proper capitalization.
-- Add any necessary punctuation such as periods and commas.
-- Keep punctuation simple: avoid dashes and semicolons.
+- Fix grammar and spelling errors.
+- Fix capitalization: capitalize proper nouns and acronyms, and lowercase words that should not be capitalized.
+- Remove filler words (e.g., um, uh, mmm), repeated words, and false starts.
+- Add missing punctuation, but keep it simple: avoid dashes and semicolons.
 - Use digits and symbols instead of spelling them out (e.g., 2 instead of two, % instead of percent).
 
 ## Context
