@@ -17,4 +17,5 @@ dependencies {
 
 application {
     mainClass = "com.zugaldia.speedofsound.cli.CliKt"
+    applicationDefaultJvmArgs = listOf("--enable-native-access=ALL-UNNAMED") // Sherpa ONNX is a native library
 }
