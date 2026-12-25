@@ -25,6 +25,16 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
         // access the GPU from the sandboxed environment, we need a build of Sherpa with -DSHERPA_ONNX_ENABLE_GPU=ON.
         // The next step is to make it work outside Flatpak/Snap (CLI), then we can tackle the sandboxes.
         const val PROVIDER = "cpu"
+
+        // ONNX Runtime defaults to one thread per physical core, while availableProcessors() counts logical ones, so we
+        // use half of those: https://onnxruntime.ai/docs/performance/tune-performance/threading.html
+        // The minimum keeps CPUs without SMT from getting too few threads. The maximum is empirical: on a
+        // 16-core/32-thread CPU, Parakeet v3 is about twice as slow with 32 threads as with 8.
+        private const val MIN_THREADS = 4
+        private const val MAX_THREADS = 8
+
+        internal fun numThreads(logicalCpus: Int = Runtime.getRuntime().availableProcessors()): Int =
+            (logicalCpus / 2).coerceIn(minOf(MIN_THREADS, logicalCpus), MAX_THREADS)
     }
 
     private var recognizer: OfflineRecognizer? = null
@@ -85,7 +95,7 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
 
         val modelConfig = modelConfigBuilder
             .setTokens(tokens)
-            .setNumThreads(Runtime.getRuntime().availableProcessors())
+            .setNumThreads(numThreads())
             .setProvider(PROVIDER)
             .setDebug(currentOptions.enableDebug)
             .build()
