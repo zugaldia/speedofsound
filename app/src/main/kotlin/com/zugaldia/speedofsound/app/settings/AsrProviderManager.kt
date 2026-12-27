@@ -14,6 +14,8 @@ import com.zugaldia.speedofsound.core.plugins.asr.AsrPluginOptions
 import com.zugaldia.speedofsound.core.plugins.asr.OpenAiAsr
 import com.zugaldia.speedofsound.core.plugins.asr.OpenAiAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.DEFAULT_ASR_SHERPA_WHISPER_MODEL_ID
+import com.zugaldia.speedofsound.core.plugins.asr.VozAsr
+import com.zugaldia.speedofsound.core.plugins.asr.VozAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.pluginIdForProvider
 import org.slf4j.LoggerFactory
 
@@ -31,6 +33,7 @@ class AsrProviderManager(
         registry.register(AppPluginCategory.ASR, SherpaCanaryAsr())
         registry.register(AppPluginCategory.ASR, SherpaParakeetAsr())
         registry.register(AppPluginCategory.ASR, SherpaWhisperAsr())
+        registry.register(AppPluginCategory.ASR, VozAsr())
     }
 
     /**
@@ -84,6 +87,7 @@ class AsrProviderManager(
             is SherpaCanaryAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
             is SherpaParakeetAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
             is SherpaWhisperAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
+            is VozAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
         }
     }
 
@@ -104,6 +108,7 @@ class AsrProviderManager(
             is SherpaCanaryAsr -> plugin.updateOptions(options as SherpaCanaryAsrOptions)
             is SherpaParakeetAsr -> plugin.updateOptions(options as SherpaParakeetAsrOptions)
             is SherpaWhisperAsr -> plugin.updateOptions(options as SherpaWhisperAsrOptions)
+            is VozAsr -> plugin.updateOptions(options as VozAsrOptions)
         }
     }
 }

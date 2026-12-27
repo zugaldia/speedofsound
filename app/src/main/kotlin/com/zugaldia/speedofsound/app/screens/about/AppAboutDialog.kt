@@ -37,6 +37,7 @@ fun buildAboutDialog(): AboutDialog {
             "The Java-GI team https://codeberg.org/java-gi/java-gi",
             "The Sherpa ONNX team https://github.com/k2-fsa/sherpa-onnx",
             "The Whisper team https://github.com/openai/whisper",
+            "Desert Ant Labs, makers of Voz https://desertant.com",
             "The dbus-java team https://github.com/hypfvieh/dbus-java",
         )
     )

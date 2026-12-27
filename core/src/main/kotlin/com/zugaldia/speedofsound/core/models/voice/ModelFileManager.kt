@@ -46,8 +46,8 @@ class ModelFileManager(private val pathProvider: PathProvider, private val fileS
     }
 
     /**
-     * Copy model files from the extracted archive to the model destination.
-     * The archive structure is expected to be: {tempDir}/{modelId}/{component files}
+     * Copy downloaded model files (extracted from an archive or fetched one by one) to the model destination.
+     * The structure is expected to be: {tempDir}/{modelId}/{component files}
      */
     fun copyModelFiles(tempDir: File, modelId: String, model: VoiceModel): Result<Unit> = runCatching {
         val modelPath = getModelPath(modelId)

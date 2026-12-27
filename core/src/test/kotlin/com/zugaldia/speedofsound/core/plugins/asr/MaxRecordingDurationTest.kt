@@ -11,5 +11,6 @@ class MaxRecordingDurationTest {
         assertEquals(30_000L, SherpaCanaryAsr().maxRecordingDurationMs)
         assertEquals(30_000L, OpenAiAsr().maxRecordingDurationMs)
         assertEquals(120_000L, SherpaParakeetAsr().maxRecordingDurationMs)
+        assertEquals(300_000L, VozAsr().maxRecordingDurationMs)
     }
 }

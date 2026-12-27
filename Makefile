@@ -6,7 +6,7 @@ export GRADLE_OPTS = --enable-native-access=ALL-UNNAMED
 	flatpak-sources flatpak-linter flatpak-build flatpak-bundle flatpak-run flatpak-remove desktop-validate \
 	snapcraft-clean snapcraft-pack snapcraft-lint snap-install snap-remove \
 	jpackage-deb jpackage-rpm jpackage-app-image appimage \
-	actionlint \
+	actionlint voz-lib \
 	docs-serve docs-build
 
 clean:
@@ -32,6 +32,10 @@ shadow-run: shadow-build
 
 check:
 	./gradlew check
+
+# Builds the native library that the Voz model needs and installs it in the data directory (requires Docker)
+voz-lib:
+	./scripts/build-voz.sh
 
 resources:
 	rm -f app/src/main/resources/speedofsound.gresource

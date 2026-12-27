@@ -13,7 +13,7 @@ The bottom half displays the currently selected voice model, text model, and exp
 opens a menu where you can access Preferences, Keyboard Shortcuts, the About screen, or quit the application.
 
 !!! note "Recording limit"
-    Each recording is capped at 30 seconds with most voice models, and 2 minutes with Parakeet.
+    Each recording is capped at 30 seconds with most voice models, 2 minutes with Parakeet, and 5 minutes with Voz.
     When the limit is reached, transcription starts automatically.
 
 ## System Tray
