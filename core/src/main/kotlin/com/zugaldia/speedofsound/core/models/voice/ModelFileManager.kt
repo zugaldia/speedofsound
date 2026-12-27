@@ -56,7 +56,8 @@ class ModelFileManager(private val pathProvider: PathProvider, private val fileS
             throw IllegalStateException("Expected directory not found in archive: $modelId")
         }
 
-        for (component in model.components) {
+        // External data goes first, so that an interrupted copy doesn't look like a complete model
+        for (component in model.externalData + model.components) {
             val sourceFile = File(extractedModelDir, component.name)
             if (!sourceFile.exists()) {
                 throw IllegalStateException("Required file not found in archive: $modelId/${component.name}")

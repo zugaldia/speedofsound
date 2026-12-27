@@ -69,6 +69,32 @@ class ModelFileManagerTest {
     }
 
     @Test
+    fun `copyModelFiles requires external data, but installs without it still count as downloaded`() {
+        val tempDir = createTempDirectory("sos-test")
+        try {
+            val manager = createFileManager(tempDir)
+            val model = testModel.copy(externalData = listOf(VoiceModelFile(name = "model.weights")))
+            val extractedDir = tempDir.resolve("extracted")
+            val archiveDir = extractedDir.resolve("test-model").toFile().apply { mkdirs() }
+            archiveDir.resolve("model.onnx").writeBytes(ByteArray(16) { it.toByte() })
+
+            assertTrue(manager.copyModelFiles(extractedDir.toFile(), "test-model", model).isFailure)
+            assertFalse(manager.isModelDownloaded("test-model", model))
+
+            archiveDir.resolve("model.weights").writeBytes(ByteArray(16) { it.toByte() })
+            manager.copyModelFiles(extractedDir.toFile(), "test-model", model).getOrThrow()
+            val weights = manager.getModelPath("test-model").resolve("model.weights").toFile()
+            assertTrue(weights.exists())
+
+            // Installs from before the weights were split have them inside the component
+            assertTrue(weights.delete())
+            assertTrue(manager.isModelDownloaded("test-model", model))
+        } finally {
+            tempDir.toFile().deleteRecursively()
+        }
+    }
+
+    @Test
     fun `extractDefaultModelFromResources throws helpful error when resource is an LFS pointer`() {
         val tempDir = createTempDirectory("sos-test")
         try {
