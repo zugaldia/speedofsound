@@ -8,6 +8,8 @@ import com.zugaldia.speedofsound.core.plugins.asr.OpenAiAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsrOptions
+import com.zugaldia.speedofsound.core.plugins.asr.VozAsrOptions
+import com.zugaldia.speedofsound.core.plugins.asr.isProviderAvailable
 import com.zugaldia.speedofsound.core.plugins.director.DirectorOptions
 import com.zugaldia.speedofsound.core.plugins.llm.AnthropicLlmOptions
 import com.zugaldia.speedofsound.core.plugins.llm.GoogleLlmOptions
@@ -60,6 +62,11 @@ class SettingsClient(val settingsStore: SettingsStore) {
             )
 
             AsrProvider.SHERPA_WHISPER -> SherpaWhisperAsrOptions(
+                modelId = providerSetting.modelId,
+                language = language,
+            )
+
+            AsrProvider.VOZ -> VozAsrOptions(
                 modelId = providerSetting.modelId,
                 language = language,
             )
@@ -216,7 +223,7 @@ class SettingsClient(val settingsStore: SettingsStore) {
     private fun getLocalVoiceModelProviders(): List<VoiceModelProviderSetting> {
         val modelManager = ModelManager()
         return SUPPORTED_LOCAL_ASR_MODELS.values
-            .filter { modelManager.isModelDownloaded(it.id) }
+            .filter { isProviderAvailable(it.provider) && modelManager.isModelDownloaded(it.id) }
             .sortedBy { it.dataSizeMegabytes }
             .map { voiceModel ->
                 VoiceModelProviderSetting(

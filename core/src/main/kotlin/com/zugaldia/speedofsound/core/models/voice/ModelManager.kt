@@ -83,13 +83,21 @@ class ModelManager(
 
         log.info("Starting download for model: $modelId")
         val model = voiceModelCatalog.getModel(modelId) ?: throw IllegalArgumentException("Model not found: $modelId")
-        val archiveFile = model.archiveFile ?: throw IllegalArgumentException("Model $modelId needs an archive file")
         val tempDir = createTempDirectory()
 
         try {
-            val downloadedFile = downloadArchive(modelId, archiveFile, tempDir)
-            verifyArchive(modelId, downloadedFile, archiveFile)
-            extractArchive(modelId, downloadedFile, tempDir)
+            if (model.archiveFile != null) {
+                val downloadedFile = tempDir.resolve("${modelId}.tar.bz2").toFile()
+                downloadAndVerify(modelId, model.archiveFile, downloadedFile)
+                extractArchive(modelId, downloadedFile, tempDir)
+            } else {
+                // Same layout as an extracted archive, so that copyFiles works for both
+                val componentsDir = tempDir.resolve(modelId)
+                model.components.forEach { component ->
+                    downloadAndVerify(modelId, component, componentsDir.resolve(component.name).toFile())
+                }
+            }
+
             copyFiles(modelId, model, tempDir)
             emitCompleted(modelId, ModelManagerEvent.Completed.Operation.DOWNLOAD)
         } finally {
@@ -105,11 +113,14 @@ class ModelManager(
         return tempDir
     }
 
-    private suspend fun downloadArchive(
-        modelId: String, archiveFile: VoiceModelFile, tempDir: Path
-    ): File {
-        val downloadedFile = tempDir.resolve("${modelId}.tar.bz2").toFile()
-        val archiveUrl = archiveFile.url ?: throw IllegalArgumentException("Archive URL not available")
+    private suspend fun downloadAndVerify(modelId: String, file: VoiceModelFile, destination: File) {
+        val url = file.url ?: throw IllegalArgumentException("URL not available for ${file.name}")
+        val sha256 = file.sha256sum ?: throw IllegalArgumentException("SHA256 not available for ${file.name}")
+        download(modelId, file.name, url, destination)
+        verify(modelId, file.name, destination, sha256)
+    }
+
+    private suspend fun download(modelId: String, fileName: String, url: String, destination: File) {
         modelDownloaderFactory().use { downloader ->
             coroutineScope {
                 val progressJob = launch {
@@ -117,7 +128,7 @@ class ModelManager(
                         emitProgress(
                             modelId = modelId,
                             operation = ModelManagerEvent.Progress.Operation.DOWNLOADING,
-                            message = "Downloading $modelId archive",
+                            message = "Downloading $fileName",
                             bytesProcessed = progress.bytesDownloaded,
                             totalBytes = progress.totalBytes,
                             percentage = progress.percentage
@@ -126,26 +137,22 @@ class ModelManager(
                 }
 
                 try {
-                    downloader.downloadFile(archiveUrl, downloadedFile).getOrThrow()
+                    downloader.downloadFile(url, destination).getOrThrow()
                 } finally {
                     progressJob.cancel()
                 }
             }
         }
-        return downloadedFile
     }
 
-    private suspend fun verifyArchive(
-        modelId: String, downloadedFile: File, archiveFile: VoiceModelFile
-    ) {
-        val archiveSha256 = archiveFile.sha256sum ?: throw IllegalArgumentException("Archive SHA256 not available")
+    private suspend fun verify(modelId: String, fileName: String, downloadedFile: File, sha256: String) {
         emitProgress(
             modelId = modelId,
             operation = ModelManagerEvent.Progress.Operation.VERIFYING_CHECKSUM,
-            message = "Verifying $modelId archive integrity"
+            message = "Verifying $fileName integrity"
         )
 
-        checksumVerifier.verifySha256(downloadedFile, archiveSha256).getOrThrow()
+        checksumVerifier.verifySha256(downloadedFile, sha256).getOrThrow()
     }
 
     private suspend fun extractArchive(

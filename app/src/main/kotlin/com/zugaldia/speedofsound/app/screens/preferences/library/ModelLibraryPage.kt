@@ -9,6 +9,7 @@ import com.zugaldia.speedofsound.core.desktop.settings.SUPPORTED_LOCAL_ASR_MODEL
 import com.zugaldia.speedofsound.core.models.voice.ModelManager
 import com.zugaldia.speedofsound.core.models.voice.ModelManagerEvent
 import com.zugaldia.speedofsound.core.plugins.asr.DEFAULT_ASR_SHERPA_WHISPER_MODEL_ID
+import com.zugaldia.speedofsound.core.plugins.asr.isProviderAvailable
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -63,6 +64,7 @@ class ModelLibraryPage(
         modelRows.clear()
         modelsListBox.removeAll()
         SUPPORTED_LOCAL_ASR_MODELS.values
+            .filter { isProviderAvailable(it.provider) }
             .sortedBy { it.dataSizeMegabytes }
             .forEach { model ->
                 val isDownloaded = modelManager.isModelDownloaded(model.id)

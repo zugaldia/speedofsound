@@ -20,7 +20,8 @@ enum class AsrProvider(
     OPENAI("OpenAI", isLocallyManaged = false),
     SHERPA_CANARY("Canary (Local)", isLocallyManaged = true),
     SHERPA_PARAKEET("Parakeet (Local)", isLocallyManaged = true),
-    SHERPA_WHISPER("Whisper (Local)", isLocallyManaged = true);
+    SHERPA_WHISPER("Whisper (Local)", isLocallyManaged = true),
+    VOZ("Voz (Local)", isLocallyManaged = true);
 
     companion object {
         /**
@@ -49,7 +50,13 @@ fun pluginIdForProvider(provider: AsrProvider): String = when (provider) {
     AsrProvider.SHERPA_CANARY -> SherpaCanaryAsr.ID
     AsrProvider.SHERPA_PARAKEET -> SherpaParakeetAsr.ID
     AsrProvider.SHERPA_WHISPER -> SherpaWhisperAsr.ID
+    AsrProvider.VOZ -> VozAsr.ID
 }
+
+/**
+ * Whether the provider can run on this machine. Voz needs a native library that isn't part of the application.
+ */
+fun isProviderAvailable(provider: AsrProvider): Boolean = provider != AsrProvider.VOZ || VozNative.isAvailable()
 
 /**
  * Returns the supported voice models for the given ASR provider.
@@ -63,5 +70,6 @@ fun getModelsForProvider(provider: AsrProvider): Map<String, VoiceModel> {
         AsrProvider.SHERPA_CANARY -> SUPPORTED_SHERPA_CANARY_ASR_MODELS
         AsrProvider.SHERPA_PARAKEET -> SUPPORTED_SHERPA_PARAKEET_ASR_MODELS
         AsrProvider.SHERPA_WHISPER -> SUPPORTED_SHERPA_WHISPER_ASR_MODELS
+        AsrProvider.VOZ -> SUPPORTED_VOZ_ASR_MODELS
     }
 }

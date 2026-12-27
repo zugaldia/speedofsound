@@ -10,6 +10,7 @@ Speed of Sound caps the length of each recording, and the limit depends on your 
 |-------------------------------------|----------------|
 | Whisper, Canary, and cloud models   | 30 seconds     |
 | Parakeet                            | 2 minutes      |
+| Voz                                 | 5 minutes      |
 
 When that limit is reached, transcription is triggered automatically, the same as if you had stopped recording
 manually. This is not configurable, but you can switch to a model with a higher limit.
