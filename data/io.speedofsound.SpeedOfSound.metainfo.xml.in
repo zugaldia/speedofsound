@@ -57,6 +57,21 @@
     </screenshots>
 
     <releases>
+        <release version="0.15.0" date="2027-01-02">
+            <url type="details">https://github.com/zugaldia/speedofsound/releases/tag/v0.15.0</url>
+            <description>
+                <p>
+                    Added experimental support for Qwen3-ASR and new Parakeet models (0.6B v2 and
+                    110M). The recording limit now adapts to each voice model. New D-Bus actions
+                    let you select the primary or secondary language directly. Improved the
+                    polishing prompt, and fixed the polishing timeout and cancellation. Updated
+                    the Anthropic, Google and OpenAI models, and switched OpenAI transcription to
+                    GPT Transcribe. Transcribed text and the remote desktop restore token are no
+                    longer written to the logs. Updated Sherpa ONNX to 2.0.4 and Java-GI to
+                    1.0.0-RC3.
+                </p>
+            </description>
+        </release>
         <release version="0.14.0" date="2026-05-09">
             <url type="details">https://github.com/zugaldia/speedofsound/releases/tag/v0.14.0</url>
             <description>
