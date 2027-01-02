@@ -7,6 +7,7 @@ import com.zugaldia.speedofsound.core.plugins.asr.AsrProvider
 import com.zugaldia.speedofsound.core.plugins.asr.OpenAiAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsrOptions
+import com.zugaldia.speedofsound.core.plugins.asr.SherpaQwenAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsrOptions
 import com.zugaldia.speedofsound.core.plugins.director.DirectorOptions
 import com.zugaldia.speedofsound.core.plugins.llm.AnthropicLlmOptions
@@ -55,6 +56,11 @@ class SettingsClient(val settingsStore: SettingsStore) {
             )
 
             AsrProvider.SHERPA_PARAKEET -> SherpaParakeetAsrOptions(
+                modelId = providerSetting.modelId,
+                language = language,
+            )
+
+            AsrProvider.SHERPA_QWEN -> SherpaQwenAsrOptions(
                 modelId = providerSetting.modelId,
                 language = language,
             )

@@ -35,7 +35,7 @@ The bundled Whisper Tiny model is a good starting point and works well for many 
 better accuracy, especially for technical vocabulary or challenging accents, download a larger model
 from within the app. The full Whisper family is supported (Tiny, Base, Small, Medium, Large, Turbo),
 including English-only and optimized variants. You can also try models from other families, like NVIDIA Parakeet
-and Canary. Larger models are slower and use more memory, so it is worth trying smaller ones first.
+and Canary, or Qwen3-ASR. Larger models are slower and use more memory, so it is worth trying smaller ones first.
 
 ## What does text polishing do, and do I need it?
 

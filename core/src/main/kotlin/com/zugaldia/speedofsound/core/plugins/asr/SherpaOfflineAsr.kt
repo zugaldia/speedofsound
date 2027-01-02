@@ -3,6 +3,7 @@ package com.zugaldia.speedofsound.core.plugins.asr
 import com.k2fsa.sherpa.onnx.OfflineModelConfig
 import com.k2fsa.sherpa.onnx.OfflineRecognizer
 import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig
+import com.k2fsa.sherpa.onnx.OfflineStream
 import com.zugaldia.speedofsound.core.Language
 import com.zugaldia.speedofsound.core.audio.AudioManager
 import com.zugaldia.speedofsound.core.models.voice.ModelManager
@@ -15,6 +16,7 @@ import java.nio.file.Path
  * Handles the common recognizer lifecycle (create, language switch, transcribe, close)
  * while delegating the model-specific OfflineModelConfig setup to subclasses.
  */
+@Suppress("TooManyFunctions")
 abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
     initialOptions: Options,
 ) : AsrPlugin<Options>(initialOptions = initialOptions) {
@@ -61,6 +63,20 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
     ): OfflineModelConfig.Builder
 
     /**
+     * Returns the path to the tokens file, by convention the last model component.
+     * Override for models that don't use one.
+     */
+    protected open fun tokensPath(model: VoiceModel, modelPath: Path): String =
+        modelPath.resolve(model.components.last().name).toString()
+
+    /**
+     * Called before decoding each stream. Override for models that take options (e.g. language) per stream.
+     */
+    protected open fun configureStream(stream: OfflineStream, language: Language) {
+        // Default: no-op
+    }
+
+    /**
      * Called before the recognizer is created. Override for any pre-creation setup
      * such as extracting bundled models.
      */
@@ -84,7 +100,6 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
         }
 
         val modelPath = modelManager.getModelPath(currentOptions.modelId)
-        val tokens = modelPath.resolve(model.components.last().name).toString()
 
         val modelConfigBuilder = applyModelSpecificConfig(
             OfflineModelConfig.builder(),
@@ -94,7 +109,7 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
         )
 
         val modelConfig = modelConfigBuilder
-            .setTokens(tokens)
+            .setTokens(tokensPath(model, modelPath))
             .setNumThreads(numThreads())
             .setProvider(PROVIDER)
             .setDebug(currentOptions.enableDebug)
@@ -124,6 +139,7 @@ abstract class SherpaOfflineAsr<Options : AsrPluginOptions>(
         val stream = currentRecognizer.createStream()
         try {
             log.info("Transcribing with ${currentOptions.modelId}/$recognizerLanguage")
+            configureStream(stream, currentOptions.language)
             val floatArray = AudioManager.convertPcm16ToFloat(request.audioData)
             stream.acceptWaveform(floatArray, request.audioInfo.sampleRate)
             currentRecognizer.decode(stream)
