@@ -18,6 +18,8 @@ import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsrOptions
+import com.zugaldia.speedofsound.core.plugins.asr.SherpaQwenAsr
+import com.zugaldia.speedofsound.core.plugins.asr.SherpaQwenAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsr
 import com.zugaldia.speedofsound.core.plugins.asr.OpenAiAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsrOptions
@@ -80,6 +82,8 @@ class AsrCommand : CliktCommand(name = "asr") {
                         SherpaCanaryAsr(SherpaCanaryAsrOptions(modelId = modelId, language = language))
                     AsrProvider.SHERPA_PARAKEET ->
                         SherpaParakeetAsr(SherpaParakeetAsrOptions(modelId = modelId, language = language))
+                    AsrProvider.SHERPA_QWEN ->
+                        SherpaQwenAsr(SherpaQwenAsrOptions(modelId = modelId, language = language))
                     else ->
                         SherpaWhisperAsr(SherpaWhisperAsrOptions(modelId = modelId, language = language))
                 }

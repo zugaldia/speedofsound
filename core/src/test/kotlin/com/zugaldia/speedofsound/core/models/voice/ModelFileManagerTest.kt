@@ -95,6 +95,23 @@ class ModelFileManagerTest {
     }
 
     @Test
+    fun `copyModelFiles supports components in subdirectories`() {
+        val tempDir = createTempDirectory("sos-test")
+        try {
+            val manager = createFileManager(tempDir)
+            val model = testModel.copy(components = listOf(VoiceModelFile(name = "tokenizer/vocab.json")))
+            val extractedDir = tempDir.resolve("extracted")
+            val tokenizerDir = extractedDir.resolve("test-model/tokenizer").toFile().apply { mkdirs() }
+            tokenizerDir.resolve("vocab.json").writeText("{}")
+
+            manager.copyModelFiles(extractedDir.toFile(), "test-model", model).getOrThrow()
+            assertTrue(manager.isModelDownloaded("test-model", model))
+        } finally {
+            tempDir.toFile().deleteRecursively()
+        }
+    }
+
+    @Test
     fun `extractDefaultModelFromResources throws helpful error when resource is an LFS pointer`() {
         val tempDir = createTempDirectory("sos-test")
         try {

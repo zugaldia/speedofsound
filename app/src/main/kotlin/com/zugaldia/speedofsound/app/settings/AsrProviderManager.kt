@@ -8,6 +8,8 @@ import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaCanaryAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaParakeetAsrOptions
+import com.zugaldia.speedofsound.core.plugins.asr.SherpaQwenAsr
+import com.zugaldia.speedofsound.core.plugins.asr.SherpaQwenAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsr
 import com.zugaldia.speedofsound.core.plugins.asr.SherpaWhisperAsrOptions
 import com.zugaldia.speedofsound.core.plugins.asr.AsrPluginOptions
@@ -30,6 +32,7 @@ class AsrProviderManager(
         registry.register(AppPluginCategory.ASR, OpenAiAsr())
         registry.register(AppPluginCategory.ASR, SherpaCanaryAsr())
         registry.register(AppPluginCategory.ASR, SherpaParakeetAsr())
+        registry.register(AppPluginCategory.ASR, SherpaQwenAsr())
         registry.register(AppPluginCategory.ASR, SherpaWhisperAsr())
     }
 
@@ -83,6 +86,7 @@ class AsrProviderManager(
             is OpenAiAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
             is SherpaCanaryAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
             is SherpaParakeetAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
+            is SherpaQwenAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
             is SherpaWhisperAsr -> activePlugin.updateOptions(activePlugin.getOptions().copy(language = language))
         }
     }
@@ -103,6 +107,7 @@ class AsrProviderManager(
             is OpenAiAsr -> plugin.updateOptions(options as OpenAiAsrOptions)
             is SherpaCanaryAsr -> plugin.updateOptions(options as SherpaCanaryAsrOptions)
             is SherpaParakeetAsr -> plugin.updateOptions(options as SherpaParakeetAsrOptions)
+            is SherpaQwenAsr -> plugin.updateOptions(options as SherpaQwenAsrOptions)
             is SherpaWhisperAsr -> plugin.updateOptions(options as SherpaWhisperAsrOptions)
         }
     }

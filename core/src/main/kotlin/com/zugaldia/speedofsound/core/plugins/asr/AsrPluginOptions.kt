@@ -20,6 +20,7 @@ enum class AsrProvider(
     OPENAI("OpenAI", isLocallyManaged = false),
     SHERPA_CANARY("Canary (Local)", isLocallyManaged = true),
     SHERPA_PARAKEET("Parakeet (Local)", isLocallyManaged = true),
+    SHERPA_QWEN("Qwen (Local)", isLocallyManaged = true),
     SHERPA_WHISPER("Whisper (Local)", isLocallyManaged = true);
 
     companion object {
@@ -48,6 +49,7 @@ fun pluginIdForProvider(provider: AsrProvider): String = when (provider) {
     AsrProvider.OPENAI -> OpenAiAsr.ID
     AsrProvider.SHERPA_CANARY -> SherpaCanaryAsr.ID
     AsrProvider.SHERPA_PARAKEET -> SherpaParakeetAsr.ID
+    AsrProvider.SHERPA_QWEN -> SherpaQwenAsr.ID
     AsrProvider.SHERPA_WHISPER -> SherpaWhisperAsr.ID
 }
 
@@ -62,6 +64,7 @@ fun getModelsForProvider(provider: AsrProvider): Map<String, VoiceModel> {
         AsrProvider.OPENAI -> SUPPORTED_OPENAI_ASR_MODELS
         AsrProvider.SHERPA_CANARY -> SUPPORTED_SHERPA_CANARY_ASR_MODELS
         AsrProvider.SHERPA_PARAKEET -> SUPPORTED_SHERPA_PARAKEET_ASR_MODELS
+        AsrProvider.SHERPA_QWEN -> SUPPORTED_SHERPA_QWEN_ASR_MODELS
         AsrProvider.SHERPA_WHISPER -> SUPPORTED_SHERPA_WHISPER_ASR_MODELS
     }
 }
